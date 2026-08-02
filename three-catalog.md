@@ -24,8 +24,8 @@ Interactive procedural Three.js specimens plus researched free code, model, text
 ## Snapshot
 
 - 40 interactive procedural specimens
-- 42 researched code libraries
-- 27 free asset sources
+- 52 researched code libraries
+- 41 free asset sources
 
 > Publicly downloadable does not mean freely redistributable. Preserve each record's licence signal and recheck the linked source before use.
 
@@ -1013,6 +1013,156 @@ Accessible web component for presenting interactive 3D models and AR.
 - Source: [open source](https://github.com/google/model-viewer)
 - Reuse prompt: Evaluate Google Model Viewer for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install @google/model-viewer”, create one isolated proof of concept, record bundle and rendering costs, and verify the current Apache-2.0 licence signal before production reuse.
 
+## img2threejs
+
+Rebuilds reference objects as quality-gated, animation-ready procedural Three.js code instead of downloaded meshes.
+
+- ID: `three:library:img2threejs:img2threejs`
+- Kind: `code-library`
+- Licence signal: Apache-2.0
+- Category: Procedural Assets
+- GitHub stars at research date: 9076
+- Last push observed: 2026-08-02
+- Adoption signal: 9.1K GitHub stars · active Aug 2026
+- Setup: `git clone https://github.com/img2threejs/img2threejs.git`
+- Source: [open source](https://github.com/img2threejs/img2threejs)
+- Reuse prompt: Evaluate img2threejs for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “git clone https://github.com/img2threejs/img2threejs.git”, create one isolated proof of concept, record bundle and rendering costs, and verify the current Apache-2.0 licence signal before production reuse.
+
+## GaussianSplats3D
+
+Optimized Three.js viewer for PLY, SPLAT and compressed KSPLAT Gaussian-splat scenes with WebXR support.
+
+- ID: `three:library:mkkellogg:gaussiansplats3d`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: Rendering
+- GitHub stars at research date: 2846
+- Last push observed: 2025-10-19
+- Adoption signal: 2.8K GitHub stars · established splat renderer
+- Setup: `npm install @mkkellogg/gaussian-splats-3d`
+- Source: [open source](https://github.com/mkkellogg/GaussianSplats3D)
+- Reuse prompt: Evaluate GaussianSplats3D for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install @mkkellogg/gaussian-splats-3d”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
+## TalkingHead
+
+Real-time Three.js full-body avatars with multilingual lip sync, expressions, gestures and optional browser TTS modules.
+
+- ID: `three:library:met4citizen:talkinghead`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: Avatars
+- GitHub stars at research date: 1451
+- Last push observed: 2026-06-02
+- Adoption signal: 1.5K GitHub stars · active Jun 2026
+- Setup: `git clone https://github.com/met4citizen/TalkingHead.git`
+- Source: [open source](https://github.com/met4citizen/TalkingHead)
+- Reuse prompt: Evaluate TalkingHead for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “git clone https://github.com/met4citizen/TalkingHead.git”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
+## Threepipe
+
+Modern modular Three.js toolkit for photorealistic viewers, configurators, editors, postprocessing and many asset formats.
+
+- ID: `three:library:repalash:threepipe`
+- Kind: `code-library`
+- Licence signal: Apache-2.0 core; plugins may differ
+- Category: Framework
+- GitHub stars at research date: 901
+- Last push observed: 2026-04-07
+- Adoption signal: 901 GitHub stars · active Apr 2026
+- Setup: `npm install threepipe`
+- Source: [open source](https://github.com/repalash/threepipe)
+- Reuse prompt: Evaluate Threepipe for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install threepipe”, create one isolated proof of concept, record bundle and rendering costs, and verify the current Apache-2.0 core; plugins may differ licence signal before production reuse.
+
+## ecctrl
+
+Physics-driven third-person character and camera controller toolkit for React Three Fiber and Rapier games.
+
+- ID: `three:library:pmndrs:ecctrl`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: Game Controls
+- GitHub stars at research date: 770
+- Last push observed: 2026-06-15
+- Adoption signal: 770 GitHub stars · active Jun 2026
+- Setup: `npm install ecctrl @react-three/rapier @react-three/drei @react-three/fiber three`
+- Source: [open source](https://github.com/pmndrs/ecctrl)
+- Reuse prompt: Evaluate ecctrl for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install ecctrl @react-three/rapier @react-three/drei @react-three/fiber three”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
+## Koota
+
+High-performance entity-component state model for real-time React, TypeScript and Three.js game worlds.
+
+- ID: `three:library:pmndrs:koota`
+- Kind: `code-library`
+- Licence signal: ISC
+- Category: Game Architecture
+- GitHub stars at research date: 707
+- Last push observed: 2026-06-30
+- Adoption signal: 707 GitHub stars · active Jun 2026
+- Setup: `npm install koota`
+- Source: [open source](https://github.com/pmndrs/koota)
+- Reuse prompt: Evaluate Koota for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install koota”, create one isolated proof of concept, record bundle and rendering costs, and verify the current ISC licence signal before production reuse.
+
+## phy
+
+Modern Three.js physics and game-engine layer with browser demos and support for multiple simulation backends.
+
+- ID: `three:library:lo-th:phy`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: Physics
+- GitHub stars at research date: 734
+- Last push observed: 2026-07-30
+- Adoption signal: 734 GitHub stars · active Jul 2026
+- Setup: `git clone https://github.com/lo-th/phy.git`
+- Source: [open source](https://github.com/lo-th/phy)
+- Reuse prompt: Evaluate phy for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “git clone https://github.com/lo-th/phy.git”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
+## Voxelize
+
+Full-stack multiplayer voxel engine for destructible block worlds, networking, chunks, entities and Three.js rendering.
+
+- ID: `three:library:voxelize:voxelize`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: Game Engine
+- GitHub stars at research date: 657
+- Last push observed: 2026-07-31
+- Adoption signal: 657 GitHub stars · active Jul 2026
+- Setup: `git clone https://github.com/voxelize/voxelize.git`
+- Source: [open source](https://github.com/voxelize/voxelize)
+- Reuse prompt: Evaluate Voxelize for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “git clone https://github.com/voxelize/voxelize.git”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
+## MindAR
+
+Well-liked web augmented-reality library for image and face tracking with a Three.js integration.
+
+- ID: `three:library:hiukim:mind-ar-js`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: XR
+- GitHub stars at research date: 2700
+- Last push observed: 2024-06-11
+- Adoption signal: 2.7K GitHub stars · mature AR toolkit
+- Setup: `npm install mind-ar`
+- Source: [open source](https://github.com/hiukim/mind-ar-js)
+- Reuse prompt: Evaluate MindAR for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install mind-ar”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
+## pmndrs Racing Game
+
+Polished open-source React Three Fiber racing game demonstrating vehicles, physics, controls, track composition and game feel.
+
+- ID: `three:library:pmndrs:racing-game`
+- Kind: `code-library`
+- Licence signal: MIT
+- Category: Game Reference
+- GitHub stars at research date: 2209
+- Last push observed: 2026-07-30
+- Adoption signal: 2.2K GitHub stars · active Jul 2026
+- Setup: `git clone https://github.com/pmndrs/racing-game.git`
+- Source: [open source](https://github.com/pmndrs/racing-game)
+- Reuse prompt: Evaluate pmndrs Racing Game for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “git clone https://github.com/pmndrs/racing-game.git”, create one isolated proof of concept, record bundle and rendering costs, and verify the current MIT licence signal before production reuse.
+
 ## Kenney Nature Kit
 
 Large low-poly environment kit for forests, gardens, terrain dressing and mobile games.
@@ -1309,4 +1459,178 @@ Community game-art repository spanning public domain, Creative Commons and GPL a
 - Category: Models · textures · audio
 - Source: [open source](https://opengameart.org/)
 - Reuse prompt: Find a models · textures · audio asset on OpenGameArt for [SCENE]. Confirm the individual asset’s current licence (Varies per asset), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## pmndrs Market
+
+Downloadable, web-ready CC0 assets curated for React Three Fiber and Three.js projects.
+
+- ID: `three:assets:pmndrs-market`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: Models · HDRIs · textures
+- GitHub stars at research date: 281
+- Last push observed: 2024-02-21
+- Adoption signal: 281 GitHub stars · purpose-built for R3F
+- Source: [open source](https://market.pmnd.rs/)
+- Reuse prompt: Find a models · hdris · textures asset on pmndrs Market for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Open Source 3D Assets
+
+API-friendly registry of medieval props, vaporwave rooms, Egyptian temples, neon streets and other open GLB collections.
+
+- ID: `three:assets:open-source-3d-assets`
+- Kind: `asset-library`
+- Licence signal: CC0 and CC-BY collections; verify each record
+- Category: 991+ linked GLB models
+- GitHub stars at research date: 138
+- Last push observed: 2026-07-28
+- Adoption signal: 991+ models · active Jul 2026
+- Source: [open source](https://www.opensource3dassets.com/)
+- Reuse prompt: Find a 991+ linked glb models asset on Open Source 3D Assets for [SCENE]. Confirm the individual asset’s current licence (CC0 and CC-BY collections; verify each record), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## 3dicons
+
+Open-source 3D icon set for product scenes, dashboards, explainers, mockups and lightweight game UI.
+
+- ID: `three:assets:3dicons`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 100+ icons · 4 styles · 3 angles
+- GitHub stars at research date: 57
+- Last push observed: 2026-02-18
+- Adoption signal: 100+ CC0 icons · reusable source files
+- Source: [open source](https://github.com/realvjy/3dicons)
+- Reuse prompt: Find a 100+ icons · 4 styles · 3 angles asset on 3dicons for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Numinia Digital Goods
+
+Growing collection of game-, VR- and Three.js-friendly GLB assets built around open standards.
+
+- ID: `three:assets:numinia-digital-goods`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: Props · environments · structures
+- Adoption signal: Growing CC0 GLB collection · active 2026
+- Source: [open source](https://www.numinia.store/en)
+- Reuse prompt: Find a props · environments · structures asset on Numinia Digital Goods for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit Restaurant Bits
+
+Fresh cooking, ingredient and restaurant-interior pack with optimized glTF, FBX and OBJ files on one atlas texture.
+
+- ID: `three:assets:kaykit-restaurant-bits`
+- Kind: `asset-library`
+- Licence signal: CC0 · free tier
+- Category: 140+ free food · kitchen models
+- Adoption signal: 5.0/5 from 57 ratings · updated Jul 2026
+- Source: [open source](https://kaylousberg.itch.io/restaurant-bits)
+- Reuse prompt: Find a 140+ free food · kitchen models asset on KayKit Restaurant Bits for [SCENE]. Confirm the individual asset’s current licence (CC0 · free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit City Builder Bits
+
+Recent mobile-friendly city, planning, simulation and RTS building pack with glTF, FBX and OBJ files.
+
+- ID: `three:assets:kaykit-city-builder-bits`
+- Kind: `asset-library`
+- Licence signal: CC0 · free tier
+- Category: 32+ free city models
+- Adoption signal: 5.0/5 from 52 ratings · updated Jul 2026
+- Source: [open source](https://kaylousberg.itch.io/city-builder-bits)
+- Reuse prompt: Find a 32+ free city models asset on KayKit City Builder Bits for [SCENE]. Confirm the individual asset’s current licence (CC0 · free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Modular Cave Kit
+
+Modern modular cave tiles with variations for underground levels, mines, tunnels and fantasy dungeons.
+
+- ID: `three:assets:kenney-modular-cave-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 40 animated modular cave files
+- Adoption signal: 40 files · current Kenney release catalog
+- Source: [open source](https://kenney.nl/assets/modular-cave-kit)
+- Reuse prompt: Find a 40 animated modular cave files asset on Kenney Modular Cave Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Modular Space Kit
+
+Modular sci-fi station tiles and variations for corridors, rooms and space-game environments.
+
+- ID: `three:assets:kenney-modular-space-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 40 animated station files
+- Adoption signal: 40 files · animation + variations
+- Source: [open source](https://kenney.nl/assets/modular-space-kit)
+- Reuse prompt: Find a 40 animated station files asset on Kenney Modular Space Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Factory Kit
+
+Completely remade factory pack with conveyors, warehouse equipment, machinery and animated industrial props.
+
+- ID: `three:assets:kenney-factory-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 140 industrial models
+- Adoption signal: 140 files · remade v3
+- Source: [open source](https://kenney.nl/assets/factory-kit)
+- Reuse prompt: Find a 140 industrial models asset on Kenney Factory Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Car Kit
+
+Compact vehicle set with kart racers, characters and debris for driving and arcade-game scenes.
+
+- ID: `three:assets:kenney-car-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 45 vehicles · racers · debris
+- Adoption signal: 45 files · updated v3.1
+- Source: [open source](https://kenney.nl/assets/car-kit)
+- Reuse prompt: Find a 45 vehicles · racers · debris asset on Kenney Car Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Modular Dungeon Kit
+
+Updated modular walls, floors and dungeon pieces with animation, variations and improved detail.
+
+- ID: `three:assets:kenney-modular-dungeon-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 40 animated dungeon files
+- Adoption signal: 40 files · updated v2.1
+- Source: [open source](https://kenney.nl/assets/modular-dungeon-kit)
+- Reuse prompt: Find a 40 animated dungeon files asset on Kenney Modular Dungeon Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Cube Pets
+
+Remade animated cats, dogs and compact cube-style animals for cozy, casual and simulation games.
+
+- ID: `three:assets:kenney-cube-pets`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 24 animated animal files
+- Adoption signal: 24 files · complete animated remake
+- Source: [open source](https://kenney.nl/assets/cube-pets)
+- Reuse prompt: Find a 24 animated animal files asset on Kenney Cube Pets for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Sci-Fi Essentials Kit
+
+Recent futuristic starter with animated robot enemies, weapons, screens, crates and glTF downloads.
+
+- ID: `three:assets:quaternius-sci-fi-essentials-kit`
+- Kind: `asset-library`
+- Licence signal: CC0 · 60–70% free tier
+- Category: 65 robots · guns · screens · props
+- Adoption signal: 65 models · released Nov 2024
+- Source: [open source](https://quaternius.com/packs/scifiessentialskit.html)
+- Reuse prompt: Find a 65 robots · guns · screens · props asset on Quaternius Sci-Fi Essentials Kit for [SCENE]. Confirm the individual asset’s current licence (CC0 · 60–70% free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Modular Sci-Fi MegaKit
+
+Large modular sci-fi environment system with corridors, rooms, alien elements, props and engine-ready source tiers.
+
+- ID: `three:assets:quaternius-modular-sci-fi-megakit`
+- Kind: `asset-library`
+- Licence signal: CC0 · 60–70% free tier
+- Category: 277 grid-based environment pieces
+- Adoption signal: 277 models · released Sep 2024
+- Source: [open source](https://quaternius.com/packs/modularscifimegakit.html)
+- Reuse prompt: Find a 277 grid-based environment pieces asset on Quaternius Modular Sci-Fi MegaKit for [SCENE]. Confirm the individual asset’s current licence (CC0 · 60–70% free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 

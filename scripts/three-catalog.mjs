@@ -129,6 +129,9 @@ export function threeMarkdown(catalog) {
   for (const item of catalog.items) {
     lines.push(`## ${item.title || item.name}`, "", item.description, "", `- ID: \`${item.id}\``, `- Kind: \`${item.kind}\``, `- Licence signal: ${item.licenseSignal}`);
     if (item.category) lines.push(`- Category: ${item.category}`);
+    if (item.stars) lines.push(`- GitHub stars at research date: ${item.stars}`);
+    if (item.lastPush) lines.push(`- Last push observed: ${item.lastPush}`);
+    if (item.popularitySignal) lines.push(`- Adoption signal: ${item.popularitySignal}`);
     if (item.api) lines.push(`- Three.js API: \`${item.api}\``);
     if (item.installCommand) lines.push(`- Setup: \`${item.installCommand}\``);
     if (item.docsUrl) lines.push(`- Documentation: [open docs](${item.docsUrl})`);

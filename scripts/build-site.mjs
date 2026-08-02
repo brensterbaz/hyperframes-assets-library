@@ -183,11 +183,15 @@ function buildIngestionCatalog(data) {
       sourceUrl: source.url,
       installCommand: source.reuseCommand,
       reusePrompt: source.reusePrompt,
+      licenseSignal: source.license,
+      stars: source.stars || null,
+      lastPush: source.lastPush || null,
+      popularitySignal: source.popularitySignal || null,
     })),
   ];
 
   const licenses = new Map(collections.map((collection) => [collection.id, collection.license]));
-  const standaloneItems = items.map((item) => ({ ...item, licenseSignal: licenses.get(item.collection) || "Verify source" }));
+  const standaloneItems = items.map((item) => ({ ...item, licenseSignal: item.licenseSignal || licenses.get(item.collection) || "Verify source" }));
   const motionCount = standaloneItems.filter((item) => item.motionUrl).length;
   return {
     schemaVersion: "1.0.0",
@@ -267,8 +271,12 @@ function markdownFor(catalog) {
       lines.push(`### ${item.title}`, "", item.description || "No description supplied.", "");
       lines.push(`- ID: \`${item.id}\``);
       lines.push(`- Kind: \`${item.kind}\``);
+      if (item.licenseSignal) lines.push(`- License signal: ${item.licenseSignal}`);
       if (item.category) lines.push(`- Category: ${item.category}`);
       if (item.tags?.length) lines.push(`- Tags: ${item.tags.map((tag) => `\`${tag}\``).join(", ")}`);
+      if (item.stars) lines.push(`- GitHub stars at research date: ${item.stars}`);
+      if (item.lastPush) lines.push(`- Last push observed: ${item.lastPush}`);
+      if (item.popularitySignal) lines.push(`- Adoption signal: ${item.popularitySignal}`);
       if (item.installCommand) lines.push(`- Install: \`${item.installCommand}\``);
       if (item.resolveCommand) lines.push(`- Resolve: \`${item.resolveCommand}\``);
       if (item.durationSeconds != null) lines.push(`- Duration: ${item.durationSeconds}s`);

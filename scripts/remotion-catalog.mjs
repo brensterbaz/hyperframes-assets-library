@@ -251,6 +251,9 @@ function normalizeRepository(repo) {
     deprecated: false,
     count: repo.count,
     countLabel: repo.countLabel,
+    stars: repo.stars || null,
+    lastPush: repo.lastPush || null,
+    popularitySignal: repo.popularitySignal || null,
     examples: repo.examples || [],
     reusePrompt: `Use ${repo.name} to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (${(repo.examples || []).slice(0, 3).join(", ") || "select one from the repository"}), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.`,
   };
@@ -372,6 +375,9 @@ export function remotionMarkdown(catalog) {
       lines.push(`- ID: \`${item.id}\``);
       lines.push(`- Kind: \`${item.kind}\``);
       if (item.package) lines.push(`- Package: \`${item.package}\``);
+      if (item.stars) lines.push(`- GitHub stars at research date: ${item.stars}`);
+      if (item.lastPush) lines.push(`- Last push observed: ${item.lastPush}`);
+      if (item.popularitySignal) lines.push(`- Adoption signal: ${item.popularitySignal}`);
       if (item.importHint) lines.push(`- Import: \`${item.importHint}\``);
       if (item.installCommand) lines.push(`- Install: \`${item.installCommand}\``);
       lines.push(`- License signal: ${item.licenseSignal}`);

@@ -7,6 +7,7 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const esc = (value = "") => String(value).replace(/[&<>'"]/g, (character) => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[character]);
   const slug = (value = "") => String(value).replace(/[^a-z0-9-]/gi, "-").toLowerCase();
+  const fmtStars = (value) => value >= 1000 ? `${(value / 1000).toFixed(1).replace(".0", "")}K` : String(value || "");
   const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const toast = $("#remotion-toast");
   let toastTimer;
@@ -232,6 +233,7 @@
     $("#remotion-repositories").innerHTML = data.repositories.map((item, index) => `<article class="rm-repository-card">
       <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} gallery overview" loading="lazy" />` : diagram({...item, visual:index % 2 ? "three" : "lottie"})}</div>
       <div class="rm-repo-copy"><span class="rm-repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
+        ${item.stars || item.popularitySignal ? `<div class="rm-repo-signal"><strong>${item.stars ? `★ ${fmtStars(item.stars)}` : "CURATED"}</strong><span>${esc(item.popularitySignal || `Last push ${item.lastPush}`)}</span></div>` : ""}
         <div class="rm-repo-count"><strong>${esc(item.count)}</strong><span>${esc(item.countLabel)}</span></div>
         <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(example)}</span>`).join("")}</div>
         <p class="rm-license-signal">${esc(item.licenseSignal)}</p><div class="rm-repo-actions"><button type="button" data-copy="${esc(item.installCommand)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div>

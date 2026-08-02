@@ -209,6 +209,9 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .repo-card p { margin: 0; color: var(--muted); font-size: 12px; }
 .repo-card a { font: 10px var(--mono); }
 .repo-card .license-chip { align-self: flex-start; margin-top: 14px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 99px; font: 9px var(--mono); }
+.repo-popularity { margin-top: 15px; padding: 10px 11px; display: flex; align-items: center; gap: 9px; border-radius: 9px; background: var(--ink); color: var(--paper-2); font: 9px var(--mono); }
+.repo-popularity strong { color: var(--acid); font-size: 11px; white-space: nowrap; }
+.repo-popularity span { color: #c8cbbe; line-height: 1.35; }
 .repo-actions { margin-top: auto; padding-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .repo-actions button { padding: 7px; border: 1px solid var(--line); background: transparent; font: 8px var(--mono); cursor: pointer; }
 .repo-actions button:hover { background: var(--acid); }

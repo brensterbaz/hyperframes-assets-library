@@ -11,7 +11,7 @@
       "markdown": "/catalog.md",
       "health": "/health.json",
       "stats": {
-        "items": 403,
+        "items": 411,
         "motionPreviews": 253,
         "officialBlocks": 113,
         "officialComponents": 25,
@@ -22,7 +22,7 @@
         "promptRecipes": 57,
         "effectIds": 90,
         "productionProjects": 28,
-        "ecosystemSources": 12
+        "ecosystemSources": 20
       }
     },
     {
@@ -33,7 +33,7 @@
       "markdown": "/remotion-catalog.md",
       "health": "/remotion-health.json",
       "stats": {
-        "items": 190,
+        "items": 200,
         "officialComponents": 125,
         "coreAndMedia": 26,
         "effects": 62,
@@ -41,7 +41,7 @@
         "shapesAndAnnotations": 18,
         "templates": 22,
         "soundEffects": 32,
-        "communityLibraries": 11,
+        "communityLibraries": 21,
         "cachedOfficialPreviews": 97,
         "motionClips": 11
       }
@@ -54,10 +54,10 @@
       "markdown": "/three-catalog.md",
       "health": "/three-health.json",
       "stats": {
-        "items": 109,
+        "items": 133,
         "specimens": 40,
-        "codeLibraries": 42,
-        "assetLibraries": 27
+        "codeLibraries": 52,
+        "assetLibraries": 41
       }
     }
   ]

@@ -2486,7 +2486,7 @@ Generate word-by-word captions using Whisper.cpp.
 
 ## Community libraries
 
-11 records
+21 records
 
 ### Remocn
 
@@ -2610,3 +2610,143 @@ Agent-driven video editor kit with 25 reusable components and 10 ready-made comp
 - License signal: MIT; Remotion and dependencies retain their own terms
 - Source: [GitHub](https://github.com/Hainrixz/editor-pro-max)
 - Reuse prompt: Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Claude Code Video Toolkit
+
+Highly adopted AI-native Remotion workspace with reusable components, branded themes, product-demo templates, browser capture and scene review.
+
+- ID: `remotion:community:digitalsamba:claude-code-video-toolkit`
+- Kind: `community-library`
+- GitHub stars at research date: 1885
+- Last push observed: 2026-07-06
+- Adoption signal: 1.9K GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/digitalsamba/claude-code-video-toolkit.git`
+- License signal: MIT; Remotion retains its own terms
+- Source: [GitHub](https://github.com/digitalsamba/claude-code-video-toolkit)
+- Reuse prompt: Use Claude Code Video Toolkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Product Demo, Sprint Review, Glitch Transition), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Short Video Maker
+
+Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube Shorts with Remotion.
+
+- ID: `remotion:community:gyoridavid:short-video-maker`
+- Kind: `community-library`
+- GitHub stars at research date: 1258
+- Last push observed: 2025-06-21
+- Adoption signal: 1.3K GitHub stars · established short-form workflow
+- Install: `git clone https://github.com/gyoridavid/short-video-maker.git`
+- License signal: MIT; generated media terms vary
+- Source: [GitHub](https://github.com/gyoridavid/short-video-maker)
+- Reuse prompt: Use Short Video Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok Short, Instagram Reel, YouTube Short), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Brainrot.js
+
+Modern text-to-video generator for fast-paced character explainers, mobile layouts and meme-native educational clips.
+
+- ID: `remotion:community:noahgsolomon:brainrot.js`
+- Kind: `community-library`
+- GitHub stars at research date: 956
+- Last push observed: 2026-04-25
+- Adoption signal: 956 GitHub stars · active Apr 2026
+- Install: `git clone https://github.com/noahgsolomon/brainrot.js.git`
+- License signal: MIT; source media and voices require separate review
+- Source: [GitHub](https://github.com/noahgsolomon/brainrot.js)
+- Reuse prompt: Use Brainrot.js to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Character Explainer, Mobile Captions, Gameplay Background), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Motion Skills
+
+Installable motion-design knowledge covering kinetic typography, data visualization, explainers, WebGL, social video and Remotion craft.
+
+- ID: `remotion:community:iart-ai:motion-skills`
+- Kind: `community-library`
+- GitHub stars at research date: 327
+- Last push observed: 2026-06-30
+- Adoption signal: 327 GitHub stars · active Jun 2026
+- Install: `npx skills add iart-ai/motion-skills`
+- License signal: MIT
+- Source: [GitHub](https://github.com/iart-ai/motion-skills)
+- Reuse prompt: Use Motion Skills to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Kinetic Type, Data Viz, Explainer), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Marketing Studio
+
+Agent-driven launch suite producing logo reveals, product demos, launch films, social clips and animated Open Graph assets.
+
+- ID: `remotion:community:ucsandman:marketing-studio`
+- Kind: `community-library`
+- GitHub stars at research date: 203
+- Last push observed: 2026-07-13
+- Adoption signal: 203 GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/ucsandman/marketing-studio.git`
+- License signal: MIT; Blender and Remotion dependencies retain their own terms
+- Source: [GitHub](https://github.com/ucsandman/marketing-studio)
+- Reuse prompt: Use Marketing Studio to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Logo Reveal, Product Demo, Launch Video), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Paper Collage Video
+
+Configuration-driven layered-paper Remotion workflow with parallax, registered paper transitions, human checkpoints and technical acceptance.
+
+- ID: `remotion:community:cyberlesterr:paper-collage-video`
+- Kind: `community-library`
+- GitHub stars at research date: 152
+- Last push observed: 2026-07-27
+- Adoption signal: 152 GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/cyberlesterr/paper-collage-video.git`
+- License signal: MIT; provider and generated-media terms vary
+- Source: [GitHub](https://github.com/cyberlesterr/paper-collage-video)
+- Reuse prompt: Use Paper Collage Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Paper Cutout, Layered Parallax, Editorial Title), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### 30x Video
+
+Taste-led website-to-launch-video skill tested across twelve brands, with a deterministic Remotion scaffold, shaders, captions and review gates.
+
+- ID: `remotion:community:norahe0304-art:30x-video`
+- Kind: `community-library`
+- GitHub stars at research date: 61
+- Last push observed: 2026-07-09
+- Adoption signal: 61 GitHub stars · active Jul 2026
+- Install: `npx skills add norahe0304-art/30x-video`
+- License signal: MIT; captured website assets retain their owners' terms
+- Source: [GitHub](https://github.com/norahe0304-art/30x-video)
+- Reuse prompt: Use 30x Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Launch, Editorial World, Shader Scene), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Locomotion
+
+Fast-growing set of production-oriented Remotion 4 templates for SaaS, text animation, data visualization and product tours.
+
+- ID: `remotion:community:locomotion-pro:locomotion`
+- Kind: `community-library`
+- GitHub stars at research date: 7
+- Last push observed: 2026-04-01
+- Adoption signal: 67 templates · active Apr 2026
+- Install: `git clone https://github.com/locomotion-pro/locomotion.git`
+- License signal: No license detected; verify every template before reuse
+- Source: [GitHub](https://github.com/locomotion-pro/locomotion)
+- Reuse prompt: Use Locomotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Hero, Product Tour, Data Viz), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### JSON Render · Remotion
+
+Widely adopted generative-UI framework with a Remotion renderer, typed timeline schema, tracks, clips, audio and a standard component catalog.
+
+- ID: `remotion:community:vercel-labs:json-render`
+- Kind: `community-library`
+- GitHub stars at research date: 15809
+- Last push observed: 2026-07-08
+- Adoption signal: 15.8K GitHub stars · active Jul 2026
+- Install: `npm install @json-render/core @json-render/remotion @remotion/player`
+- License signal: Apache-2.0
+- Source: [GitHub](https://github.com/vercel-labs/json-render)
+- Reuse prompt: Use JSON Render · Remotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Title Card, Timeline Tracks, Typed Clips), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Video Podcast Maker
+
+Current 4K narrated-video system with a manifest asset engine, word-level subtitles and Remotion composition for long-form and podcast formats.
+
+- ID: `remotion:community:agents365-ai:video-podcast-maker`
+- Kind: `community-library`
+- GitHub stars at research date: 1512
+- Last push observed: 2026-08-01
+- Adoption signal: 1.5K GitHub stars · active Aug 2026
+- Install: `git clone https://github.com/Agents365-ai/video-podcast-maker.git`
+- License signal: No detected SPDX licence; verify before reuse
+- Source: [GitHub](https://github.com/Agents365-ai/video-podcast-maker)
+- Reuse prompt: Use Video Podcast Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Video Podcast, 4K Narration, Word Captions), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.

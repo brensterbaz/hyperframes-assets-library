@@ -5,7 +5,7 @@
   "officialCommit": "1201aa5524b30a42d82aebcbf92a682b0522144a",
   "remotionVersion": "4.0.504",
   "stats": {
-    "items": 190,
+    "items": 200,
     "officialComponents": 125,
     "coreAndMedia": 26,
     "effects": 62,
@@ -13,7 +13,7 @@
     "shapesAndAnnotations": 18,
     "templates": 22,
     "soundEffects": 32,
-    "communityLibraries": 11,
+    "communityLibraries": 21,
     "cachedOfficialPreviews": 97,
     "motionClips": 11
   }

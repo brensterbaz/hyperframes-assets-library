@@ -18,7 +18,7 @@
     ]
   },
   "stats": {
-    "items": 403,
+    "items": 411,
     "motionPreviews": 253,
     "officialBlocks": 113,
     "officialComponents": 25,
@@ -29,7 +29,7 @@
     "promptRecipes": 57,
     "effectIds": 90,
     "productionProjects": 28,
-    "ecosystemSources": 12
+    "ecosystemSources": 20
   },
   "collections": [
     {
@@ -7996,7 +7996,10 @@
       "sourceUrl": "https://github.com/heygen-com/hyperframes-launches",
       "installCommand": "git clone https://github.com/heygen-com/hyperframes-launches.git",
       "reusePrompt": "Study the HyperFrames Launches repository as visual reference. Create an original HyperFrames product-launch composition for [PRODUCT] using its production pacing and scene discipline without copying proprietary brand assets. Use deterministic, seek-safe motion and run npm run check before preview.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "No license detected",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:nateherkai:hyperframes-student-kit",
@@ -8014,7 +8017,10 @@
       "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit",
       "installCommand": "git clone https://github.com/nateherkai/hyperframes-student-kit.git",
       "reusePrompt": "Use the HyperFrames Student Kit as a technical reference and create an original [FORMAT] video for [SUBJECT]. Replace all AIS branding and media, preserve only reusable MIT-licensed code patterns, and validate the final composition with npm run check.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "MIT code; AIS brand assets excluded",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:nutllwhy:hyperframes-motion-library",
@@ -8032,7 +8038,10 @@
       "sourceUrl": "https://github.com/nutllwhy/hyperframes-motion-library",
       "installCommand": "git clone https://github.com/nutllwhy/hyperframes-motion-library.git",
       "reusePrompt": "Use the HyperFrames Motion Library as motion reference for a [TEMPLATE TYPE] scene. Recreate the behavior with original styling and data for [SUBJECT], keep the animation deterministic and seek-safe, and verify reuse permission before distributing copied source.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "No license detected",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:dgcruzing:hyperslides-hyperframes-educational-catalog",
@@ -8050,7 +8059,10 @@
       "sourceUrl": "https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog",
       "installCommand": "git clone https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog.git",
       "reusePrompt": "Create a HyperFrames learning scene for [TOPIC] using an appropriate template from the Hyperslides Educational Catalog. Replace the example content, preserve the template's information hierarchy, use readable pacing, and run npm run check.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "MIT",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:cindyxu1030:xiaolan-prompt-bank",
@@ -8068,7 +8080,10 @@
       "sourceUrl": "https://github.com/cindyxu1030/xiaolan-prompt-bank",
       "installCommand": "git clone https://github.com/cindyxu1030/xiaolan-prompt-bank.git",
       "reusePrompt": "Select a recipe from the Xiaolan Motion Prompt Bank and adapt it into an original HyperFrames scene for [SUBJECT]. Preserve the named motion behavior, change the art direction and content, and follow the repository's non-commercial attribution terms.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "CC BY-NC-SA 4.0",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:hoodini:effects-yuv-ai",
@@ -8086,7 +8101,10 @@
       "sourceUrl": "https://github.com/hoodini/effects-yuv-ai",
       "installCommand": "git clone https://github.com/hoodini/effects-yuv-ai.git",
       "reusePrompt": "Open the YUV.AI effect catalog, select one effect ID that supports [VISUAL GOAL], and apply it to a HyperFrames composition for [SUBJECT]. Keep the effect secondary to legibility and verify the repository license before copying source.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "MIT stated on catalog page; verify repository",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:nexu-io:open-design",
@@ -8104,7 +8122,10 @@
       "sourceUrl": "https://github.com/nexu-io/open-design/tree/main/prompt-templates/video",
       "installCommand": "git clone https://github.com/nexu-io/open-design.git",
       "reusePrompt": "Choose one of Open Design's 11 HyperFrames prompt templates that matches [GOAL]. Replace all subject, brand and media references with [PROJECT], retain the aspect-ratio and pacing contract, and produce a checked, original composition.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "Apache-2.0 repository; per-asset attribution recorded",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:coleam00:hyperframes-ai-video-generation",
@@ -8122,7 +8143,10 @@
       "sourceUrl": "https://github.com/coleam00/hyperframes-ai-video-generation",
       "installCommand": "git clone https://github.com/coleam00/hyperframes-ai-video-generation.git",
       "reusePrompt": "Use the classic template in hyperframes-ai-video-generation as a structural reference for a 24-second vertical short about [TOPIC]. Redesign the palette, wordmark, CTA and scene layouts for [BRAND], generate narration, then preview before rendering.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "No license detected",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:chenyuxiaojin:cyxj-hyperframes",
@@ -8140,7 +8164,10 @@
       "sourceUrl": "https://github.com/chenyuxiaojin/cyxj-hyperframes",
       "installCommand": "git clone https://github.com/chenyuxiaojin/cyxj-hyperframes.git",
       "reusePrompt": "Create a HyperFrames tutorial video for [TOPIC] using the CYXJ toolkit's reusable component registry as a reference. Keep Chinese typography locally hosted when applicable, replace all example content, and run the current HyperFrames check command.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "MIT",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:heygen-com:hyperframes-vercel-template",
@@ -8158,7 +8185,10 @@
       "sourceUrl": "https://github.com/heygen-com/hyperframes-vercel-template",
       "installCommand": "git clone https://github.com/heygen-com/hyperframes-vercel-template.git",
       "reusePrompt": "Deploy my HyperFrames composition [PROJECT PATH] with the official Vercel template. Replace the bundled composition, preserve the Sandbox render route and Blob output flow, configure the required Vercel resources, and verify preview plus MP4 rendering.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "Apache-2.0",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:heygen-com:hyperframes-cloudflare-template",
@@ -8176,7 +8206,10 @@
       "sourceUrl": "https://github.com/heygen-com/hyperframes-cloudflare-template",
       "installCommand": "git clone https://github.com/heygen-com/hyperframes-cloudflare-template.git",
       "reusePrompt": "Deploy my HyperFrames composition [PROJECT PATH] with the official Cloudflare template. Replace the bundled composition, configure Workers, the render Container and R2, and keep BYOK prompt generation disabled unless explicitly required.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "Apache-2.0",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
     },
     {
       "id": "ecosystem:xiejunjie524:handdraw-story-video",
@@ -8194,7 +8227,178 @@
       "sourceUrl": "https://github.com/xiejunjie524/handdraw-story-video",
       "installCommand": "git clone https://github.com/xiejunjie524/handdraw-story-video.git",
       "reusePrompt": "Create a 35–45 second hand-drawn HyperFrames story about [STORY]. Use original illustrations, stage line reveals before gradual colour fills, keep narration and visual beats aligned, then run HyperFrames check and render an MP4.",
-      "licenseSignal": "Varies by repository"
+      "licenseSignal": "MIT",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null
+    },
+    {
+      "id": "ecosystem:calesthio:openmontage",
+      "name": "calesthio/OpenMontage",
+      "title": "OpenMontage",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "production pipelines",
+      "description": "Large agentic production system with HyperFrames routes for kinetic type, product films, website captures and rigged SVG character animation.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "production pipelines"
+      ],
+      "sourceUrl": "https://github.com/calesthio/OpenMontage",
+      "installCommand": "git clone https://github.com/calesthio/OpenMontage.git",
+      "reusePrompt": "Use OpenMontage as a production-planning reference for a HyperFrames [VIDEO TYPE] about [SUBJECT]. Select the matching pipeline, keep the render runtime locked to HyperFrames, use only cleared media, and preserve its preflight and post-render quality gates.",
+      "licenseSignal": "AGPL-3.0",
+      "stars": 44669,
+      "lastPush": "2026-07-24",
+      "popularitySignal": "44.7K GitHub stars · active Jul 2026"
+    },
+    {
+      "id": "ecosystem:browser-use:video-use",
+      "name": "browser-use/video-use",
+      "title": "Video Use",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "agent editing skill",
+      "description": "Highly adopted video-editing skill that can generate animation overlays with HyperFrames, Remotion, Manim or PIL.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "agent editing skill"
+      ],
+      "sourceUrl": "https://github.com/browser-use/video-use",
+      "installCommand": "git clone https://github.com/browser-use/video-use.git",
+      "reusePrompt": "Use Video Use to plan an edit of [SOURCE FOOTAGE] and generate an original HyperFrames overlay package for [MESSAGE]. Keep the overlay timeline deterministic, use licensed media only, and inspect the final audio, captions and frame samples.",
+      "licenseSignal": "MIT",
+      "stars": 18312,
+      "lastPush": "2026-07-01",
+      "popularitySignal": "18.3K GitHub stars · active Jul 2026"
+    },
+    {
+      "id": "ecosystem:nexu-io:html-video",
+      "name": "nexu-io/html-video",
+      "title": "HTML Video",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "HTML video templates",
+      "description": "Modern programmatic-video toolkit with 21 HTML templates, pluggable render engines and AI soundtrack support.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "HTML video templates"
+      ],
+      "sourceUrl": "https://github.com/nexu-io/html-video",
+      "installCommand": "git clone https://github.com/nexu-io/html-video.git",
+      "reusePrompt": "Choose the closest HTML Video template for [SUBJECT], adapt its visual system into a valid HyperFrames composition, replace all example media and copy, register seek-safe animation, and validate before rendering.",
+      "licenseSignal": "Apache-2.0",
+      "stars": 4241,
+      "lastPush": "2026-06-21",
+      "popularitySignal": "4.2K GitHub stars · active Jun 2026"
+    },
+    {
+      "id": "ecosystem:latent-spaces:brag",
+      "name": "latent-spaces/brag",
+      "title": "Brag",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "launch-video workflow",
+      "description": "Popular one-command HyperFrames skill for turning a finished software project into a short launch film with music and share copy.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "launch-video workflow"
+      ],
+      "sourceUrl": "https://github.com/latent-spaces/brag",
+      "installCommand": "npx skills add https://github.com/latent-spaces/brag --skill brag",
+      "reusePrompt": "Use Brag to create an original short HyperFrames launch video for [PROJECT]. Ground the story in the actual product, capture only meaningful proof, replace bundled branding, and retain the final review and render checks.",
+      "licenseSignal": "MIT",
+      "stars": 1034,
+      "lastPush": "2026-08-02",
+      "popularitySignal": "1K GitHub stars · active Aug 2026"
+    },
+    {
+      "id": "ecosystem:nexu-io:motion-anything",
+      "name": "nexu-io/motion-anything",
+      "title": "Motion Anything",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "agentic motion engine",
+      "description": "Chat-native motion layer for animated pages and launch videos with live component-level editing and shader-driven looks.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "agentic motion engine"
+      ],
+      "sourceUrl": "https://github.com/nexu-io/motion-anything",
+      "installCommand": "git clone https://github.com/nexu-io/motion-anything.git",
+      "reusePrompt": "Explore Motion Anything for a modern motion direction matching [FEELING], then recreate the chosen behavior as an original, deterministic HyperFrames scene for [SUBJECT]. Preserve legibility and validate every timed element.",
+      "licenseSignal": "Apache-2.0",
+      "stars": 640,
+      "lastPush": "2026-07-07",
+      "popularitySignal": "640 GitHub stars · active Jul 2026"
+    },
+    {
+      "id": "ecosystem:iart-ai:motion-skills",
+      "name": "iart-ai/motion-skills",
+      "title": "Motion Skills",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "open motion skills",
+      "description": "Fifty installable skills covering kinetic typography, data visualization, explainers, social video, WebGL and other motion techniques.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "open motion skills"
+      ],
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "installCommand": "npx skills add iart-ai/motion-skills",
+      "reusePrompt": "Select one Motion Skills technique for [VISUAL GOAL] and translate it into an original HyperFrames component for [SUBJECT]. Keep the motion seek-safe, avoid CSS-only time, and run the complete HyperFrames check.",
+      "licenseSignal": "MIT",
+      "stars": 327,
+      "lastPush": "2026-06-30",
+      "popularitySignal": "327 GitHub stars · active Jun 2026"
+    },
+    {
+      "id": "ecosystem:geekjourneyx:hyperframes-motion-director",
+      "name": "geekjourneyx/hyperframes-motion-director",
+      "title": "HyperFrames Motion Director",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "production director skill",
+      "description": "Chinese-first story, storyboard, vector-template and GSAP choreography workflow for product, article and README videos.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "production director skill"
+      ],
+      "sourceUrl": "https://github.com/geekjourneyx/hyperframes-motion-director",
+      "installCommand": "npx skills add geekjourneyx/hyperframes-motion-director",
+      "reusePrompt": "Use HyperFrames Motion Director to plan a [LANGUAGE] motion video for [SUBJECT]. Produce the storyboard, scene schema, vector system and motion map before implementation, then validate and visually review the result.",
+      "licenseSignal": "AGPL-3.0",
+      "stars": 383,
+      "lastPush": "2026-07-26",
+      "popularitySignal": "383 GitHub stars · active Jul 2026"
+    },
+    {
+      "id": "ecosystem:orkas-ai:orkas-videostudio",
+      "name": "Orkas-AI/Orkas-VideoStudio",
+      "title": "Orkas VideoStudio",
+      "kind": "ecosystem-source",
+      "collection": "ecosystem-sources",
+      "category": "local video studio",
+      "description": "Local-first agent video studio using HyperFrames for explainers, lower thirds, data visualizations, title cards and transitions.",
+      "tags": [
+        "ecosystem",
+        "github",
+        "local video studio"
+      ],
+      "sourceUrl": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "installCommand": "git clone https://github.com/Orkas-AI/Orkas-VideoStudio.git",
+      "reusePrompt": "Use Orkas VideoStudio as the planning and delivery shell for an original HyperFrames [VIDEO TYPE] about [SUBJECT]. Keep the composition local, preserve its validation gates, and review captions, audio and visual hierarchy before delivery.",
+      "licenseSignal": "MIT",
+      "stars": 518,
+      "lastPush": "2026-07-29",
+      "popularitySignal": "518 GitHub stars · active Jul 2026"
     }
   ]
 }

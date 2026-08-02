@@ -27,7 +27,7 @@ Visual and machine-readable catalog of official HyperFrames registry assets, bun
 
 | Metric | Count |
 | --- | ---: |
-| Items | 403 |
+| Items | 411 |
 | Motion Previews | 253 |
 | Official Blocks | 113 |
 | Official Components | 25 |
@@ -38,7 +38,7 @@ Visual and machine-readable catalog of official HyperFrames registry assets, bun
 | Prompt Recipes | 57 |
 | Effect Ids | 90 |
 | Production Projects | 28 |
-| Ecosystem Sources | 12 |
+| Ecosystem Sources | 20 |
 
 > Reuse rights vary by collection. Review the source repository and license field before copying an asset into production.
 
@@ -52,6 +52,7 @@ Cinematic logo reveal with piece-by-piece assembly, glow bloom, tagline fade-in,
 
 - ID: `official:block:logo-outro`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Branding
 - Tags: `branding`, `outro`, `logo`
 - Install: `npx hyperframes add logo-outro`
@@ -68,6 +69,7 @@ Auto-inverting text using mix-blend-mode: difference — flips between white and
 
 - ID: `official:component:caption-blend-difference`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `text`, `text-effect`, `effect`, `blend-mode`, `contrast`, `inversion`
 - Install: `npx hyperframes add caption-blend-difference`
@@ -82,6 +84,7 @@ Left-to-right clip-path wipe reveal per word
 
 - ID: `official:component:caption-clip-wipe`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `wipe`, `clip-path`, `reveal`
 - Install: `npx hyperframes add caption-clip-wipe`
@@ -96,6 +99,7 @@ Dual-font system with dramatic size contrast for emphasis words
 
 - ID: `official:component:caption-editorial-emphasis`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `editorial`, `typography`, `emphasis`
 - Install: `npx hyperframes add caption-editorial-emphasis`
@@ -110,6 +114,7 @@ Emoji integration with stroked text and horizontal squeeze entrance
 
 - ID: `official:component:caption-emoji-pop`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `emoji`, `social`
 - Install: `npx hyperframes add caption-emoji-pop`
@@ -124,6 +129,7 @@ RGB chromatic aberration with CRT scanline overlay
 
 - ID: `official:component:caption-glitch-rgb`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `glitch`, `cyber`, `tech`
 - Install: `npx hyperframes add caption-glitch-rgb`
@@ -138,6 +144,7 @@ Gradient-clipped text with elastic bounce entrance
 
 - ID: `official:component:caption-gradient-fill`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `gradient`, `colorful`
 - Install: `npx hyperframes add caption-gradient-fill`
@@ -152,6 +159,7 @@ Red background sweep behind each active word, TikTok-style
 
 - ID: `official:component:caption-highlight`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `highlight`, `social`, `tiktok`
 - Install: `npx hyperframes add caption-highlight`
@@ -166,6 +174,7 @@ Full-screen single-word display with alternating entrance directions
 
 - ID: `official:component:caption-kinetic-slam`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `kinetic`, `typography`, `slam`
 - Install: `npx hyperframes add caption-kinetic-slam`
@@ -180,6 +189,7 @@ Character scramble animation before text reveal
 
 - ID: `official:component:caption-matrix-decode`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `matrix`, `scramble`, `decode`
 - Install: `npx hyperframes add caption-matrix-decode`
@@ -194,6 +204,7 @@ Multi-color neon glow accents with wiggle drift animation
 
 - ID: `official:component:caption-neon-accent`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `neon`, `glow`, `accent`
 - Install: `npx hyperframes add caption-neon-accent`
@@ -208,6 +219,7 @@ Cyan and magenta neon glow with keyword accent colors
 
 - ID: `official:component:caption-neon-glow`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `neon`, `glow`, `gaming`
 - Install: `npx hyperframes add caption-neon-glow`
@@ -222,6 +234,7 @@ Behind-subject 3D text layering with vertical stretch effect
 
 - ID: `official:component:caption-parallax-layers`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `parallax`, `3d`, `depth`
 - Install: `npx hyperframes add caption-parallax-layers`
@@ -236,6 +249,7 @@ Keyword words trigger colored particle explosions
 
 - ID: `official:component:caption-particle-burst`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `particles`, `burst`, `effects`
 - Install: `npx hyperframes add caption-particle-burst`
@@ -250,6 +264,7 @@ Pill-shaped container with per-word karaoke color highlight
 
 - ID: `official:component:caption-pill-karaoke`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `karaoke`, `pill`
 - Install: `npx hyperframes add caption-pill-karaoke`
@@ -264,6 +279,7 @@ Flowing texture mask over large uppercase text — ships with 6 textures (lava, 
 
 - ID: `official:component:caption-texture`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `texture`, `mask`
 - Install: `npx hyperframes add caption-texture`
@@ -278,6 +294,7 @@ Elegant font-weight transition between caption lines
 
 - ID: `official:component:caption-weight-shift`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Captions
 - Tags: `captions`, `caption-style`, `minimal`, `typography`
 - Install: `npx hyperframes add caption-weight-shift`
@@ -292,6 +309,7 @@ Syntax-highlighted code on a lit, beveled 3D slab that rotates through real spac
 
 - ID: `official:block:code-3d-extrude`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `3d`, `webgl`, `developer`
 - Install: `npx hyperframes add code-3d-extrude`
@@ -308,6 +326,7 @@ An edit shown as a colored diff — removed lines collapse in red, added lines e
 
 - ID: `official:block:code-diff`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `diff`, `developer`
 - Install: `npx hyperframes add code-diff`
@@ -324,6 +343,7 @@ A highlight band sweeps across a target line while the surrounding context dims 
 
 - ID: `official:block:code-highlight`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `highlight`, `developer`
 - Install: `npx hyperframes add code-highlight`
@@ -340,6 +360,7 @@ One snippet transforms into another — tokens glide between positions, leavers 
 
 - ID: `official:block:code-morph`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `morph`, `refactor`, `developer`
 - Install: `npx hyperframes add code-morph`
@@ -356,6 +377,7 @@ Thousands of GPU points scatter through space and fly to the exact glyph pixels 
 
 - ID: `official:block:code-particle-assemble`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `particles`, `gpu`, `webgl`, `developer`
 - Install: `npx hyperframes add code-particle-assemble`
@@ -372,6 +394,7 @@ The camera scrolls a long file to bring a target line to center and spotlights i
 
 - ID: `official:block:code-scroll`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `scroll`, `developer`
 - Install: `npx hyperframes add code-scroll`
@@ -388,6 +411,7 @@ The code compiles into existence: a GPU fragment shader resolves it out of seede
 
 - ID: `official:block:code-shader-dissolve`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `shader`, `webgl`, `developer`
 - Install: `npx hyperframes add code-shader-dissolve`
@@ -404,6 +428,7 @@ Apple Terminal Basic profile: white background, black text, per-character typing
 
 - ID: `official:block:code-snippet-apple-terminal-basic`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-basic`
@@ -420,6 +445,7 @@ Apple Terminal Clear Dark profile: semi-transparent dark background, per-charact
 
 - ID: `official:block:code-snippet-apple-terminal-clear-dark`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-clear-dark`
@@ -436,6 +462,7 @@ Apple Terminal Clear Light profile: semi-transparent light background, per-chara
 
 - ID: `official:block:code-snippet-apple-terminal-clear-light`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-clear-light`
@@ -452,6 +479,7 @@ Apple Terminal Grass profile: black background with green text, per-character ty
 
 - ID: `official:block:code-snippet-apple-terminal-grass`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-grass`
@@ -468,6 +496,7 @@ Apple Terminal Homebrew profile: black background with bright green text and lim
 
 - ID: `official:block:code-snippet-apple-terminal-homebrew`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-homebrew`
@@ -484,6 +513,7 @@ Apple Terminal Man Page profile: pale yellow background with black text, per-cha
 
 - ID: `official:block:code-snippet-apple-terminal-man-page`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-man-page`
@@ -500,6 +530,7 @@ Apple Terminal Novel profile: warm parchment background with dark brown text, pe
 
 - ID: `official:block:code-snippet-apple-terminal-novel`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-novel`
@@ -516,6 +547,7 @@ Apple Terminal Ocean profile: deep blue background with white text, per-characte
 
 - ID: `official:block:code-snippet-apple-terminal-ocean`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-ocean`
@@ -532,6 +564,7 @@ Apple Terminal Pro profile: black background with grey text and lime green curso
 
 - ID: `official:block:code-snippet-apple-terminal-pro`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-pro`
@@ -548,6 +581,7 @@ Apple Terminal Red Sands profile: deep red background with sandy text, per-chara
 
 - ID: `official:block:code-snippet-apple-terminal-red-sands`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-red-sands`
@@ -564,6 +598,7 @@ Apple Terminal Silver Aerogel profile: dark grey background with white text, per
 
 - ID: `official:block:code-snippet-apple-terminal-silver-aerogel`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-silver-aerogel`
@@ -580,6 +615,7 @@ Apple Terminal Solid Colors profile: deep purple background with white text, per
 
 - ID: `official:block:code-snippet-apple-terminal-solid-colors`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `terminal`, `apple`, `apple-terminal`
 - Install: `npx hyperframes add code-snippet-apple-terminal-solid-colors`
@@ -596,6 +632,7 @@ VS Code workbench with per-character typing animation in the Dark 2026 theme. Fu
 
 - ID: `official:block:code-snippet-dark-2026`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-dark-2026`
@@ -612,6 +649,7 @@ VS Code workbench with per-character typing animation in the Dark Modern theme. 
 
 - ID: `official:block:code-snippet-dark-modern`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-dark-modern`
@@ -628,6 +666,7 @@ VS Code workbench with per-character typing animation in the Dark+ theme. Full e
 
 - ID: `official:block:code-snippet-dark-plus`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-dark-plus`
@@ -644,6 +683,7 @@ VS Code workbench with per-character typing animation in the High Contrast theme
 
 - ID: `official:block:code-snippet-high-contrast`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-high-contrast`
@@ -660,6 +700,7 @@ VS Code workbench with per-character typing animation in the High Contrast Light
 
 - ID: `official:block:code-snippet-high-contrast-light`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-high-contrast-light`
@@ -676,6 +717,7 @@ VS Code workbench with per-character typing animation in the Light 2026 theme. F
 
 - ID: `official:block:code-snippet-light-2026`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-light-2026`
@@ -692,6 +734,7 @@ VS Code workbench with per-character typing animation in the Light Modern theme.
 
 - ID: `official:block:code-snippet-light-modern`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-light-modern`
@@ -708,6 +751,7 @@ VS Code workbench with per-character typing animation in the Light+ theme. Full 
 
 - ID: `official:block:code-snippet-light-plus`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-light-plus`
@@ -724,6 +768,7 @@ VS Code workbench with per-character typing animation in the Monokai theme. Full
 
 - ID: `official:block:code-snippet-monokai`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-monokai`
@@ -740,6 +785,7 @@ VS Code workbench with per-character typing animation in the Solarized Light the
 
 - ID: `official:block:code-snippet-solarized-light`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-solarized-light`
@@ -756,6 +802,7 @@ VS Code workbench with per-character typing animation in the Visual Studio Dark 
 
 - ID: `official:block:code-snippet-visual-studio-dark`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-visual-studio-dark`
@@ -772,6 +819,7 @@ VS Code workbench with per-character typing animation in the Visual Studio Light
 
 - ID: `official:block:code-snippet-visual-studio-light`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `developer`, `showcase`, `vscode`
 - Install: `npx hyperframes add code-snippet-visual-studio-light`
@@ -788,6 +836,7 @@ Discrete code snippets fly in from the side and assemble into a stacked program,
 
 - ID: `official:block:code-snippet-flight`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `flight`, `developer`
 - Install: `npx hyperframes add code-snippet-flight`
@@ -804,6 +853,7 @@ Token-streamed typing reveal with a caret that tracks the frontier — determini
 
 - ID: `official:block:code-typing`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Code motion
 - Tags: `code`, `code-animation`, `typing`, `developer`
 - Install: `npx hyperframes add code-typing`
@@ -820,6 +870,7 @@ Animated bar + line chart with staggered reveal, NYT-style typography, and value
 
 - ID: `official:block:data-chart`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `chart`, `statistics`
 - Install: `npx hyperframes add data-chart`
@@ -836,6 +887,7 @@ Animated decision tree with SVG connectors, sticky-note nodes, cursor interactio
 
 - ID: `official:block:flowchart`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `diagram`, `flowchart`, `interactive`
 - Install: `npx hyperframes add flowchart`
@@ -852,6 +904,7 @@ Portrait animated decision tree with SVG connectors, sticky-note nodes, cursor i
 
 - ID: `official:block:flowchart-vertical`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `diagram`, `flowchart`, `interactive`, `portrait`
 - Install: `npx hyperframes add flowchart-vertical`
@@ -868,6 +921,7 @@ Realistic map zoom into North Korea with a red scribble circle, locked-down pop-
 
 - ID: `official:block:north-korea-locked-down`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `showcase`, `map`, `annotation`, `youtube`, `kinetic`
 - Install: `npx hyperframes add north-korea-locked-down`
@@ -884,6 +938,7 @@ Apple-style realistic map animation with a plane flying from New York to Paris, 
 
 - ID: `official:block:nyc-paris-flight`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `showcase`, `travel`, `map`, `youtube`, `sfx`
 - Install: `npx hyperframes add nyc-paris-flight`
@@ -900,6 +955,7 @@ Animated Spain choropleth by autonomous community with staggered reveals and gra
 
 - ID: `official:block:spain-map`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `map`, `geography`, `spain`, `europe`, `choropleth`
 - Install: `npx hyperframes add spain-map`
@@ -916,6 +972,7 @@ Animated US bubble map with proportional city markers, value callouts, and conne
 
 - ID: `official:block:us-map-bubble`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `map`, `geography`, `usa`, `bubble`, `cities`
 - Install: `npx hyperframes add us-map-bubble`
@@ -932,6 +989,7 @@ Animated connection arcs between US cities over a base map — composable origin
 
 - ID: `official:block:us-map-flow`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `map`, `geography`, `usa`, `flow`, `connections`, `arcs`
 - Install: `npx hyperframes add us-map-flow`
@@ -948,6 +1006,7 @@ Animated hexagonal tile grid map — each state as an equal-weight hex with data
 
 - ID: `official:block:us-map-hex`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `map`, `geography`, `usa`, `hexgrid`, `tilegrid`
 - Install: `npx hyperframes add us-map-hex`
@@ -964,6 +1023,7 @@ Animated US choropleth map with staggered state reveals, value labels, and gradi
 
 - ID: `official:block:us-map`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `map`, `geography`, `usa`, `choropleth`
 - Install: `npx hyperframes add us-map`
@@ -980,6 +1040,7 @@ Animated world choropleth with country-by-country reveal, tooltip labels, and ro
 
 - ID: `official:block:world-map`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Data & maps
 - Tags: `data`, `map`, `geography`, `world`, `choropleth`
 - Install: `npx hyperframes add world-map`
@@ -996,6 +1057,7 @@ Responsive REC, battery, editable date placeholder, and timeline-driven counter 
 
 - ID: `official:block:camcorder-hud`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Effects & overlays
 - Tags: `camcorder`, `camera`, `recording`, `hud`, `overlay`, `creator`, `media-treatment-overlay`
 - Install: `npx hyperframes add camcorder-hud`
@@ -1012,6 +1074,7 @@ Animated film grain texture overlay using CSS keyframes — adds warmth and anal
 
 - ID: `official:component:grain-overlay`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Effects & overlays
 - Tags: `texture`, `grain`, `overlay`, `film`
 - Install: `npx hyperframes add grain-overlay`
@@ -1026,6 +1089,7 @@ Velocity-driven motion blur — samples element position each frame and applies 
 
 - ID: `official:component:motion-blur`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Effects & overlays
 - Tags: `effect`, `motion-blur`, `velocity`, `animation`, `physics`
 - Install: `npx hyperframes add motion-blur`
@@ -1040,6 +1104,7 @@ Animated light sweep across text or elements using a CSS gradient mask — ideal
 
 - ID: `official:component:shimmer-sweep`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Effects & overlays
 - Tags: `text`, `shimmer`, `highlight`, `effect`
 - Install: `npx hyperframes add shimmer-sweep`
@@ -1054,6 +1119,7 @@ CSS luminance masks that cut holes through letterforms - 66 pre-built texture ma
 
 - ID: `official:component:texture-mask-text`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Effects & overlays
 - Tags: `text`, `text-effect`, `effect`, `texture`, `mask`
 - Install: `npx hyperframes add texture-mask-text`
@@ -1067,6 +1133,7 @@ Cinematic radial vignette overlay using a pure-CSS gradient — darkens the edge
 
 - ID: `official:component:vignette`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Effects & overlays
 - Tags: `vignette`, `overlay`, `cinematic`, `effect`
 - Install: `npx hyperframes add vignette`
@@ -1081,6 +1148,7 @@ Cardless lower third for footage overlay: name rises, an accent rule draws left-
 
 - ID: `official:block:lt-accent-underline`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `minimal`
 - Install: `npx hyperframes add lt-accent-underline`
@@ -1097,6 +1165,7 @@ News-style lower third with tight-fit text boxes: white headline bar with red dr
 
 - ID: `official:block:lower-third-bild`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `broadcast`, `lower-third`, `news`, `overlay`
 - Install: `npx hyperframes add lower-third-bild`
@@ -1113,6 +1182,7 @@ High-energy podcast lower third: solid dark block wipes in, uppercase name slams
 
 - ID: `official:block:lt-bold-block`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `bold`
 - Install: `npx hyperframes add lt-bold-block`
@@ -1129,6 +1199,7 @@ Minimal white-card lower third for podcasts/interviews: accent tab, name + role,
 
 - ID: `official:block:lt-clean-bar`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`
 - Install: `npx hyperframes add lt-clean-bar`
@@ -1145,6 +1216,7 @@ High-energy lower third: bold accent-color block slides in with overshoot, conde
 
 - ID: `official:block:lt-color-block`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `bold`
 - Install: `npx hyperframes add lt-color-block`
@@ -1161,6 +1233,7 @@ Charcoal card lower third for bright footage: name, drawn accent underline, role
 
 - ID: `official:block:lt-dark-card`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `dark`
 - Install: `npx hyperframes add lt-dark-card`
@@ -1177,6 +1250,7 @@ Cardless lower third with an accent eyebrow/kicker tag, heavy name, and a drawn 
 
 - ID: `official:block:lt-kicker-name`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `bold`
 - Install: `npx hyperframes add lt-kicker-name`
@@ -1193,6 +1267,7 @@ Cardless lower third: an accent sweep crosses and clip-path-reveals a heavy name
 
 - ID: `official:block:lt-mask-reveal`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `bold`
 - Install: `npx hyperframes add lt-mask-reveal`
@@ -1209,6 +1284,7 @@ Cardless lower third with a vertical accent bar; condensed display name + mono r
 
 - ID: `official:block:lt-side-rule`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `minimal`
 - Install: `npx hyperframes add lt-side-rule`
@@ -1225,6 +1301,7 @@ Rounded white pill lower third for podcasts/interviews: status dot, name + role,
 
 - ID: `official:block:lt-soft-pill`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `minimal`
 - Install: `npx hyperframes add lt-soft-pill`
@@ -1241,6 +1318,7 @@ Two stacked bars: a dark name bar wipes from the left, an accent role bar wipes 
 
 - ID: `official:block:lt-stack-bars`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `podcast`, `interview`, `bold`
 - Install: `npx hyperframes add lt-stack-bars`
@@ -1257,6 +1335,7 @@ Premium broadcast-style lower-third ticker with live label, headline ribbon, and
 
 - ID: `official:block:news-ticker`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `lower-third`, `overlay`, `news`, `ticker`
 - Install: `npx hyperframes add news-ticker`
@@ -1273,6 +1352,7 @@ Animated YouTube subscribe lower third with avatar and channel info
 
 - ID: `official:block:yt-lower-third`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Lower thirds
 - Tags: `social`, `overlay`, `youtube`
 - Install: `npx hyperframes add yt-lower-third`
@@ -1289,6 +1369,7 @@ Apple-style finance counter that counts from $0 to $10,000, flashes green, and b
 
 - ID: `official:block:apple-money-count`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `showcase`, `finance`, `kinetic`, `youtube`, `sfx`
 - Install: `npx hyperframes add apple-money-count`
@@ -1305,6 +1386,7 @@ Timeline-driven paper, tape, and flash dressing for a freeze-frame or background
 
 - ID: `official:block:freeze-frame-dressing`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `freeze-frame`, `cutout`, `scrapbook`, `paper`, `social`, `overlay`, `media-treatment-overlay`
 - Install: `npx hyperframes add freeze-frame-dressing`
@@ -1321,6 +1403,7 @@ Animated Instagram follow overlay with profile card and follow button
 
 - ID: `official:block:instagram-follow`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `social`, `overlay`, `instagram`
 - Install: `npx hyperframes add instagram-follow`
@@ -1337,6 +1420,7 @@ Animated Instagram follow overlay with profile card and follow button
 
 - ID: `official:block:ios26-liquid-glass`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `liquid-glass-html-in-canvas`, `webgpu`, `3d`, `iphone`, `ios26`, `notifications`, `gltf`, `html-in-canvas`
 - Install: `npx hyperframes add ios26-liquid-glass`
@@ -1353,6 +1437,7 @@ Frosted glass notification cards floating over an aurora shader background
 
 - ID: `official:block:liquid-glass-notification`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `html-in-canvas`, `liquid-glass-html-in-canvas`, `webgpu`
 - Install: `npx hyperframes add liquid-glass-notification`
@@ -1369,6 +1454,7 @@ Animated macOS-style notification banner with app icon and message
 
 - ID: `official:block:macos-notification`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `social`, `overlay`, `notification`
 - Install: `npx hyperframes add macos-notification`
@@ -1385,6 +1471,7 @@ Animated Reddit post card overlay with upvotes and comments
 
 - ID: `official:block:reddit-post`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `social`, `overlay`, `reddit`
 - Install: `npx hyperframes add reddit-post`
@@ -1401,6 +1488,7 @@ Animated Spotify now-playing card with album art and progress bar
 
 - ID: `official:block:spotify-card`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `social`, `overlay`, `spotify`
 - Install: `npx hyperframes add spotify-card`
@@ -1417,6 +1505,7 @@ Animated TikTok follow overlay with profile card and follow button
 
 - ID: `official:block:tiktok-follow`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `social`, `overlay`, `tiktok`
 - Install: `npx hyperframes add tiktok-follow`
@@ -1433,6 +1522,7 @@ Snappy Apple-style YouTube insert showing a phone finding and installing a frien
 
 - ID: `official:block:vpn-youtube-spot`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `app`, `showcase`, `youtube`, `sfx`
 - Install: `npx hyperframes add vpn-youtube-spot`
@@ -1449,6 +1539,7 @@ Animated X/Twitter post card overlay with engagement metrics
 
 - ID: `official:block:x-post`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Social UI
 - Tags: `social`, `overlay`, `twitter`
 - Install: `npx hyperframes add x-post`
@@ -1465,6 +1556,7 @@ Warm AI creator intro sequence that resolves into an X follow card for @_blue_sw
 
 - ID: `official:block:blue-sweater-intro-video`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Story showcases
 - Tags: `showcase`, `ai`, `creator`, `sfx`
 - Install: `npx hyperframes add blue-sweater-intro-video`
@@ -1481,6 +1573,7 @@ Showcase of 3D perspective flip and rotate transitions
 
 - ID: `official:block:transitions-3d`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-3d`
@@ -1497,6 +1590,7 @@ Showcase of blur-based transitions between scenes
 
 - ID: `official:block:transitions-blur`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-blur`
@@ -1513,6 +1607,7 @@ Shader transition with chromatic aberration radial split
 
 - ID: `official:block:chromatic-radial-split`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add chromatic-radial-split`
@@ -1529,6 +1624,7 @@ Shader transition with dramatic zoom blur
 
 - ID: `official:block:cinematic-zoom`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add cinematic-zoom`
@@ -1545,6 +1641,7 @@ Showcase of cover/uncover slide transitions
 
 - ID: `official:block:transitions-cover`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-cover`
@@ -1561,6 +1658,7 @@ Shader transition with cross-warped morphing
 
 - ID: `official:block:cross-warp-morph`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add cross-warp-morph`
@@ -1577,6 +1675,7 @@ Showcase of destructive break-apart transitions
 
 - ID: `official:block:transitions-destruction`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-destruction`
@@ -1593,6 +1692,7 @@ Showcase of dissolve and fade transitions
 
 - ID: `official:block:transitions-dissolve`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-dissolve`
@@ -1609,6 +1709,7 @@ Showcase of warp and distortion transitions
 
 - ID: `official:block:transitions-distortion`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-distortion`
@@ -1625,6 +1726,7 @@ Shader transition with fractal noise domain warping
 
 - ID: `official:block:domain-warp-dissolve`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add domain-warp-dissolve`
@@ -1641,6 +1743,7 @@ Finite neutral-warm light layers for a seek-safe camera-flash cut or social reve
 
 - ID: `official:block:editorial-flash-overlay`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `flash`, `editorial`, `social`, `light`, `transition`, `overlay`, `media-treatment-overlay`
 - Install: `npx hyperframes add editorial-flash-overlay`
@@ -1657,6 +1760,7 @@ Shader transition with white flash crossfade
 
 - ID: `official:block:flash-through-white`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add flash-through-white`
@@ -1673,6 +1777,7 @@ Shader transition with digital glitch artifacts
 
 - ID: `official:block:glitch`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add glitch`
@@ -1689,6 +1794,7 @@ Shader transition with gravitational lensing distortion
 
 - ID: `official:block:gravitational-lens`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add gravitational-lens`
@@ -1705,6 +1811,7 @@ Transition effect where the screen dissolves into a grid of squares that fade ou
 
 - ID: `official:component:grid-pixelate-wipe`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `wipe`, `grid`, `pixelate`
 - Install: `npx hyperframes add grid-pixelate-wipe`
@@ -1719,6 +1826,7 @@ Showcase of grid-based tile transitions
 
 - ID: `official:block:transitions-grid`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-grid`
@@ -1735,6 +1843,7 @@ Shader transition with cinematic light leak overlay
 
 - ID: `official:block:light-leak`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add light-leak`
@@ -1751,6 +1860,7 @@ Showcase of light-based glow and flash transitions
 
 - ID: `official:block:transitions-light`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-light`
@@ -1767,6 +1877,7 @@ Showcase of mechanical shutter and iris transitions
 
 - ID: `official:block:transitions-mechanical`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-mechanical`
@@ -1783,6 +1894,7 @@ Finite CSS light-leak overlay for memory beats and motivated transitions
 
 - ID: `official:block:organic-light-leak-overlay`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `light-leak`, `film`, `memory`, `transition`, `overlay`, `media-treatment-overlay`
 - Install: `npx hyperframes add organic-light-leak-overlay`
@@ -1799,6 +1911,7 @@ Showcase of miscellaneous creative transitions
 
 - ID: `official:block:transitions-other`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-other`
@@ -1815,6 +1928,7 @@ Reveal transition — focus card scales down from full frame as siblings paralla
 
 - ID: `official:component:parallax-unzoom`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `reveal`, `unzoom`, `parallax`, `grid`, `hero`
 - Install: `npx hyperframes add parallax-unzoom`
@@ -1829,6 +1943,7 @@ Center card scales up to fill the frame while siblings parallax outward — insp
 
 - ID: `official:component:parallax-zoom`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `zoom`, `parallax`, `grid`, `hero`
 - Install: `npx hyperframes add parallax-zoom`
@@ -1843,6 +1958,7 @@ Showcase of push and slide transitions
 
 - ID: `official:block:transitions-push`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-push`
@@ -1859,6 +1975,7 @@ Showcase of radial wipe and reveal transitions
 
 - ID: `official:block:transitions-radial`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-radial`
@@ -1875,6 +1992,7 @@ Shader transition with ridged turbulence burn effect
 
 - ID: `official:block:ridged-burn`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add ridged-burn`
@@ -1891,6 +2009,7 @@ Shader transition with concentric ripple wave distortion
 
 - ID: `official:block:ripple-waves`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add ripple-waves`
@@ -1907,6 +2026,7 @@ Showcase of scale and zoom transitions
 
 - ID: `official:block:transitions-scale`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `showcase`
 - Install: `npx hyperframes add transitions-scale`
@@ -1923,6 +2043,7 @@ Shader transition with signed distance field iris reveal
 
 - ID: `official:block:sdf-iris`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add sdf-iris`
@@ -1939,6 +2060,7 @@ Shader transition with swirling vortex distortion
 
 - ID: `official:block:swirl-vortex`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add swirl-vortex`
@@ -1955,6 +2077,7 @@ Shader transition with heat haze thermal distortion
 
 - ID: `official:block:thermal-distortion`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add thermal-distortion`
@@ -1971,6 +2094,7 @@ Dramatic text reveal with cursor glow, chromatic shadow rays, and directional li
 
 - ID: `official:block:vfx-text-cursor`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `html-in-canvas`, `text`, `shader`, `cursor`, `chromatic`
 - Install: `npx hyperframes add vfx-text-cursor`
@@ -1987,6 +2111,7 @@ Shader transition simulating a fast camera whip pan
 
 - ID: `official:block:whip-pan`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: Transitions
 - Tags: `transition`, `shader`
 - Install: `npx hyperframes add whip-pan`
@@ -2003,6 +2128,7 @@ Gooey text morph — cycles through an editable word list using SVG threshold + 
 
 - ID: `official:component:morph-text`
 - Kind: `component`
+- License signal: Apache-2.0
 - Category: Utility
 - Tags: `text`, `text-effect`, `typography`, `morph`, `gooey`, `kinetic`, `animation`
 - Install: `npx hyperframes add morph-text`
@@ -2017,6 +2143,7 @@ Perspective 3D reveal animation for UI elements
 
 - ID: `official:block:ui-3d-reveal`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `showcase`, `3d`, `reveal`
 - Install: `npx hyperframes add ui-3d-reveal`
@@ -2033,6 +2160,7 @@ Fitness app product showcase with three floating smartphone screens
 
 - ID: `official:block:app-showcase`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `showcase`, `app`, `3d`
 - Install: `npx hyperframes add app-showcase`
@@ -2049,6 +2177,7 @@ Real GLTF iPhone 15 Pro Max and MacBook Pro models with live HTML-in-Canvas scre
 
 - ID: `official:block:vfx-iphone-device`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `3d`, `device`, `iphone`, `macbook`, `gltf`
 - Install: `npx hyperframes add vfx-iphone-device`
@@ -2065,6 +2194,7 @@ Organic liquid simulation with vertex displacement on a subdivided plane. HTML c
 
 - ID: `official:block:vfx-liquid-background`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `liquid`, `webgl`, `displacement`, `background`
 - Install: `npx hyperframes add vfx-liquid-background`
@@ -2081,6 +2211,7 @@ VFX composition block
 
 - ID: `official:block:vfx-liquid-glass`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `webgl`
 - Install: `npx hyperframes add vfx-liquid-glass`
@@ -2097,6 +2228,7 @@ Frosted glass context menu panel drifting over an aurora shader background
 
 - ID: `official:block:liquid-glass-context-menu`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `liquid-glass-html-in-canvas`, `webgpu`
 - Install: `npx hyperframes add liquid-glass-context-menu`
@@ -2113,6 +2245,7 @@ Frosted glass media control panels spreading over an aurora shader background
 
 - ID: `official:block:liquid-glass-media-controls`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `liquid-glass-html-in-canvas`, `webgpu`
 - Install: `npx hyperframes add liquid-glass-media-controls`
@@ -2129,6 +2262,7 @@ Frosted glass stat cards, showcase panel and pill chips over an aurora shader ba
 
 - ID: `official:block:liquid-glass-widgets`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `liquid-glass-html-in-canvas`, `webgpu`
 - Install: `npx hyperframes add liquid-glass-widgets`
@@ -2145,6 +2279,7 @@ Frosted glass stat cards, showcase panel and pill chips over an aurora shader ba
 
 - ID: `official:block:macos-tahoe-liquid-glass`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `3d`, `macos`, `tahoe`, `gltf`
 - Install: `npx hyperframes add macos-tahoe-liquid-glass`
@@ -2161,6 +2296,7 @@ VFX composition block
 
 - ID: `official:block:vfx-magnetic`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `webgl`
 - Install: `npx hyperframes add vfx-magnetic`
@@ -2177,6 +2313,7 @@ VFX composition block
 
 - ID: `official:block:vfx-portal`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `webgl`
 - Install: `npx hyperframes add vfx-portal`
@@ -2193,6 +2330,7 @@ VFX composition block
 
 - ID: `official:block:vfx-shatter`
 - Kind: `block`
+- License signal: Apache-2.0
 - Category: VFX & 3D
 - Tags: `html-in-canvas`, `webgl`
 - Install: `npx hyperframes add vfx-shatter`
@@ -2213,6 +2351,7 @@ Cream aesthetic with grain texture
 
 - ID: `official:example:warm-grain`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example warm-grain`
 - Duration: 10s
@@ -2228,6 +2367,7 @@ Playful elastic animations
 
 - ID: `official:example:play-mode`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example play-mode`
 - Duration: 10s
@@ -2243,6 +2383,7 @@ Structured grid layout
 
 - ID: `official:example:swiss-grid`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example swiss-grid`
 - Duration: 10s
@@ -2258,6 +2399,7 @@ Bold typography with red accents
 
 - ID: `official:example:vignelli`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example vignelli`
 - Duration: 10s
@@ -2273,6 +2415,7 @@ Animated flowchart with branching paths
 
 - ID: `official:example:decision-tree`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example decision-tree`
 - Duration: 15s
@@ -2288,6 +2431,7 @@ Bold kinetic typography promo
 
 - ID: `official:example:kinetic-type`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example kinetic-type`
 - Duration: 15s
@@ -2303,6 +2447,7 @@ Multi-scene product showcase with SVG assets
 
 - ID: `official:example:product-promo`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example product-promo`
 - Duration: 20s
@@ -2318,6 +2463,7 @@ Animated data chart in print editorial style
 
 - ID: `official:example:nyt-graph`
 - Kind: `starter-example`
+- License signal: Apache-2.0
 - Category: Starter examples
 - Install: `npx hyperframes init my-video --example nyt-graph`
 - Duration: 15s
@@ -2337,6 +2483,7 @@ Soft melodic chime — gentle positive beat: success/confirmation or a lighthear
 
 - ID: `media:sfx:chime`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "chime"`
@@ -2349,6 +2496,7 @@ Quiet short click — low-key UI tap / soft selection. Short accent, sync exactl
 
 - ID: `media:sfx:click-soft`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "click-soft"`
@@ -2361,6 +2509,7 @@ Crisp UI click — button press, toggle, selection. Short accent, sync exactly t
 
 - ID: `media:sfx:click`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "click"`
@@ -2373,6 +2522,7 @@ Negative / error tone — failure state, a 'wrong' beat, or a glitchy interrupti
 
 - ID: `media:sfx:error`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "error"`
@@ -2385,6 +2535,7 @@ Punchy digital glitch — hard-cut accent or sudden reveal. Trigger on the hit; 
 
 - ID: `media:sfx:glitch-1`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "glitch-1"`
@@ -2397,6 +2548,7 @@ Harsh, longer glitch — chaotic / jarring transition or a distorted reveal.
 
 - ID: `media:sfx:glitch-2`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "glitch-2"`
@@ -2409,6 +2561,7 @@ Low-key glitch texture — subtle digital shift, minimal transition that sits un
 
 - ID: `media:sfx:glitch-3`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "glitch-3"`
@@ -2421,6 +2574,7 @@ Bass impact hit — logo/hero snap, headline slam. Trigger on the visual landing
 
 - ID: `media:sfx:impact-bass-1`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "impact-bass-1"`
@@ -2433,6 +2587,7 @@ Bass impact with a short swell — brief anticipation then a deep hit. Place so 
 
 - ID: `media:sfx:impact-bass-2`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "impact-bass-2"`
@@ -2445,6 +2600,7 @@ Single key press — one keystroke / terminal-input beat. Short accent, sync to 
 
 - ID: `media:sfx:key-press`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "key-press"`
@@ -2457,6 +2613,7 @@ Notification chime — alert, message-in, toast/badge appears. Sync to the eleme
 
 - ID: `media:sfx:notification`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "notification"`
@@ -2469,6 +2626,7 @@ Sharp electronic ping — punchy accent on a key reveal or data point. Sync to t
 
 - ID: `media:sfx:ping`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "ping"`
@@ -2481,6 +2639,7 @@ Quick pop — element appear/spawn, chip/tag/badge in. Small precise accent, syn
 
 - ID: `media:sfx:pop`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "pop"`
@@ -2493,6 +2652,7 @@ Long cinematic riser (~10s build, peak at the end). Trigger at (climax_time − 
 
 - ID: `media:sfx:riser`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "riser"`
@@ -2505,6 +2665,7 @@ Bright sparkle / shimmer — magical reveal or 'shine' highlight on a hero eleme
 
 - ID: `media:sfx:sparkle`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "sparkle"`
@@ -2517,6 +2678,7 @@ Typing burst (~1.5s of keys) — keyboard / code typing reveal, text-being-typed
 
 - ID: `media:sfx:typing`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "typing"`
@@ -2529,6 +2691,7 @@ Cinematic whoosh build (~5.5s) — sweeping scene transition. Align so the swell
 
 - ID: `media:sfx:whoosh-cinematic`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "whoosh-cinematic"`
@@ -2541,6 +2704,7 @@ Short whoosh — quick swipe/slide accent, fast element move, snappy transition.
 
 - ID: `media:sfx:whoosh-short`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "whoosh-short"`
@@ -2553,6 +2717,7 @@ Punchy whoosh/impact — fast reveal or hard transition accent. Sync to the moti
 
 - ID: `media:sfx:whoosh`
 - Kind: `sound-effect`
+- License signal: See official repository
 - Category: Audio
 - Tags: `audio`, `sfx`
 - Resolve: `resolve --type sfx --intent "whoosh"`
@@ -2569,6 +2734,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:bar-chart-grow`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `柱状图`, `增长`, `对比`, `多系列`
 - Duration: 6s
@@ -2583,6 +2749,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:number-counter`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `数字`, `计数器`, `滚动`, `KPI`, `里程碑`
 - Duration: 5s
@@ -2597,6 +2764,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:line-chart-draw`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `折线图`, `趋势`, `时间序列`, `绘制动画`
 - Duration: 7s
@@ -2611,6 +2779,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:metric-pulse`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `数据`, `增长`, `里程碑`, `横屏`
 - Duration: 6s
@@ -2625,6 +2794,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:big-number-card`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `数字`, `结论`, `效率`, `知识视频`
 - Duration: 5s
@@ -2639,6 +2809,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:before-after-stat`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `前后对比`, `效率`, `数字`, `方法论`
 - Duration: 5.5s
@@ -2653,6 +2824,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:horizontal-bar-compare`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `条形图`, `对比`, `方法`, `百分比`
 - Duration: 5.5s
@@ -2667,6 +2839,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:top-rank-list`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `排名`, `Top3`, `列表`, `权重`
 - Duration: 5.5s
@@ -2681,6 +2854,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:turning-point-line`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 数据可视化
 - Tags: `趋势`, `拐点`, `折线`, `增长`
 - Duration: 6s
@@ -2695,6 +2869,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:source-citation-card`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `引用`, `来源`, `证据`, `数据`
 - Duration: 5s
@@ -2709,6 +2884,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:stat-duel`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 透明叠加
 - Tags: `对比`, `百分比`, `透明`, `纪录片`
 - Duration: 5s
@@ -2723,6 +2899,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:status-split`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 透明叠加
 - Tags: `对照`, `章节`, `透明`, `转折`
 - Duration: 5s
@@ -2737,6 +2914,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:number-impact`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 透明叠加
 - Tags: `数字`, `刻度`, `百分比`, `透明`
 - Duration: 5s
@@ -2751,6 +2929,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:concept-spotlight`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `概念`, `解释`, `术语`, `透明`
 - Duration: 5s
@@ -2765,6 +2944,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:three-step-flow`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `步骤`, `流程`, `教程`, `透明`
 - Duration: 6s
@@ -2779,6 +2959,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:myth-fact-swap`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `误区`, `纠正`, `反转`, `透明`
 - Duration: 5.5s
@@ -2793,6 +2974,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:key-point-marker`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `重点`, `标注`, `金句`, `透明`
 - Duration: 4.5s
@@ -2807,6 +2989,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:checklist-pop`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `清单`, `勾选`, `总结`, `透明`
 - Duration: 5s
@@ -2821,6 +3004,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:timeline-scan`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `时间线`, `阶段`, `演变`, `透明`
 - Duration: 5.5s
@@ -2835,6 +3019,7 @@ License signal: **No license detected** · 20 entries
 
 - ID: `community:motion-library:cause-chain`
 - Kind: `motion-template`
+- License signal: No license detected
 - Category: 知识讲解
 - Tags: `因果`, `机制`, `解释`, `透明`
 - Duration: 5.5s
@@ -2853,6 +3038,7 @@ Cycling two-column layout. Each cycle reveals a paired achievement (left, green)
 
 - ID: `community:educational-catalog:01-achievements-challenges`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 12s
 - Poster: [preview](/assets/community/education/01-achievements-challenges.jpg)
@@ -2866,6 +3052,7 @@ Central letter circle that swaps letters as content cycles through steps. Text p
 
 - ID: `community:educational-catalog:03-circle-lift`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 18s
 - Poster: [preview](/assets/community/education/03-circle-lift.jpg)
@@ -2879,6 +3066,7 @@ Central letter circle that swaps letters as content cycles through steps. Text p
 
 - ID: `community:educational-catalog:04-code-of-ethics`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 32.5s
 - Poster: [preview](/assets/community/education/04-code-of-ethics.jpg)
@@ -2892,6 +3080,7 @@ Central letter circle that swaps letters as content cycles through steps. Text p
 
 - ID: `community:educational-catalog:05-contingency-plan`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 15s
 - Poster: [preview](/assets/community/education/05-contingency-plan.jpg)
@@ -2905,6 +3094,7 @@ Responsive grid of cells. Each cell animates from showing a large number to reve
 
 - ID: `community:educational-catalog:06-contrasting-grid`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 16s
 - Poster: [preview](/assets/community/education/06-contrasting-grid.jpg)
@@ -2918,6 +3108,7 @@ Horizontal timeline with milestone dots. Each milestone highlights in turn, cycl
 
 - ID: `community:educational-catalog:07-curved-timeline`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 17.5s
 - Poster: [preview](/assets/community/education/07-curved-timeline.jpg)
@@ -2931,6 +3122,7 @@ Cards layout. Each card expands in turn to show detail text. Non-active cards sh
 
 - ID: `community:educational-catalog:08-executive-summary`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 12s
 - Poster: [preview](/assets/community/education/08-executive-summary.jpg)
@@ -2944,6 +3136,7 @@ Left sidebar lists questions cycling through active states. Right panel shows th
 
 - ID: `community:educational-catalog:09-faqs`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 24s
 - Poster: [preview](/assets/community/education/09-faqs.jpg)
@@ -2957,6 +3150,7 @@ Left sidebar shows numbered item badges cycling through active states. Right pan
 
 - ID: `community:educational-catalog:10-four-ways-skills`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 17s
 - Poster: [preview](/assets/community/education/10-four-ways-skills.jpg)
@@ -2970,6 +3164,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 
 - ID: `community:educational-catalog:11-freelancer-tips`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 16s
 - Poster: [preview](/assets/community/education/11-freelancer-tips.jpg)
@@ -2983,6 +3178,7 @@ Animated bar chart showing current vs target scores across multiple performance 
 
 - ID: `community:educational-catalog:12-gap-analysis`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 8.5s
 - Poster: [preview](/assets/community/education/12-gap-analysis.jpg)
@@ -2996,6 +3192,7 @@ Animated bar chart showing current vs target scores across multiple performance 
 
 - ID: `community:educational-catalog:13-johari-window`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 12s
 - Poster: [preview](/assets/community/education/13-johari-window.jpg)
@@ -3009,6 +3206,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 
 - ID: `community:educational-catalog:14-medical-tabs`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 12s
 - Poster: [preview](/assets/community/education/14-medical-tabs.jpg)
@@ -3022,6 +3220,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 
 - ID: `community:educational-catalog:15-process-flow`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 21s
 - Poster: [preview](/assets/community/education/15-process-flow.jpg)
@@ -3035,6 +3234,7 @@ Icon sidebar with cycling definitions. Active icon pulses with accent colour; de
 
 - ID: `community:educational-catalog:16-terms-definitions`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 16s
 - Poster: [preview](/assets/community/education/16-terms-definitions.jpg)
@@ -3048,6 +3248,7 @@ Road SVG with milestone markers. Active milestone highlights in accent colour wi
 
 - ID: `community:educational-catalog:17-transformation-map`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 17s
 - Poster: [preview](/assets/community/education/17-transformation-map.jpg)
@@ -3061,6 +3262,7 @@ Step list on left with numbered badges; detail card on right cycles through step
 
 - ID: `community:educational-catalog:18-trial-flow`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 16s
 - Poster: [preview](/assets/community/education/18-trial-flow.jpg)
@@ -3074,6 +3276,7 @@ Animated chart with stage dots that highlight as content cycles through Tuckman'
 
 - ID: `community:educational-catalog:19-tuckman-model`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 23s
 - Poster: [preview](/assets/community/education/19-tuckman-model.jpg)
@@ -3087,6 +3290,7 @@ Two-column layout presenting Blue Ocean Strategy's eliminate/reduce vs raise/cre
 
 - ID: `community:educational-catalog:20-value-innovation`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 base
 - Duration: 7s
 - Poster: [preview](/assets/community/education/20-value-innovation.jpg)
@@ -3100,6 +3304,7 @@ Responsive grid of cells. Each cell animates from showing a large number to reve
 
 - ID: `community:educational-catalog:contrasting-grid-ripple`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 16s
 - Poster: [preview](/assets/community/education/contrasting-grid-ripple.jpg)
@@ -3113,6 +3318,7 @@ Cards layout. Each card expands in turn to show detail text. Non-active cards sh
 
 - ID: `community:educational-catalog:executive-summary-signal-board-launchfix`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 12s
 - Poster: [preview](/assets/community/education/executive-summary-signal-board-launchfix.jpg)
@@ -3126,6 +3332,7 @@ Left sidebar lists questions cycling through active states. Right panel shows th
 
 - ID: `community:educational-catalog:faqs-light-leak`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 24s
 - Poster: [preview](/assets/community/education/faqs-light-leak.jpg)
@@ -3139,6 +3346,7 @@ Left sidebar shows numbered item badges cycling through active states. Right pan
 
 - ID: `community:educational-catalog:four-ways-skills-contingency-style`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 17s
 - Poster: [preview](/assets/community/education/four-ways-skills-contingency-style.jpg)
@@ -3152,6 +3360,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 
 - ID: `community:educational-catalog:freelancer-tips-chromatic-radial`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 16s
 - Poster: [preview](/assets/community/education/freelancer-tips-chromatic-radial.jpg)
@@ -3165,6 +3374,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 
 - ID: `community:educational-catalog:freelancer-tips-claude-editorial`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 16s
 - Poster: [preview](/assets/community/education/freelancer-tips-claude-editorial.jpg)
@@ -3178,6 +3388,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 
 - ID: `community:educational-catalog:johari-window-safex-cockpit`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 12s
 - Poster: [preview](/assets/community/education/johari-window-safex-cockpit.jpg)
@@ -3191,6 +3402,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 
 - ID: `community:educational-catalog:medical-tabs-sdf-iris`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 21s
 - Poster: [preview](/assets/community/education/medical-tabs-sdf-iris.jpg)
@@ -3204,6 +3416,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 
 - ID: `community:educational-catalog:process-flow-bounce-wow`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 21s
 - Poster: [preview](/assets/community/education/process-flow-bounce-wow.jpg)
@@ -3217,6 +3430,7 @@ Icon sidebar with cycling definitions. Active icon pulses with accent colour; de
 
 - ID: `community:educational-catalog:terms-definitions-edu-whip`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 16s
 - Poster: [preview](/assets/community/education/terms-definitions-edu-whip.jpg)
@@ -3230,6 +3444,7 @@ Road SVG with milestone markers. Active milestone highlights in accent colour wi
 
 - ID: `community:educational-catalog:transformation-map-flight-mode`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 17s
 - Poster: [preview](/assets/community/education/transformation-map-flight-mode.jpg)
@@ -3243,6 +3458,7 @@ Step list on left with numbered badges; detail card on right cycles through step
 
 - ID: `community:educational-catalog:trial-flow-three-d-reveal`
 - Kind: `educational-template`
+- License signal: MIT
 - Category: V4 variant
 - Duration: 18s
 - Poster: [preview](/assets/community/education/trial-flow-three-d-reveal.jpg)
@@ -3260,6 +3476,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:3d-extrude-spin`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/3d-extrude-spin.jpg)
@@ -3273,6 +3490,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:afterimage-echo-trail`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Vfx
 - Duration: 4s
 - Poster: [preview](/assets/community/prompt-bank/afterimage-echo-trail.jpg)
@@ -3286,6 +3504,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:agent-task-stream`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5.5s
 - Poster: [preview](/assets/community/prompt-bank/agent-task-stream.jpg)
@@ -3299,6 +3518,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:ai-scorecard-panel`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/ai-scorecard-panel.jpg)
@@ -3312,6 +3532,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:audio-reactive-ripple`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5.4s
 - Poster: [preview](/assets/community/prompt-bank/audio-reactive-ripple.jpg)
@@ -3325,6 +3546,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:aurora-glass-panels`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5.5s
 - Poster: [preview](/assets/community/prompt-bank/aurora-glass-panels.jpg)
@@ -3338,6 +3560,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:bar-chart-grow`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 7s
 - Poster: [preview](/assets/community/prompt-bank/bar-chart-grow.jpg)
@@ -3351,6 +3574,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:bar-chart-race`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 7s
 - Poster: [preview](/assets/community/prompt-bank/bar-chart-race.jpg)
@@ -3364,6 +3588,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:before-after-wipe`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/before-after-wipe.jpg)
@@ -3377,6 +3602,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:behind-subject-ghost`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 4.1s
 - Poster: [preview](/assets/community/prompt-bank/behind-subject-ghost.jpg)
@@ -3390,6 +3616,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:cascade-path-text`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5.2s
 - Poster: [preview](/assets/community/prompt-bank/cascade-path-text.jpg)
@@ -3403,6 +3630,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:circle-swallow-takeover`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Transitions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/circle-swallow-takeover.jpg)
@@ -3416,6 +3644,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:claw-grab-miss`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5.5s
 - Poster: [preview](/assets/community/prompt-bank/claw-grab-miss.jpg)
@@ -3429,6 +3658,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:conveyor-stages`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5.3s
 - Poster: [preview](/assets/community/prompt-bank/conveyor-stages.jpg)
@@ -3442,6 +3672,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:countup-dashboard`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 6.5s
 - Poster: [preview](/assets/community/prompt-bank/countup-dashboard.jpg)
@@ -3455,6 +3686,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:cta-end-card`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/cta-end-card.jpg)
@@ -3468,6 +3700,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:cursor-ui-performance`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5.8s
 - Poster: [preview](/assets/community/prompt-bank/cursor-ui-performance.jpg)
@@ -3481,6 +3714,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:donut-sweep`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/donut-sweep.jpg)
@@ -3494,6 +3728,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:drop-anything-stack`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/drop-anything-stack.jpg)
@@ -3507,6 +3742,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:exploded-view`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 7s
 - Poster: [preview](/assets/community/prompt-bank/exploded-view.jpg)
@@ -3520,6 +3756,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:feature-callout-ad`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 7s
 - Poster: [preview](/assets/community/prompt-bank/feature-callout-ad.jpg)
@@ -3533,6 +3770,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:feature-orbit-logo`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/feature-orbit-logo.jpg)
@@ -3546,6 +3784,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:frame-breakout`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/frame-breakout.jpg)
@@ -3559,6 +3798,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:hero-slam`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 6.7s
 - Poster: [preview](/assets/community/prompt-bank/hero-slam.jpg)
@@ -3572,6 +3812,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:highlighter-pills`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/highlighter-pills.jpg)
@@ -3585,6 +3826,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:impact-shockwave`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Vfx
 - Duration: 4.4s
 - Poster: [preview](/assets/community/prompt-bank/impact-shockwave.jpg)
@@ -3598,6 +3840,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:interlock-stack`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/interlock-stack.jpg)
@@ -3611,6 +3854,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:iris-porthole-reveal`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Transitions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/iris-porthole-reveal.jpg)
@@ -3624,6 +3868,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:keyword-path-sting`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/keyword-path-sting.jpg)
@@ -3637,6 +3882,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:kinetic-wordmark-slam`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/kinetic-wordmark-slam.jpg)
@@ -3650,6 +3896,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:line-chart-draw`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 8s
 - Poster: [preview](/assets/community/prompt-bank/line-chart-draw.jpg)
@@ -3663,6 +3910,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:liquid-fill-reveal`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/liquid-fill-reveal.jpg)
@@ -3676,6 +3924,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:liquid-metaball-morph`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/liquid-metaball-morph.jpg)
@@ -3689,6 +3938,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:morph-match-cut`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Transitions
 - Duration: 5.6s
 - Poster: [preview](/assets/community/prompt-bank/morph-match-cut.jpg)
@@ -3702,6 +3952,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:neon-flicker-on`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 3.5s
 - Poster: [preview](/assets/community/prompt-bank/neon-flicker-on.jpg)
@@ -3715,6 +3966,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:orb-equation-card`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/orb-equation-card.jpg)
@@ -3728,6 +3980,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:particle-assembly`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/particle-assembly.jpg)
@@ -3741,6 +3994,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:phone-mockup-ad`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/phone-mockup-ad.jpg)
@@ -3754,6 +4008,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:pictograph-isotype`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/pictograph-isotype.jpg)
@@ -3767,6 +4022,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:price-drop-stamp`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/price-drop-stamp.jpg)
@@ -3780,6 +4036,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:prompt-bar-hero`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 4.5s
 - Poster: [preview](/assets/community/prompt-bank/prompt-bar-hero.jpg)
@@ -3793,6 +4050,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:rackfocus-blur`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5.1s
 - Poster: [preview](/assets/community/prompt-bank/rackfocus-blur.jpg)
@@ -3806,6 +4064,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:review-social-proof`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Product Ads
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/review-social-proof.jpg)
@@ -3819,6 +4078,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:rgb-glitch-caption`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 4s
 - Poster: [preview](/assets/community/prompt-bank/rgb-glitch-caption.jpg)
@@ -3832,6 +4092,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:rgb-split-sting`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 2.5s
 - Poster: [preview](/assets/community/prompt-bank/rgb-split-sting.jpg)
@@ -3845,6 +4106,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:rune-sigil-circle`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Vfx
 - Duration: 5.2s
 - Poster: [preview](/assets/community/prompt-bank/rune-sigil-circle.jpg)
@@ -3858,6 +4120,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:scatter-fullbleed`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/scatter-fullbleed.jpg)
@@ -3871,6 +4134,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:script-poster-stack`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/script-poster-stack.jpg)
@@ -3884,6 +4148,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:split-edge-captions`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/split-edge-captions.jpg)
@@ -3897,6 +4162,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:stroke-glow-reveal`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Logo
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/stroke-glow-reveal.jpg)
@@ -3910,6 +4176,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:text-behind-text`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/text-behind-text.jpg)
@@ -3923,6 +4190,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:timeline-milestones`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Data
 - Duration: 7s
 - Poster: [preview](/assets/community/prompt-bank/timeline-milestones.jpg)
@@ -3936,6 +4204,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:video-wall-mosaic`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5.5s
 - Poster: [preview](/assets/community/prompt-bank/video-wall-mosaic.jpg)
@@ -3949,6 +4218,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:word-halo`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 5.1s
 - Poster: [preview](/assets/community/prompt-bank/word-halo.jpg)
@@ -3962,6 +4232,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:word-pop-karaoke`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 6s
 - Poster: [preview](/assets/community/prompt-bank/word-pop-karaoke.jpg)
@@ -3975,6 +4246,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:wordmark-morph`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Trailer
 - Duration: 5s
 - Poster: [preview](/assets/community/prompt-bank/wordmark-morph.jpg)
@@ -3988,6 +4260,7 @@ No description supplied.
 
 - ID: `community:prompt-bank:zpunch-camera-fly`
 - Kind: `motion-recipe`
+- License signal: CC BY-NC-SA 4.0
 - Category: Captions
 - Duration: 4s
 - Poster: [preview](/assets/community/prompt-bank/zpunch-camera-fly.jpg)
@@ -4005,6 +4278,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.karaoke.scale-pop`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4016,6 +4290,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.karaoke.color-pop`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4027,6 +4302,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.karaoke.hebrew-rtl`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4038,6 +4314,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.karaoke.subtle`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4049,6 +4326,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.entrance.scatter`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4060,6 +4338,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.exit.collapse`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4071,6 +4350,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:captions.karaoke.audio-reactive`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4082,6 +4362,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:marker.highlight`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4093,6 +4374,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:marker.circle`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4104,6 +4386,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:marker.burst`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4115,6 +4398,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:marker.scribble`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4126,6 +4410,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:marker.sketchout`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4137,6 +4422,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:card.glass-light`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4148,6 +4434,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:card.glass-dark`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4159,6 +4446,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:card.entrance.tilt-pop`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4170,6 +4458,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:card.inner-stagger`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4181,6 +4470,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:card.idle-float`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4192,6 +4482,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.swiss-pulse`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4203,6 +4494,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.velvet-standard`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4214,6 +4506,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.deconstructed`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4225,6 +4518,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.maximalist-type`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4236,6 +4530,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.data-drift`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4247,6 +4542,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.soft-signal`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4258,6 +4554,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.folk-frequency`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4269,6 +4566,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.shadow-cut`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4280,6 +4578,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.brutalist`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4291,6 +4590,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.vaporwave`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4302,6 +4602,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.cyberpunk`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4313,6 +4614,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.glassmorphism`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4324,6 +4626,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.editorial`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4335,6 +4638,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:style.neon-sign`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4346,6 +4650,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.blur-crossfade`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4357,6 +4662,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.push-slide`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4368,6 +4674,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.zoom-through`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4379,6 +4686,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.glitch`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4390,6 +4698,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.circle-iris`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4401,6 +4710,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.whip-pan`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4412,6 +4722,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.light-leak`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4423,6 +4734,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.staggered-blocks`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4434,6 +4746,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.shutter`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4445,6 +4758,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:transition.color-dip`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4456,6 +4770,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:text.split-reveal`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4467,6 +4782,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:text.typewriter`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4478,6 +4794,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:text.slam`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4489,6 +4806,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:text.counter`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4500,6 +4818,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:data.fill-bar`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4511,6 +4830,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:data.progress-ring`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4522,6 +4842,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:data.audio-bars`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4533,6 +4854,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:data.big-stat`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4544,6 +4866,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.impact`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4555,6 +4878,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.bass-drop`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4566,6 +4890,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.whoosh`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4577,6 +4902,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.riser`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4588,6 +4914,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.ding`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4599,6 +4926,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.glitch`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4610,6 +4938,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:sfx.typing`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4621,6 +4950,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:archetype.screen-share`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: archetype
 - Tags: `effect`, `archetype`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4632,6 +4962,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:archetype.selfie`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: archetype
 - Tags: `effect`, `archetype`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4643,6 +4974,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.easing.back-out`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4654,6 +4986,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.stagger.center`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4665,6 +4998,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.split.chars`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4676,6 +5010,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.split.words`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4687,6 +5022,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.split.lines`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4698,6 +5034,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.timeline.labels`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4709,6 +5046,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.motion-path`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4720,6 +5058,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:gsap.audio-reactive`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4731,6 +5070,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:device.iphone.scroll`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4742,6 +5082,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:device.iphone.notif`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4753,6 +5094,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:device.macbook.walkthrough`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4764,6 +5106,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:device.watch.ring`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4775,6 +5118,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.glitch-text`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4786,6 +5130,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.morph-blob`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4797,6 +5142,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.odometer`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4808,6 +5154,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.particles`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4819,6 +5166,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.code-typing`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4830,6 +5178,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.svg-draw`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4841,6 +5190,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.beam-sweep`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4852,6 +5202,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.kinetic-marquee`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4863,6 +5214,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.aurora-text`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4874,6 +5226,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:magic.spotlight`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4885,6 +5238,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:three.torus-knot`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4896,6 +5250,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:three.particle-cloud`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4907,6 +5262,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:three.extruded-text`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4918,6 +5274,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:three.css-cards`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4929,6 +5286,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:charts.bar-race`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4940,6 +5298,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:charts.line`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4951,6 +5310,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:charts.donut`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4962,6 +5322,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:charts.radar`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4973,6 +5334,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:charts.world-map`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4984,6 +5346,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 
 - ID: `community:yuv-effects:charts.sparklines`
 - Kind: `effect-id`
+- License signal: MIT stated on catalog page; verify repository
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
@@ -4999,6 +5362,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:HF-heygen-stripe`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/HF-heygen-stripe)
@@ -5010,6 +5374,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:claude-paper-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/claude-paper-launch)
@@ -5021,6 +5386,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:cloud-render-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/cloud-render-launch)
@@ -5032,6 +5398,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:figma-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/figma-launch)
@@ -5043,6 +5410,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:frame-md-launch-storyboard`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/frame-md-launch-storyboard)
@@ -5054,6 +5422,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:hyperframes-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/hyperframes-launch)
@@ -5065,6 +5434,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:inspector-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/inspector-launch)
@@ -5076,6 +5446,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:k3-promo`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/k3-promo)
@@ -5087,6 +5458,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:pr-to-video-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/pr-to-video-launch)
@@ -5098,6 +5470,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:sfx-music-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/sfx-music-launch)
@@ -5109,6 +5482,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:spacex-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/spacex-launch)
@@ -5120,6 +5494,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:texture-launch-video`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/texture-launch-video)
@@ -5131,6 +5506,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:timeline-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/timeline-launch)
@@ -5142,6 +5518,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:variables-launch`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/variables-launch)
@@ -5153,6 +5530,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:vfx-heygen-combined`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/vfx-heygen-combined)
@@ -5164,6 +5542,7 @@ Finished HyperFrames production composition from the HeyGen launches repository.
 
 - ID: `community:production-reference:launches:website-to-hyperframes`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Official launches
 - Tags: `launch`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/website-to-hyperframes)
@@ -5175,6 +5554,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:aisoc-app-release`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-app-release)
@@ -5186,6 +5566,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:aisoc-hype`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-hype)
@@ -5197,6 +5578,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:aisoc-lesson-5-1`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-lesson-5-1)
@@ -5208,6 +5590,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:claude-edit-intro`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/claude-edit-intro)
@@ -5219,6 +5602,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:clickup-demo`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/clickup-demo)
@@ -5230,6 +5614,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:first-agent-promo`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/first-agent-promo)
@@ -5241,6 +5626,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:golden-ratio-demo`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/golden-ratio-demo)
@@ -5252,6 +5638,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:hyperframes-sizzle`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/hyperframes-sizzle)
@@ -5263,6 +5650,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:linear-promo-30s`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/linear-promo-30s)
@@ -5274,6 +5662,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:may-shorts-18`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-18)
@@ -5285,6 +5674,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:may-shorts-19`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-19)
@@ -5296,6 +5686,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 - ID: `community:production-reference:student-kit:may-shorts-6`
 - Kind: `production-reference`
+- License signal: Varies by source; verify before reuse
 - Category: Student kit
 - Tags: `student`, `production`, `reference`
 - Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-6)
@@ -5303,7 +5694,7 @@ Finished learning composition from the HyperFrames Student Kit.
 
 ## Verified Ecosystem Sources
 
-License signal: **Varies by repository** · 12 entries
+License signal: **Varies by repository** · 20 entries
 
 ### Official Launches
 
@@ -5311,6 +5702,7 @@ The source compositions behind HeyGen product-launch films.
 
 - ID: `ecosystem:heygen-com:hyperframes-launches`
 - Kind: `ecosystem-source`
+- License signal: No license detected
 - Category: production compositions
 - Tags: `ecosystem`, `github`, `production compositions`
 - Install: `git clone https://github.com/heygen-com/hyperframes-launches.git`
@@ -5323,6 +5715,7 @@ Finished learning projects covering SaaS promos, social shorts and motion studie
 
 - ID: `ecosystem:nateherkai:hyperframes-student-kit`
 - Kind: `ecosystem-source`
+- License signal: MIT code; AIS brand assets excluded
 - Category: finished projects
 - Tags: `ecosystem`, `github`, `finished projects`
 - Install: `git clone https://github.com/nateherkai/hyperframes-student-kit.git`
@@ -5335,6 +5728,7 @@ Parameterized charts, counters, comparisons and knowledge-explainer overlays.
 
 - ID: `ecosystem:nutllwhy:hyperframes-motion-library`
 - Kind: `ecosystem-source`
+- License signal: No license detected
 - Category: motion templates
 - Tags: `ecosystem`, `github`, `motion templates`
 - Install: `git clone https://github.com/nutllwhy/hyperframes-motion-library.git`
@@ -5347,6 +5741,7 @@ Variable-native education and training layouts with rendered previews.
 
 - ID: `ecosystem:dgcruzing:hyperslides-hyperframes-educational-catalog`
 - Kind: `ecosystem-source`
+- License signal: MIT
 - Category: V4 templates
 - Tags: `ecosystem`, `github`, `V4 templates`
 - Install: `git clone https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog.git`
@@ -5359,6 +5754,7 @@ Named prompts with animated references for captions, data, branding and VFX.
 
 - ID: `ecosystem:cindyxu1030:xiaolan-prompt-bank`
 - Kind: `ecosystem-source`
+- License signal: CC BY-NC-SA 4.0
 - Category: visual recipes
 - Tags: `ecosystem`, `github`, `visual recipes`
 - Install: `git clone https://github.com/cindyxu1030/xiaolan-prompt-bank.git`
@@ -5371,6 +5767,7 @@ A live HyperFrames-compatible effect catalog with stable IDs.
 
 - ID: `ecosystem:hoodini:effects-yuv-ai`
 - Kind: `ecosystem-source`
+- License signal: MIT stated on catalog page; verify repository
 - Category: live effect IDs
 - Tags: `ecosystem`, `github`, `live effect IDs`
 - Install: `git clone https://github.com/hoodini/effects-yuv-ai.git`
@@ -5383,6 +5780,7 @@ Ready-to-replicate briefs for product reveals, promos, captions, data and brande
 
 - ID: `ecosystem:nexu-io:open-design`
 - Kind: `ecosystem-source`
+- License signal: Apache-2.0 repository; per-asset attribution recorded
 - Category: HyperFrames prompt templates
 - Tags: `ecosystem`, `github`, `HyperFrames prompt templates`
 - Install: `git clone https://github.com/nexu-io/open-design.git`
@@ -5395,6 +5793,7 @@ Classic, Archon and Anthropic-style four-phase narrated short workflows.
 
 - ID: `ecosystem:coleam00:hyperframes-ai-video-generation`
 - Kind: `ecosystem-source`
+- License signal: No license detected
 - Category: vertical short templates
 - Tags: `ecosystem`, `github`, `vertical short templates`
 - Install: `git clone https://github.com/coleam00/hyperframes-ai-video-generation.git`
@@ -5407,6 +5806,7 @@ A Chinese-first tutorial-video toolkit with reusable HTML and CSS components.
 
 - ID: `ecosystem:chenyuxiaojin:cyxj-hyperframes`
 - Kind: `ecosystem-source`
+- License signal: MIT
 - Category: reusable components
 - Tags: `ecosystem`, `github`, `reusable components`
 - Install: `git clone https://github.com/chenyuxiaojin/cyxj-hyperframes.git`
@@ -5419,6 +5819,7 @@ Official Next.js preview and MP4 rendering starter using Vercel Sandbox and Blob
 
 - ID: `ecosystem:heygen-com:hyperframes-vercel-template`
 - Kind: `ecosystem-source`
+- License signal: Apache-2.0
 - Category: deployment starter
 - Tags: `ecosystem`, `github`, `deployment starter`
 - Install: `git clone https://github.com/heygen-com/hyperframes-vercel-template.git`
@@ -5431,6 +5832,7 @@ Official Workers, Containers and R2 starter with optional prompt-to-composition 
 
 - ID: `ecosystem:heygen-com:hyperframes-cloudflare-template`
 - Kind: `ecosystem-source`
+- License signal: Apache-2.0
 - Category: deployment starter
 - Tags: `ecosystem`, `github`, `deployment starter`
 - Install: `git clone https://github.com/heygen-com/hyperframes-cloudflare-template.git`
@@ -5443,9 +5845,138 @@ A 35–45 second line-reveal and gradual-colouring story-video pipeline.
 
 - ID: `ecosystem:xiejunjie524:handdraw-story-video`
 - Kind: `ecosystem-source`
+- License signal: MIT
 - Category: story template
 - Tags: `ecosystem`, `github`, `story template`
 - Install: `git clone https://github.com/xiejunjie524/handdraw-story-video.git`
 - Source: [repository or live catalog](https://github.com/xiejunjie524/handdraw-story-video)
 - Reuse prompt: Create a 35–45 second hand-drawn HyperFrames story about [STORY]. Use original illustrations, stage line reveals before gradual colour fills, keep narration and visual beats aligned, then run HyperFrames check and render an MP4.
+
+### OpenMontage
+
+Large agentic production system with HyperFrames routes for kinetic type, product films, website captures and rigged SVG character animation.
+
+- ID: `ecosystem:calesthio:openmontage`
+- Kind: `ecosystem-source`
+- License signal: AGPL-3.0
+- Category: production pipelines
+- Tags: `ecosystem`, `github`, `production pipelines`
+- GitHub stars at research date: 44669
+- Last push observed: 2026-07-24
+- Adoption signal: 44.7K GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/calesthio/OpenMontage.git`
+- Source: [repository or live catalog](https://github.com/calesthio/OpenMontage)
+- Reuse prompt: Use OpenMontage as a production-planning reference for a HyperFrames [VIDEO TYPE] about [SUBJECT]. Select the matching pipeline, keep the render runtime locked to HyperFrames, use only cleared media, and preserve its preflight and post-render quality gates.
+
+### Video Use
+
+Highly adopted video-editing skill that can generate animation overlays with HyperFrames, Remotion, Manim or PIL.
+
+- ID: `ecosystem:browser-use:video-use`
+- Kind: `ecosystem-source`
+- License signal: MIT
+- Category: agent editing skill
+- Tags: `ecosystem`, `github`, `agent editing skill`
+- GitHub stars at research date: 18312
+- Last push observed: 2026-07-01
+- Adoption signal: 18.3K GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/browser-use/video-use.git`
+- Source: [repository or live catalog](https://github.com/browser-use/video-use)
+- Reuse prompt: Use Video Use to plan an edit of [SOURCE FOOTAGE] and generate an original HyperFrames overlay package for [MESSAGE]. Keep the overlay timeline deterministic, use licensed media only, and inspect the final audio, captions and frame samples.
+
+### HTML Video
+
+Modern programmatic-video toolkit with 21 HTML templates, pluggable render engines and AI soundtrack support.
+
+- ID: `ecosystem:nexu-io:html-video`
+- Kind: `ecosystem-source`
+- License signal: Apache-2.0
+- Category: HTML video templates
+- Tags: `ecosystem`, `github`, `HTML video templates`
+- GitHub stars at research date: 4241
+- Last push observed: 2026-06-21
+- Adoption signal: 4.2K GitHub stars · active Jun 2026
+- Install: `git clone https://github.com/nexu-io/html-video.git`
+- Source: [repository or live catalog](https://github.com/nexu-io/html-video)
+- Reuse prompt: Choose the closest HTML Video template for [SUBJECT], adapt its visual system into a valid HyperFrames composition, replace all example media and copy, register seek-safe animation, and validate before rendering.
+
+### Brag
+
+Popular one-command HyperFrames skill for turning a finished software project into a short launch film with music and share copy.
+
+- ID: `ecosystem:latent-spaces:brag`
+- Kind: `ecosystem-source`
+- License signal: MIT
+- Category: launch-video workflow
+- Tags: `ecosystem`, `github`, `launch-video workflow`
+- GitHub stars at research date: 1034
+- Last push observed: 2026-08-02
+- Adoption signal: 1K GitHub stars · active Aug 2026
+- Install: `npx skills add https://github.com/latent-spaces/brag --skill brag`
+- Source: [repository or live catalog](https://github.com/latent-spaces/brag)
+- Reuse prompt: Use Brag to create an original short HyperFrames launch video for [PROJECT]. Ground the story in the actual product, capture only meaningful proof, replace bundled branding, and retain the final review and render checks.
+
+### Motion Anything
+
+Chat-native motion layer for animated pages and launch videos with live component-level editing and shader-driven looks.
+
+- ID: `ecosystem:nexu-io:motion-anything`
+- Kind: `ecosystem-source`
+- License signal: Apache-2.0
+- Category: agentic motion engine
+- Tags: `ecosystem`, `github`, `agentic motion engine`
+- GitHub stars at research date: 640
+- Last push observed: 2026-07-07
+- Adoption signal: 640 GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/nexu-io/motion-anything.git`
+- Source: [repository or live catalog](https://github.com/nexu-io/motion-anything)
+- Reuse prompt: Explore Motion Anything for a modern motion direction matching [FEELING], then recreate the chosen behavior as an original, deterministic HyperFrames scene for [SUBJECT]. Preserve legibility and validate every timed element.
+
+### Motion Skills
+
+Fifty installable skills covering kinetic typography, data visualization, explainers, social video, WebGL and other motion techniques.
+
+- ID: `ecosystem:iart-ai:motion-skills`
+- Kind: `ecosystem-source`
+- License signal: MIT
+- Category: open motion skills
+- Tags: `ecosystem`, `github`, `open motion skills`
+- GitHub stars at research date: 327
+- Last push observed: 2026-06-30
+- Adoption signal: 327 GitHub stars · active Jun 2026
+- Install: `npx skills add iart-ai/motion-skills`
+- Source: [repository or live catalog](https://github.com/iart-ai/motion-skills)
+- Reuse prompt: Select one Motion Skills technique for [VISUAL GOAL] and translate it into an original HyperFrames component for [SUBJECT]. Keep the motion seek-safe, avoid CSS-only time, and run the complete HyperFrames check.
+
+### HyperFrames Motion Director
+
+Chinese-first story, storyboard, vector-template and GSAP choreography workflow for product, article and README videos.
+
+- ID: `ecosystem:geekjourneyx:hyperframes-motion-director`
+- Kind: `ecosystem-source`
+- License signal: AGPL-3.0
+- Category: production director skill
+- Tags: `ecosystem`, `github`, `production director skill`
+- GitHub stars at research date: 383
+- Last push observed: 2026-07-26
+- Adoption signal: 383 GitHub stars · active Jul 2026
+- Install: `npx skills add geekjourneyx/hyperframes-motion-director`
+- Source: [repository or live catalog](https://github.com/geekjourneyx/hyperframes-motion-director)
+- Reuse prompt: Use HyperFrames Motion Director to plan a [LANGUAGE] motion video for [SUBJECT]. Produce the storyboard, scene schema, vector system and motion map before implementation, then validate and visually review the result.
+
+### Orkas VideoStudio
+
+Local-first agent video studio using HyperFrames for explainers, lower thirds, data visualizations, title cards and transitions.
+
+- ID: `ecosystem:orkas-ai:orkas-videostudio`
+- Kind: `ecosystem-source`
+- License signal: MIT
+- Category: local video studio
+- Tags: `ecosystem`, `github`, `local video studio`
+- GitHub stars at research date: 518
+- Last push observed: 2026-07-29
+- Adoption signal: 518 GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/Orkas-AI/Orkas-VideoStudio.git`
+- Source: [repository or live catalog](https://github.com/Orkas-AI/Orkas-VideoStudio)
+- Reuse prompt: Use Orkas VideoStudio as the planning and delivery shell for an original HyperFrames [VIDEO TYPE] about [SUBJECT]. Keep the composition local, preserve its validation gates, and review captions, audio and visual hierarchy before delivery.
 

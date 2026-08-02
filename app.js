@@ -8,6 +8,7 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const esc = (value = "") => String(value).replace(/[&<>'"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" })[char]);
   const fmtDimensions = (d) => d ? `${d.width}×${d.height}` : "Host-sized";
+  const fmtStars = (value) => value >= 1000 ? `${(value / 1000).toFixed(1).replace(".0", "")}K` : String(value || "");
   const humanize = (value = "") => String(value).replace(/^\d+-/, "").replaceAll("-", " ").replace(/\b\w/g, (character) => character.toUpperCase());
   const toast = $("#toast");
   let toastTimer;
@@ -317,7 +318,7 @@
   }
 
   function renderCommunity() {
-    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p><span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></article>`).join("");
+    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p>${repo.stars || repo.popularitySignal ? `<div class="repo-popularity"><strong>${repo.stars ? `★ ${fmtStars(repo.stars)}` : "Curated"}</strong><span>${esc(repo.popularitySignal || `Researched ${repo.lastPush || "2026"}`)}</span></div>` : ""}<span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></article>`).join("");
     const projectCard = (name, type) => {
       const title = humanize(name);
       const launch = type === "launch";

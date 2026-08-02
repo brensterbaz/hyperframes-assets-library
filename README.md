@@ -13,7 +13,7 @@ The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.
 - Motion previews for all 57 prompt-bank recipes and all 31 educational templates, with explicit play controls for touch and keyboard users.
 - 253 interactive motion previews in total, plus the existing 19 playable sound effects.
 - All 19 sound effects bundled with the official `media-use` skill.
-- Curated community research: 20 HyperFrames Motion Library templates, 31 V4 Hyperslides education templates, 57 Xiaolan prompt recipes, 90 YUV.AI effect IDs, 28 production projects, and 12 verified ecosystem sources.
+- Curated community research: 20 HyperFrames Motion Library templates, 31 V4 Hyperslides education templates, 57 Xiaolan prompt recipes, 90 YUV.AI effect IDs, 28 production projects, and 20 verified ecosystem sources.
 - Visible community component libraries appear first; the 12-source ecosystem ledger and 28 finished-project references follow them as research material.
 - Copyable reuse prompts are supplied for every starter, community entry, production reference, YUV effect ID, and ecosystem source.
 
@@ -25,22 +25,24 @@ The official catalog is complete for the pinned commit. The community section is
 - 125 official visual records: 62 canvas effects, 19 transitions, 11 shapes, 7 rough annotations, and 26 core, media, and integration utilities.
 - 22 official starter templates with distinct representative output demos tailored to each starter, plus 32 playable official `@remotion/sfx` constants.
 - 11 cached official transition videos, 62 cached official effect stills with inspection motion, and deterministic animated diagrams for components without an official motion preview.
-- Eleven researched community libraries, including Remocn, Remotion UI, Remotion Scenes, Clippkit, Curvable Motion, and Editor Pro Max.
+- 21 researched community libraries, including Remocn, Remotion UI, JSON Render, Claude Code Video Toolkit, Paper Collage Video, Locomotion, and Marketing Studio.
 - Every starter and community library includes a copyable scaffold/setup command and a tailored reuse prompt.
 - Sound cards stream the exact URLs exported by `@remotion/sfx`, provide explicit play/stop controls, and stop the previous effect when a new one begins.
 
-The browser contains 190 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
+The browser contains 200 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
 
 ## Three.js scope
 
 - Three.js `0.185.1` is pinned and vendored into the static build with the official `OrbitControls` addon.
 - 40 live procedural WebGL specimens cover geometry, materials, particles, lines, instancing, groups, vertex animation and game-world objects.
 - Every specimen supports drag-to-orbit, wheel zoom, right-drag pan, camera reset, pause, wireframe and light-level controls.
-- 42 researched free code libraries cover React, Vue, Svelte, XR, animation, physics, shaders, geometry, glTF pipelines, avatars and data visualization.
-- 27 game-asset, model, material, texture and HDRI sources are cataloged separately, with CC0 and per-asset licence signals kept explicit.
-- All 109 records include stable ingestion IDs and reusable prompts; code libraries also include copyable setup commands.
+- 52 researched free code libraries cover React, Vue, Svelte, XR, animation, physics, shaders, geometry, glTF pipelines, avatars, splats and game architecture.
+- 41 game-asset, model, material, texture and HDRI sources are cataloged separately, with CC0 and per-asset licence signals kept explicit.
+- All 133 records include stable ingestion IDs and reusable prompts; code libraries also include copyable setup commands.
 
 The specimens use generated geometry instead of redistributing third-party model files. See [`research/three-sources.json`](research/three-sources.json) for the source and licence ledger.
+
+GitHub stars, last-push dates, ratings and release dates are captured as dated discovery signals to help identify modern and well-liked sources. They are not permanent quality guarantees; recheck the linked source and licence before production use.
 
 ## Rebuild
 

@@ -308,6 +308,8 @@
 .rm-repo-index { color: var(--blue); font: 10px var(--mono); }
 .rm-repo-copy h3 { margin: 20px 0 9px; font: 25px/.95 var(--display); letter-spacing: -.04em; text-transform: uppercase; }
 .rm-repo-copy > p { margin: 0; color: var(--muted); font-size: 11px; }
+.rm-repo-signal { margin-top: 15px; padding: 9px 10px; display: flex; align-items: center; gap: 9px; background: var(--ink); color: white; font: 8px var(--mono); text-transform: uppercase; }
+.rm-repo-signal strong { color: var(--acid); font-size: 11px; white-space: nowrap; }.rm-repo-signal span{line-height:1.35;color:#d5d5d2}
 .rm-repo-count { margin: 18px 0; display: flex; align-items: baseline; gap: 9px; }
 .rm-repo-count strong { font: 38px var(--display); }.rm-repo-count span { font: 8px var(--mono); text-transform: uppercase; }
 .rm-example-list { display: flex; gap: 5px; flex-wrap: wrap; }
