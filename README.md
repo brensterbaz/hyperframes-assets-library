@@ -1,5 +1,7 @@
 # HyperFrames Asset Atlas
 
+**Live atlas:** [hyperframes-assets-library.vercel.app](https://hyperframes-assets-library.vercel.app)
+
 Open `index.html` for the visual document. It is designed to work from the filesystem and caches its preview imagery and sample audio locally.
 
 The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.md) for deployment settings and the Hermes, Obsidian and Mission Control ingestion endpoints.

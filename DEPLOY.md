@@ -27,15 +27,15 @@ The same settings are committed in `vercel.json`, so the dashboard normally disc
 
 ## Hermes and Mission Control endpoints
 
-Replace `https://YOUR-DEPLOYMENT.vercel.app` with the production URL.
+Production URL: [hyperframes-assets-library.vercel.app](https://hyperframes-assets-library.vercel.app)
 
 | Consumer | Preferred URL | Format |
 | --- | --- | --- |
-| Hermes routing | `https://YOUR-DEPLOYMENT.vercel.app/llms.txt` | Plain-text resource index |
-| Mission Control | `https://YOUR-DEPLOYMENT.vercel.app/api/catalog` | Structured JSON catalog |
-| Obsidian | `https://YOUR-DEPLOYMENT.vercel.app/obsidian` | Markdown with YAML frontmatter |
-| Monitoring | `https://YOUR-DEPLOYMENT.vercel.app/api/health` | JSON status and counts |
-| Human review | `https://YOUR-DEPLOYMENT.vercel.app/` | Interactive visual atlas |
+| Hermes routing | `https://hyperframes-assets-library.vercel.app/llms.txt` | Plain-text resource index |
+| Mission Control | `https://hyperframes-assets-library.vercel.app/api/catalog` | Structured JSON catalog |
+| Obsidian | `https://hyperframes-assets-library.vercel.app/obsidian` | Markdown with YAML frontmatter |
+| Monitoring | `https://hyperframes-assets-library.vercel.app/api/health` | JSON status and counts |
+| Human review | `https://hyperframes-assets-library.vercel.app/` | Interactive visual atlas |
 
 The machine endpoints allow cross-origin reads. Media paths are relative to the deployment origin. Every record has a stable `id`, `collection`, `kind`, `licenseSignal`, source URL, and any available poster, motion, or audio URL.
 
