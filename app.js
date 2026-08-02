@@ -303,6 +303,41 @@
     return `<button class="copy-prompt" type="button" data-copy="${esc(communityPrompt(item, label))}">Copy reuse prompt</button>`;
   }
 
+  function ecosystemVisualFamily(repo) {
+    const text = `${repo.name} ${repo.description}`.toLowerCase();
+    if (/vercel|cloudflare|deploy/.test(text)) return "deployment";
+    if (/hand-drawn|story/.test(text)) return "story";
+    if (/effect|yuv/.test(text)) return "effects";
+    if (/prompt|open design/.test(text)) return "prompt";
+    if (/student|education|tutorial|cyxj/.test(text)) return "education";
+    if (/motion library|motion anything|motion skills|motion director/.test(text)) return "motion";
+    if (/openmontage|video use|studio/.test(text)) return "studio";
+    if (/launch|brag|short/.test(text)) return "launch";
+    return "pipeline";
+  }
+
+  function ecosystemVisual(repo, index) {
+    const family = ecosystemVisualFamily(repo);
+    const initials = repo.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("").toUpperCase();
+    const familyLabel = ({deployment:"render route",story:"draw + colour",effects:"effect stack",prompt:"prompt → frames",education:"teaching scene",motion:"motion system",studio:"production timeline",launch:"launch sequence",pipeline:"video pipeline"})[family];
+    const scenes = {
+      launch: `<div class="repo-launch-product"><i></i><strong>${esc(initials)}</strong><span>NEW RELEASE</span></div><div class="repo-launch-copy"><b>Ship the story.</b><i></i><i></i></div>`,
+      education: `<div class="repo-lesson"><span>01 · CONCEPT</span><strong>${esc(repo.name.split(" ")[0])}</strong><i></i><i></i><i></i></div><div class="repo-lesson-score">84%</div>`,
+      motion: `<div class="repo-chart"><i></i><i></i><i></i><i></i><i></i></div><div class="repo-counter">${String(repo.count).padStart(2,"0")}</div><div class="repo-orbit"></div>`,
+      prompt: `<div class="repo-terminal"><span>› ${esc(familyLabel)}</span><i></i><i></i><i></i><b>GENERATE</b></div><div class="repo-prompt-card">${esc(initials)}</div>`,
+      effects: `<div class="repo-effect-orb"></div><div class="repo-effect-grid"></div><div class="repo-effect-name">FX / ${String(repo.count).padStart(2,"0")}</div>`,
+      deployment: `<div class="repo-cloud">CLOUD</div><div class="repo-deploy-node">HTML</div><div class="repo-deploy-node">MP4</div><i class="repo-deploy-route"></i>`,
+      story: `<svg class="repo-story-line" viewBox="0 0 220 120" aria-hidden="true"><path d="M16 96 C42 25 74 22 91 75 S143 118 160 48 S195 25 208 62"/><circle cx="91" cy="75" r="12"/><rect x="154" y="36" width="28" height="28" rx="5"/></svg><div class="repo-story-caption">LINE → COLOUR</div>`,
+      studio: `<div class="repo-monitor"><strong>${esc(initials)}</strong><i></i><i></i></div><div class="repo-studio-tracks"><i></i><i></i><i></i><b></b></div>`,
+      pipeline: `<div class="repo-pipeline-nodes"><i>01</i><i>02</i><i>03</i><i>04</i><span></span></div><strong class="repo-pipeline-mark">${esc(initials)}</strong>`
+    };
+    return `<div class="repo-visual repo-visual-${family}" style="--repo-order:${index}" role="img" aria-label="Representative animated ${esc(familyLabel)} diagram for ${esc(repo.name)}">
+      <div class="repo-visual-stage" aria-hidden="true">${scenes[family]}</div>
+      <span class="repo-visual-label">Representative workflow · ${esc(familyLabel)}</span>
+      <span class="repo-visual-time">00:${String((index % 9) + 3).padStart(2,"0")}</span>
+    </div>`;
+  }
+
   function motionCard(item) {
     return `<article class="community-card${item.video ? " has-motion" : ""}">
       ${communityVisual(item)}
@@ -318,7 +353,7 @@
   }
 
   function renderCommunity() {
-    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p>${repo.stars || repo.popularitySignal ? `<div class="repo-popularity"><strong>${repo.stars ? `★ ${fmtStars(repo.stars)}` : "Curated"}</strong><span>${esc(repo.popularitySignal || `Researched ${repo.lastPush || "2026"}`)}</span></div>` : ""}<span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></article>`).join("");
+    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card">${ecosystemVisual(repo, index)}<div class="repo-card-copy"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p>${repo.stars || repo.popularitySignal ? `<div class="repo-popularity"><strong>${repo.stars ? `★ ${fmtStars(repo.stars)}` : "Curated"}</strong><span>${esc(repo.popularitySignal || `Researched ${repo.lastPush || "2026"}`)}</span></div>` : ""}<span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div></article>`).join("");
     const projectCard = (name, type) => {
       const title = humanize(name);
       const launch = type === "launch";

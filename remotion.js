@@ -229,9 +229,42 @@
     }
   }
 
+  function repositoryVisualFamily(item) {
+    const text = `${item.title} ${item.description} ${(item.examples || []).join(" ")}`.toLowerCase();
+    if (/paper|collage/.test(text)) return "collage";
+    if (/podcast|talking head|testimonial/.test(text)) return "podcast";
+    if (/json|timeline|typed clip|manifest/.test(text)) return "timeline";
+    if (/brainrot|tiktok|instagram|short|reel|mobile caption/.test(text)) return "vertical";
+    if (/shader|webgl|aurora|grainient|liquid|particle/.test(text)) return "shader";
+    if (/chart|data viz|stats|digit roll|sprint review/.test(text)) return "data";
+    if (/product|browser|saas|website|marketing|launch|logo reveal/.test(text)) return "product";
+    if (/type|text|caption|glitch|matrix/.test(text)) return "type";
+    if (/template|scene|layout|registry|component/.test(text)) return "registry";
+    return "editor";
+  }
+
+  function repositoryDemo(item, index) {
+    const family = repositoryVisualFamily(item);
+    const mark = item.title.split(/\s+/).slice(0, 2).map((word) => word[0]).join("").toUpperCase();
+    const familyName = ({collage:"paper collage",podcast:"podcast edit",timeline:"generated timeline",vertical:"vertical short",shader:"shader scene",data:"data story",product:"product film",type:"kinetic type",registry:"component wall",editor:"video editor"})[family];
+    const scenes = {
+      collage: `<div class="rm-demo-paper paper-a"></div><div class="rm-demo-paper paper-b"></div><div class="rm-demo-paper paper-c"><strong>${esc(mark)}</strong></div><i class="rm-demo-tape"></i>`,
+      podcast: `<div class="rm-demo-speaker speaker-a"><i></i></div><div class="rm-demo-speaker speaker-b"><i></i></div><div class="rm-demo-wave">${waveform(item.title,18)}</div><strong class="rm-demo-caption">MAKE THE POINT</strong>`,
+      timeline: `<div class="rm-demo-program"><strong>${esc(mark)}</strong><i></i><i></i></div><div class="rm-demo-tracks"><span></span><span></span><span></span><b></b></div>`,
+      vertical: `<div class="rm-demo-phone"><div><strong>${esc(mark)}</strong><span>BIG CAPTIONS</span><i></i><i></i></div></div><div class="rm-demo-social"><i>♥</i><i>↗</i><i>•••</i></div>`,
+      shader: `<div class="rm-demo-mesh"></div><div class="rm-demo-shader-code"><span>uniform time</span><i></i><i></i></div><strong class="rm-demo-shader-mark">${esc(mark)}</strong>`,
+      data: `<div class="rm-demo-bars"><i></i><i></i><i></i><i></i><i></i></div><strong class="rm-demo-stat">${String(item.count).padStart(2,"0")}</strong><div class="rm-demo-axis"></div>`,
+      product: `<div class="rm-demo-browser"><span></span><div><strong>${esc(mark)}</strong><i></i><i></i><button>TRY IT</button></div></div><i class="rm-demo-cursor"></i>`,
+      type: `<div class="rm-demo-type"><span>KINETIC</span><strong>${esc(item.examples?.[0] || item.title)}</strong><i>FRAME ${String(index + 1).padStart(2,"0")}</i></div>`,
+      registry: `<div class="rm-demo-registry">${Array.from({length:6},(_,tile)=>`<i><b>${String(tile+1).padStart(2,"0")}</b><span></span></i>`).join("")}</div><strong class="rm-demo-registry-mark">${esc(mark)}</strong>`,
+      editor: `<div class="rm-demo-editor-preview"><strong>${esc(mark)}</strong></div><div class="rm-demo-editor-rail"><i></i><i></i><i></i></div><div class="rm-demo-editor-line"><span></span><b></b></div>`
+    };
+    return `<div class="rm-repo-demo rm-repo-demo-${family}" style="--repo-order:${index}" role="img" aria-label="Representative animated ${esc(familyName)} diagram for ${esc(item.title)}"><div class="rm-repo-demo-stage" aria-hidden="true">${scenes[family]}</div><span class="rm-repo-media-label">Representative demo · ${esc(familyName)}</span><span class="rm-repo-frame">F${String(index * 17 + 30).padStart(3,"0")}</span></div>`;
+  }
+
   function renderRepositories() {
     $("#remotion-repositories").innerHTML = data.repositories.map((item, index) => `<article class="rm-repository-card">
-      <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} gallery overview" loading="lazy" />` : diagram({...item, visual:index % 2 ? "three" : "lottie"})}</div>
+      <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} source gallery overview" loading="lazy" /><span class="rm-repo-media-label">Source gallery preview</span>` : repositoryDemo(item, index)}</div>
       <div class="rm-repo-copy"><span class="rm-repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
         ${item.stars || item.popularitySignal ? `<div class="rm-repo-signal"><strong>${item.stars ? `★ ${fmtStars(item.stars)}` : "CURATED"}</strong><span>${esc(item.popularitySignal || `Last push ${item.lastPush}`)}</span></div>` : ""}
         <div class="rm-repo-count"><strong>${esc(item.count)}</strong><span>${esc(item.countLabel)}</span></div>

@@ -136,24 +136,52 @@ function renderLibraryFilters() {
   const categories=["all",...new Set(data.codeLibraries.map((item)=>item.category))];
   $("#three-library-filters").innerHTML=categories.map((category)=>`<button type="button" data-library-category="${esc(category)}" class="${state.category===category?"active":""}">${esc(category)}${category==="all"?` · ${data.codeLibraries.length}`:""}</button>`).join("");
 }
+function libraryToSpecimen(item) {
+  const text=`${item.name} ${item.category} ${item.description}`.toLowerCase();
+  if (/img2threejs|procedural assets/.test(text)) return "polyhedra";
+  if (/racing|vehicle|car/.test(text)) return "car";
+  if (/avatar|vrm|talking|character/.test(text)) return "robot";
+  if (/voxel|terrain|world|game engine/.test(text)) return "terrain";
+  if (/physics|rapier|cannon|oimo|controller|game controls/.test(text)) return "capsule";
+  if (/particle|quarks|point cloud|splat|potree/.test(text)) return "particles";
+  if (/globe|force graph|data viz|geospatial/.test(text)) return "galaxy";
+  if (/xr|augmented|virtual reality|mindar|webxr/.test(text)) return "orbits";
+  if (/shader|postprocess|pathtracer|rendering|material|csm/.test(text)) return "glass";
+  if (/animation|tween|spring|theatre|camera/.test(text)) return "rings";
+  if (/text|font|ui|layout|flex/.test(text)) return "extrude";
+  if (/bvh|csg|spatial|geometry/.test(text)) return "lattice";
+  if (/gltf|loader|draco|meshopt|model viewer|asset pipeline|procedural asset/.test(text)) return "polyhedra";
+  if (/game architecture|entity-component|koota|yuka/.test(text)) return "village";
+  if (/framework|react|vue|svelte|core|stdlib|threepipe/.test(text)) return "torus-knot";
+  return "sphere";
+}
 function renderLibraries() {
   const query=state.query.trim().toLowerCase();const items=data.codeLibraries.filter((item)=>(state.category==="all"||item.category===state.category)&&(!query||[item.name,item.repo,item.category,item.description,item.license,item.popularitySignal,item.lastPush,item.stars].join(" ").toLowerCase().includes(query)));
-  $("#three-library-count").textContent=`${items.length} of ${data.codeLibraries.length} libraries`;
-  $("#three-library-grid").innerHTML=items.map((item)=>`<article class="three-library-card"><div class="card-meta"><span>${esc(item.category)}</span><span>${esc(item.license)}</span></div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"CURATED"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}<code>${esc(item.install)}</code><div class="three-card-actions"><button type="button" data-copy="${esc(item.install)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>`).join("");
+  $("#three-library-count").textContent=`${items.length} of ${data.codeLibraries.length} libraries · visualized`;
+  $("#three-library-grid").innerHTML=items.map((item)=>{const specimen=libraryToSpecimen(item);return `<article class="three-library-card"><button class="three-library-preview" type="button" data-live-preview="${esc(specimen)}" aria-label="Open representative ${esc(specimen)} specimen for ${esc(item.name)} in the live 3D workbench"><img data-library-thumbnail="${esc(specimen)}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Representative Three.js render for ${esc(item.name)}" /><span>${esc(item.category)} · representative render</span><i>Open live 3D ↗</i></button><div class="three-library-copy"><div class="card-meta"><span>${esc(item.category)}</span><span>${esc(item.license)}</span></div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"CURATED"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}<code>${esc(item.install)}</code><div class="three-card-actions"><button type="button" data-copy="${esc(item.install)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></article>`}).join("");
+  applyLibraryThumbnails();
   renderLibraryFilters();
+}
+function assetVisualKeys(item) {
+  const main=visualToSpecimen(item.visual||"model");
+  const supporting=({Nature:["terrain","rocks"],Buildings:["cottage","bridge"],Props:["barrel","coin"],Vehicles:["car","bridge"],Characters:["robot","capsule"],Materials:["glass","toon"],Dungeons:["treasure","castle"],General:["polyhedra","crate"]})[item.assetType]||["polyhedra","sphere"];
+  return [...new Set([main,...supporting,"sphere","polyhedra"])].slice(0,3);
 }
 function renderAssets() {
   const items=data.assetLibraries.filter((item)=>state.assetCategory==="all"||item.assetType===state.assetCategory);
-  $("#three-asset-count").textContent=`${items.length} of ${data.assetLibraries.length} free sources`;
+  $("#three-asset-count").textContent=`${items.length} of ${data.assetLibraries.length} free sources · 3-view aids`;
   $("#three-asset-filters").innerHTML=["all",...new Set(data.assetLibraries.map((item)=>item.assetType))].map((category)=>`<button type="button" data-asset-category="${esc(category)}" class="${state.assetCategory===category?"active":""}">${category==="all"?"All sources":esc(category)}</button>`).join("");
-  $("#three-asset-grid").innerHTML=items.map((item)=>`<article class="three-asset-card"><div class="three-asset-preview"><img data-asset-thumbnail="${esc(item.visual||"model")}" alt="Representative Three.js category preview for ${esc(item.name)}" /><span>${esc(item.assetType)} · representative preview</span></div><div class="three-asset-copy"><span class="asset-number">${String(item.index).padStart(2,"0")}</span><div><span class="three-license">${esc(item.license)}</span><h3>${esc(item.name)}</h3><strong>${esc(item.category)}</strong><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity asset-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"POPULAR"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}</div><div class="three-card-actions"><button type="button" data-copy="${esc(item.reusePrompt)}">Copy research prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">Browse assets ↗</a></div></div></article>`).join("");
+  $("#three-asset-grid").innerHTML=items.map((item)=>{const visuals=assetVisualKeys(item);return `<article class="three-asset-card"><button class="three-asset-preview" type="button" data-live-preview="${esc(visuals[0])}" aria-label="Open representative ${esc(visuals[0])} specimen for ${esc(item.name)} in the live 3D workbench"><span class="three-asset-hero"><img data-asset-thumbnail="${esc(visuals[0])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Representative Three.js category preview for ${esc(item.name)}" /></span><span class="three-asset-support"><img data-asset-thumbnail="${esc(visuals[1])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Supporting representative render for ${esc(item.name)}" /><img data-asset-thumbnail="${esc(visuals[2])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Second supporting representative render for ${esc(item.name)}" /></span><span class="three-asset-preview-label">${esc(item.assetType)} · representative 3-view</span><i>Open live 3D ↗</i></button><div class="three-asset-copy"><span class="asset-number">${String(item.index).padStart(2,"0")}</span><div><span class="three-license">${esc(item.license)}</span><h3>${esc(item.name)}</h3><strong>${esc(item.category)}</strong><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity asset-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"POPULAR"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}</div><div class="three-card-actions"><button type="button" data-copy="${esc(item.reusePrompt)}">Copy research prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">Browse assets ↗</a></div></div></article>`}).join("");
   applyAssetThumbnails();
 }
 function visualToSpecimen(visual) {
   return ({forest:"forest",castle:"castle",survival:"crate",car:"car",train:"car",industrial:"village",roads:"bridge",nature:"pine-tree",village:"village",dungeon:"treasure",platformer:"robot",animal:"robot",rpg:"sword-shield",spaceship:"orbits",furniture:"crate",character:"robot",materials:"sphere",model:"polyhedra",samples:"torus-knot",space:"orbits"})[visual]||"polyhedra";
 }
 function applyAssetThumbnails() {
-  document.querySelectorAll("[data-asset-thumbnail]").forEach((image)=>{const source=thumbnailCache.get(visualToSpecimen(image.dataset.assetThumbnail));if(source)image.src=source;});
+  document.querySelectorAll("[data-asset-thumbnail]").forEach((image)=>{const source=thumbnailCache.get(image.dataset.assetThumbnail);if(source)image.src=source;});
+}
+function applyLibraryThumbnails() {
+  document.querySelectorAll("[data-library-thumbnail]").forEach((image)=>{const source=thumbnailCache.get(image.dataset.libraryThumbnail);if(source)image.src=source;});
 }
 function generateSpecimenThumbnails() {
   let thumbRenderer;
@@ -161,7 +189,7 @@ function generateSpecimenThumbnails() {
     thumbRenderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true,powerPreference:"low-power"});thumbRenderer.setSize(320,190,false);thumbRenderer.setPixelRatio(1);thumbRenderer.outputColorSpace=THREE.SRGBColorSpace;thumbRenderer.toneMapping=THREE.ACESFilmicToneMapping;thumbRenderer.toneMappingExposure=1.14;
     const thumbScene=new THREE.Scene();thumbScene.background=new THREE.Color(0x0b1215);thumbScene.add(new THREE.HemisphereLight(0xc9fff0,0x293632,1.5));const sun=new THREE.DirectionalLight(0xffffff,3.25);sun.position.set(3.5,5,4);thumbScene.add(sun);const rim=new THREE.DirectionalLight(0x9d7cff,1.3);rim.position.set(-4,2,-3);thumbScene.add(rim);const floor=new THREE.Mesh(new THREE.CircleGeometry(6,48),new THREE.MeshStandardMaterial({color:0x14201d,roughness:.88}));floor.rotation.x=-Math.PI/2;floor.position.y=-2;thumbScene.add(floor);const thumbCamera=new THREE.PerspectiveCamera(38,320/190,.1,100);thumbCamera.position.set(5.2,3.25,5.8);thumbCamera.lookAt(0,-.15,0);
     data.specimens.forEach((item)=>{const built=objectFactory(item.key);thumbScene.add(built.group);built.update(1.15,.016);thumbRenderer.render(thumbScene,thumbCamera);thumbnailCache.set(item.key,thumbRenderer.domElement.toDataURL("image/jpeg",.82));thumbScene.remove(built.group);built.group.traverse((child)=>{child.geometry?.dispose();const materials=Array.isArray(child.material)?child.material:[child.material];materials.filter(Boolean).forEach((entry)=>entry.dispose());});});
-    document.querySelectorAll("[data-thumbnail]").forEach((image)=>{image.src=thumbnailCache.get(image.dataset.thumbnail)||"";});applyAssetThumbnails();
+    document.querySelectorAll("[data-thumbnail]").forEach((image)=>{image.src=thumbnailCache.get(image.dataset.thumbnail)||"";});applyAssetThumbnails();applyLibraryThumbnails();
     floor.geometry.dispose();floor.material.dispose();thumbRenderer.dispose();thumbRenderer.forceContextLoss();
   } catch(error) { console.warn("Three.js thumbnails could not be generated",error);thumbRenderer?.dispose(); }
 }
@@ -185,7 +213,7 @@ function initScene() {
 
 renderSpecimens();renderLibraries();renderAssets();
 $("#three-stat-specimens").textContent=data.specimens.length;$("#three-stat-code").textContent=data.codeLibraries.length;$("#three-stat-assets").textContent=data.assetLibraries.length;
-document.addEventListener("click",(event)=>{const specimen=event.target.closest("[data-key]");if(specimen){selectSpecimen(data.specimens.find((item)=>item.key===specimen.dataset.key));return;}const specimenFilter=event.target.closest("[data-specimen-filter]");if(specimenFilter){state.specimenCategory=specimenFilter.dataset.specimenFilter;renderSpecimens();return;}const filter=event.target.closest("[data-library-category]");if(filter){state.category=filter.dataset.libraryCategory;renderLibraries();return;}const assetFilter=event.target.closest("[data-asset-category]");if(assetFilter){state.assetCategory=assetFilter.dataset.assetCategory;renderAssets();return;}const copy=event.target.closest("[data-copy]");if(copy)copyText(copy.dataset.copy);});
+document.addEventListener("click",(event)=>{const livePreview=event.target.closest("[data-live-preview]");if(livePreview){const item=data.specimens.find((candidate)=>candidate.key===livePreview.dataset.livePreview);if(item){selectSpecimen(item);$("#studio").scrollIntoView({behavior:state.paused?"auto":"smooth",block:"start"});}return;}const specimen=event.target.closest("[data-key]");if(specimen){selectSpecimen(data.specimens.find((item)=>item.key===specimen.dataset.key));return;}const specimenFilter=event.target.closest("[data-specimen-filter]");if(specimenFilter){state.specimenCategory=specimenFilter.dataset.specimenFilter;renderSpecimens();return;}const filter=event.target.closest("[data-library-category]");if(filter){state.category=filter.dataset.libraryCategory;renderLibraries();return;}const assetFilter=event.target.closest("[data-asset-category]");if(assetFilter){state.assetCategory=assetFilter.dataset.assetCategory;renderAssets();return;}const copy=event.target.closest("[data-copy]");if(copy)copyText(copy.dataset.copy);});
 $("#three-library-search").addEventListener("input",(event)=>{state.query=event.target.value;renderLibraries();});
 $("#three-pause").addEventListener("click",(event)=>{state.paused=!state.paused;event.currentTarget.setAttribute("aria-pressed",String(state.paused));event.currentTarget.textContent=state.paused?"▶ Play":"Ⅱ Pause";});
 if(state.paused){$("#three-pause").setAttribute("aria-pressed","true");$("#three-pause").textContent="▶ Play";}
