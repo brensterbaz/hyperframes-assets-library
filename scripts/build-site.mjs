@@ -2,6 +2,13 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
+import {
+  buildRemotionBrowserData,
+  buildRemotionIngestionCatalog,
+  loadRemotionResearch,
+  remotionLlmsSection,
+  remotionMarkdown,
+} from "./remotion-catalog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -244,12 +251,53 @@ function validateMedia(catalog) {
 
 const data = loadCatalog();
 const catalog = buildIngestionCatalog(data);
+const remotionBrowser = buildRemotionBrowserData(loadRemotionResearch(root));
+const remotionCatalog = buildRemotionIngestionCatalog(remotionBrowser);
 validateMedia(catalog);
+validateMedia(remotionCatalog);
+
+const frameworkIndex = {
+  schemaVersion: "1.0.0",
+  title: "Video Asset Atlas",
+  generatedAt: catalog.generatedAt,
+  frameworks: [
+    {
+      id: "hyperframes",
+      title: catalog.title,
+      interactive: "/",
+      catalog: "/catalog.json",
+      markdown: "/catalog.md",
+      health: "/health.json",
+      stats: catalog.stats,
+    },
+    {
+      id: "remotion",
+      title: remotionCatalog.title,
+      interactive: "/remotion",
+      catalog: "/remotion-catalog.json",
+      markdown: "/remotion-catalog.md",
+      health: "/remotion-health.json",
+      stats: remotionCatalog.stats,
+    },
+  ],
+};
 
 const generated = {
   "catalog.json": `${JSON.stringify(catalog, null, 2)}\n`,
   "catalog.md": markdownFor(catalog),
-  "llms.txt": llmsFor(catalog),
+  "remotion-data.js": `window.REMOTION_CATALOG = ${JSON.stringify(remotionBrowser, null, 2)};\n`,
+  "remotion-catalog.json": `${JSON.stringify(remotionCatalog, null, 2)}\n`,
+  "remotion-catalog.md": remotionMarkdown(remotionCatalog),
+  "remotion-health.json": `${JSON.stringify({
+    ok: true,
+    schemaVersion: remotionCatalog.schemaVersion,
+    generatedAt: remotionCatalog.generatedAt,
+    officialCommit: remotionCatalog.officialCommit,
+    remotionVersion: remotionCatalog.remotionVersion,
+    stats: remotionCatalog.stats,
+  }, null, 2)}\n`,
+  "atlas.json": `${JSON.stringify(frameworkIndex, null, 2)}\n`,
+  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}`,
   "health.json": `${JSON.stringify({
     ok: true,
     schemaVersion: catalog.schemaVersion,
@@ -258,9 +306,9 @@ const generated = {
     stats: catalog.stats,
   }, null, 2)}\n`,
   "manifest.webmanifest": `${JSON.stringify({
-    name: "HyperFrames Asset Atlas",
-    short_name: "HF Atlas",
-    description: catalog.description,
+    name: "Video Asset Atlas",
+    short_name: "Asset Atlas",
+    description: "Visual and machine-readable component catalogs for HyperFrames and Remotion.",
     start_url: "/",
     display: "standalone",
     background_color: "#eeeae0",
@@ -276,14 +324,21 @@ for (const [name, contents] of Object.entries(generated)) {
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
 
-for (const file of ["index.html", "styles.css", "app.js", "data.js", "preview.png", ...Object.keys(generated)]) {
+for (const file of [
+  "index.html", "styles.css", "app.js", "data.js", "preview.png",
+  "remotion.html", "remotion.css", "remotion.js",
+  ...Object.keys(generated),
+]) {
   fs.copyFileSync(path.join(root, file), path.join(dist, file));
 }
 fs.cpSync(path.join(root, "assets"), path.join(dist, "assets"), { recursive: true });
 
 console.log(JSON.stringify({
   output: dist,
-  items: catalog.stats.items,
-  motionPreviews: catalog.stats.motionPreviews,
+  frameworks: 2,
+  hyperframesItems: catalog.stats.items,
+  hyperframesMotionPreviews: catalog.stats.motionPreviews,
+  remotionItems: remotionCatalog.stats.items,
+  remotionOfficialComponents: remotionCatalog.stats.officialComponents,
   copiedMediaFiles: fs.readdirSync(path.join(dist, "assets"), { recursive: true }).length,
 }, null, 2));

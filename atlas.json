@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Video Asset Atlas",
+  "generatedAt": "2026-08-02",
+  "frameworks": [
+    {
+      "id": "hyperframes",
+      "title": "HyperFrames Asset Atlas",
+      "interactive": "/",
+      "catalog": "/catalog.json",
+      "markdown": "/catalog.md",
+      "health": "/health.json",
+      "stats": {
+        "items": 363,
+        "motionPreviews": 245,
+        "officialBlocks": 113,
+        "officialComponents": 25,
+        "starterExamples": 8,
+        "soundEffects": 19,
+        "motionTemplates": 20,
+        "educationalTemplates": 31,
+        "promptRecipes": 57,
+        "effectIds": 90
+      }
+    },
+    {
+      "id": "remotion",
+      "title": "Remotion Component Atlas",
+      "interactive": "/remotion",
+      "catalog": "/remotion-catalog.json",
+      "markdown": "/remotion-catalog.md",
+      "health": "/remotion-health.json",
+      "stats": {
+        "items": 185,
+        "officialComponents": 125,
+        "coreAndMedia": 26,
+        "effects": 62,
+        "transitions": 19,
+        "shapesAndAnnotations": 18,
+        "templates": 22,
+        "soundEffects": 32,
+        "communityLibraries": 6,
+        "cachedOfficialPreviews": 97,
+        "motionClips": 11
+      }
+    }
+  ]
+}

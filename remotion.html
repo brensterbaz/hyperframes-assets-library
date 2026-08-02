@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230b0b0e'/%3E%3Cpath d='M18 15 48 32 18 49Z' fill='%235fe4ff'/%3E%3C/svg%3E" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A researched visual catalog of official Remotion components, effects, transitions, shapes, templates, sound effects and community libraries." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b0b0e" />
+    <title>Remotion Component Atlas</title>
+    <link rel="alternate" type="application/json" href="remotion-catalog.json" title="Remotion Component Atlas structured catalog" />
+    <link rel="alternate" type="text/markdown" href="remotion-catalog.md" title="Remotion Component Atlas Obsidian document" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="remotion.css" />
+  </head>
+  <body class="remotion-page">
+    <a class="skip-link" href="#remotion-catalog">Skip to catalog</a>
+
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Remotion Component Atlas home">
+        <span class="wordmark-mark">RM</span>
+        <span>Asset Atlas</span>
+      </a>
+      <nav class="framework-tabs" aria-label="Framework catalogs">
+        <a href="/"><span>01</span> HyperFrames</a>
+        <a href="/remotion" aria-current="page"><span>02</span> Remotion</a>
+      </nav>
+      <nav class="section-nav" aria-label="Remotion document sections">
+        <a href="#official">Components</a>
+        <a href="#templates">Templates</a>
+        <a href="#community">Community</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <span class="edition">v4.0.504 · 02 Aug 2026</span>
+    </header>
+
+    <main id="top">
+      <section class="rm-hero" aria-labelledby="rm-hero-title">
+        <div class="rm-orbit" aria-hidden="true"><i></i><i></i><i></i><span>30</span></div>
+        <p class="eyebrow">React → frames → film</p>
+        <h1 id="rm-hero-title"><span>Remotion</span><em>components.</em></h1>
+        <div class="rm-hero-copy">
+          <p>A searchable field guide to Remotion’s renderable components, canvas effects, transitions, shapes, annotations, starter templates, sound constants and the strongest reusable libraries found on GitHub.</p>
+          <p><strong>Visual policy.</strong> Official documentation media is cached at the pinned commit. Where Remotion ships no preview, the card uses a clearly labelled deterministic motion diagram—not a fabricated “official render”.</p>
+        </div>
+        <div class="rm-actions">
+          <a class="button button-primary" href="#official">Browse official components</a>
+          <a class="button" href="https://www.remotion.dev/docs/api" target="_blank" rel="noreferrer">Official API ↗</a>
+          <a class="button" href="https://github.com/remotion-dev/remotion" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+        <div class="metric-strip rm-metrics" aria-label="Remotion catalog totals">
+          <article><strong id="rm-stat-effects">—</strong><span>canvas effects</span></article>
+          <article><strong id="rm-stat-transitions">—</strong><span>transitions</span></article>
+          <article><strong id="rm-stat-shapes">—</strong><span>shapes + marks</span></article>
+          <article><strong id="rm-stat-templates">—</strong><span>official templates</span></article>
+        </div>
+      </section>
+
+      <section class="orientation rm-orientation" aria-labelledby="rm-orientation-title">
+        <div>
+          <p class="section-kicker">Read the taxonomy</p>
+          <h2 id="rm-orientation-title">Four different kinds of reusable parts.</h2>
+        </div>
+        <div class="orientation-grid">
+          <article class="definition rm-definition-component"><span>01 · Component</span><h3>Renderable React primitive</h3><p>Mounted inside a composition: media, layers, timing containers, shapes, Lottie, Rive or Three.js.</p></article>
+          <article class="definition rm-definition-effect"><span>02 · Effect</span><h3>Canvas transformation</h3><p>Applied to <code>CanvasImage</code>, <code>HtmlInCanvas</code> or another effect-compatible source.</p></article>
+          <article class="definition rm-definition-transition"><span>03 · Presentation</span><h3>Scene change</h3><p>Placed between <code>TransitionSeries.Sequence</code> elements and driven by a timing function.</p></article>
+          <article class="definition rm-definition-template"><span>04 · Template</span><h3>Whole project starter</h3><p>Selected through <code>create-video</code> for editors, SaaS apps, captions, 3D, audio or rendering infrastructure.</p></article>
+        </div>
+      </section>
+
+      <section id="official" class="catalog-section rm-official" aria-labelledby="rm-official-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Official API · complete visual surface</p>
+            <h2 id="rm-official-title">Components, effects & transitions</h2>
+          </div>
+          <div class="section-note"><span class="status-dot"></span>Pinned to <a href="https://github.com/remotion-dev/remotion/commit/1201aa5524b30a42d82aebcbf92a682b0522144a" target="_blank" rel="noreferrer"><code>1201aa5</code></a> · Remotion <code>4.0.504</code></div>
+        </div>
+
+        <div id="remotion-catalog" class="catalog-controls rm-controls">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="remotion-search" type="search" placeholder="Try “glitch”, “canvas”, “caption”, “wipe”…" autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <button id="remotion-clear" class="clear-button" type="button">Reset filters</button>
+        </div>
+        <div id="remotion-filters" class="category-filters" aria-label="Filter Remotion components by collection"></div>
+        <div class="results-line"><span id="remotion-results">—</span><span>Hover or focus a card to inspect its motion. Open any card for imports, docs and license context.</span></div>
+        <div id="remotion-grid" class="rm-grid"></div>
+        <div id="remotion-empty" class="empty-state" hidden><span>0 matches</span><p>Try a broader term or reset the catalog.</p></div>
+      </section>
+
+      <section id="templates" class="catalog-section rm-template-section" aria-labelledby="rm-template-title">
+        <div class="section-heading inverted">
+          <div><p class="section-kicker">Official create-video starters</p><h2 id="rm-template-title">Twenty-two ways to begin</h2></div>
+          <p>These are the free templates listed by Remotion on the snapshot date. The artwork is official; cards link to the relevant source repository because reuse signals vary.</p>
+        </div>
+        <div id="remotion-template-grid" class="rm-template-grid"></div>
+      </section>
+
+      <section id="audio" class="catalog-section rm-audio-section" aria-labelledby="rm-audio-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">@remotion/sfx</p><h2 id="rm-audio-title">Thirty-two named sound constants</h2></div>
+          <p>The package exports stable URLs hosted on <code>remotion.media</code>. They are indexed here without repackaging the audio; open the official documentation before shipping meme or branded sounds.</p>
+        </div>
+        <div id="remotion-sfx-grid" class="rm-sfx-grid"></div>
+      </section>
+
+      <section id="community" class="catalog-section rm-community" aria-labelledby="rm-community-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Further GitHub research</p><h2 id="rm-community-title">Libraries beyond the official API</h2></div>
+          <p>GitHub is open-ended, so this section is curated around repositories with an actual registry, component index, live gallery or reusable source—not every project that merely depends on Remotion.</p>
+        </div>
+        <div id="remotion-repositories" class="rm-repository-grid"></div>
+      </section>
+
+      <section id="sources" class="catalog-section rm-source-section" aria-labelledby="rm-source-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">Research and reuse</p><h2 id="rm-source-title">Use the visual; verify the rights.</h2></div>
+          <p>Remotion uses its own license model, and public GitHub code without a detected license is not automatically reusable. The signal on each record is deliberately conservative.</p>
+        </div>
+        <div class="license-table" role="table" aria-label="Remotion source and license guidance">
+          <div class="license-row license-head" role="row"><span>Source</span><span>What is indexed</span><span>License signal</span><span>Practical guidance</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noreferrer">remotion-dev/remotion</a><span>Core API + packages + docs media</span><strong class="license-care">Remotion License</strong><span>Check current company-size and commercial terms before rendering.</span></div>
+          <div class="license-row" role="row"><a href="https://www.remotion.dev/templates" target="_blank" rel="noreferrer">Official templates</a><span>22 free starter projects</span><strong class="license-stop">Mostly no detected repo license</strong><span>Use through the official scaffolder; check each standalone repository.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/Remocn/remocn" target="_blank" rel="noreferrer">Remocn</a><span>256 registry components</span><strong class="license-ok">MIT</strong><span>Copy-paste library with live Remotion Player previews.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/Vincentwei1021/video-shotcraft" target="_blank" rel="noreferrer">Video Shotcraft</a><span>104 recipes + 161 previews</span><strong class="license-ok">Apache-2.0 code</strong><span>Review separate attribution terms for bundled audio and media.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/reactvideoeditor/remotion-templates" target="_blank" rel="noreferrer">RVE templates</a><span>81 standalone components</span><strong class="license-care">MIT stated in README</strong><span>No GitHub-detected license file at snapshot; verify before redistribution.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/av/remotion-bits" target="_blank" rel="noreferrer">Remotion Bits</a><span>62 registry entries</span><strong class="license-care">MIT stated in README</strong><span>Package, CLI, jsrepo and MCP paths are available; verify repository license file.</span></div>
+        </div>
+        <div class="source-footnotes">
+          <p><strong>Method.</strong> Package exports, source indexes, template listings, docs media and GitHub registry manifests were inspected at the pinned snapshot. Official counts are complete for the selected renderable surface; community sources are curated.</p>
+          <p><strong>Motion rule.</strong> A cached MP4 or still is identified as official media. CSS/SVG diagrams are labelled representative and exist to explain behavior where official preview media is unavailable.</p>
+        </div>
+        <aside class="machine-access rm-machine" aria-labelledby="rm-machine-title">
+          <div><p class="section-kicker">Hermes · Obsidian · Mission Control</p><h3 id="rm-machine-title">Remotion ingestion ready</h3><p>Stable IDs, packages, imports, source links, license signals and local preview URLs are available independently from the HyperFrames catalog.</p></div>
+          <div class="machine-links">
+            <a href="remotion-catalog.json"><span>Structured data</span><strong>remotion-catalog.json ↗</strong></a>
+            <a href="remotion-catalog.md"><span>Obsidian import</span><strong>remotion-catalog.md ↗</strong></a>
+            <a href="llms.txt"><span>Framework router</span><strong>llms.txt ↗</strong></a>
+            <a href="remotion-health.json"><span>Build health</span><strong>remotion-health.json ↗</strong></a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer><p>Remotion Component Atlas · independent research document · generated 02 Aug 2026</p><a href="#top">Back to top ↑</a></footer>
+
+    <dialog id="remotion-dialog">
+      <button class="dialog-close" type="button" aria-label="Close component details">×</button>
+      <div id="remotion-dialog-content"></div>
+    </dialog>
+    <div id="remotion-toast" role="status" aria-live="polite">Copied</div>
+
+    <script src="remotion-data.js"></script>
+    <script src="remotion.js"></script>
+  </body>
+</html>

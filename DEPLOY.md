@@ -25,17 +25,21 @@ Connect the containing repository to Vercel and use these project settings:
 
 The same settings are committed in `vercel.json`, so the dashboard normally discovers them automatically.
 
-## Hermes and Mission Control endpoints
+## Hermes, Obsidian and Mission Control endpoints
 
 Production URL: [hyperframes-assets-library.vercel.app](https://hyperframes-assets-library.vercel.app)
 
 | Consumer | Preferred URL | Format |
 | --- | --- | --- |
-| Hermes routing | `https://hyperframes-assets-library.vercel.app/llms.txt` | Plain-text resource index |
-| Mission Control | `https://hyperframes-assets-library.vercel.app/api/catalog` | Structured JSON catalog |
-| Obsidian | `https://hyperframes-assets-library.vercel.app/obsidian` | Markdown with YAML frontmatter |
-| Monitoring | `https://hyperframes-assets-library.vercel.app/api/health` | JSON status and counts |
-| Human review | `https://hyperframes-assets-library.vercel.app/` | Interactive visual atlas |
+| Hermes routing | `https://hyperframes-assets-library.vercel.app/llms.txt` | Plain-text index for both frameworks |
+| Combined atlas | `https://hyperframes-assets-library.vercel.app/api/atlas` | JSON pointers and summary counts |
+| HyperFrames / Mission Control | `https://hyperframes-assets-library.vercel.app/api/catalog` | Structured JSON catalog |
+| HyperFrames / Obsidian | `https://hyperframes-assets-library.vercel.app/obsidian` | Markdown with YAML frontmatter |
+| HyperFrames / monitoring | `https://hyperframes-assets-library.vercel.app/api/health` | JSON status and counts |
+| Remotion / Mission Control | `https://hyperframes-assets-library.vercel.app/api/remotion/catalog` | Structured JSON catalog |
+| Remotion / Obsidian | `https://hyperframes-assets-library.vercel.app/remotion/obsidian` | Markdown with YAML frontmatter |
+| Remotion / monitoring | `https://hyperframes-assets-library.vercel.app/api/remotion/health` | JSON status and counts |
+| Human review | `https://hyperframes-assets-library.vercel.app/` and `/remotion` | Interactive visual atlases |
 
 The machine endpoints allow cross-origin reads. Media paths are relative to the deployment origin. Every record has a stable `id`, `collection`, `kind`, `licenseSignal`, source URL, and any available poster, motion, or audio URL.
 
@@ -45,7 +49,5 @@ The machine endpoints allow cross-origin reads. Media paths are relative to the 
 
 Current verified snapshot:
 
-- 363 catalog records
-- 245 motion previews
-- 19 playable sound effects
-- Official registry commit `74fadf69c464c0e0658bd7a6b740986fc3aceba8`
+- HyperFrames: 363 catalog records, 245 motion previews, and 19 playable sound effects at official commit `74fadf69c464c0e0658bd7a6b740986fc3aceba8`.
+- Remotion: 185 browser records, including 125 official visual components, 22 official templates, 32 official sound constants, and six community libraries at official commit `1201aa5524b30a42d82aebcbf92a682b0522144a`.

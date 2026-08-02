@@ -1,12 +1,12 @@
-# HyperFrames Asset Atlas
+# Video Asset Atlas
 
-**Live atlas:** [hyperframes-assets-library.vercel.app](https://hyperframes-assets-library.vercel.app)
+**Live atlas:** [HyperFrames](https://hyperframes-assets-library.vercel.app) · [Remotion](https://hyperframes-assets-library.vercel.app/remotion)
 
-Open `index.html` for the visual document. It is designed to work from the filesystem and caches its preview imagery and sample audio locally.
+This project is a visual, searchable reference for reusable video components. The HyperFrames and Remotion catalogs share one deployable site and switch through the framework tabs in the header. Preview imagery, motion clips, and sample audio are cached locally.
 
 The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.md) for deployment settings and the Hermes, Obsidian and Mission Control ingestion endpoints.
 
-## Scope
+## HyperFrames scope
 
 - Complete official HyperFrames registry at commit `74fadf69c464c0e0658bd7a6b740986fc3aceba8` (2 August 2026 research snapshot): 113 blocks, 25 components and 8 supported starter examples.
 - Hover-play motion for all 113 official blocks and all 24 animated official components, using locally cached and compressed official catalog renders. `texture-mask-text` is correctly presented as a static styling component.
@@ -17,12 +17,28 @@ The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.
 
 The official catalog is complete for the pinned commit. The community section is deliberately curated rather than claiming to enumerate every public GitHub repository.
 
+## Remotion scope
+
+- Official Remotion snapshot pinned to commit `1201aa5524b30a42d82aebcbf92a682b0522144a` (2 August 2026), package version `4.0.504`.
+- 125 official visual records: 62 canvas effects, 19 transitions, 11 shapes, 7 rough annotations, and 26 core, media, and integration utilities.
+- 22 official starter templates and 32 official `@remotion/sfx` constants.
+- 11 cached official transition videos, 62 cached official effect stills with inspection motion, and deterministic animated diagrams for components without an official motion preview.
+- Six researched community libraries, including Remocn, React Video Editor templates, Remotion Bits, Remotion Animated, Video Shotcraft, and Ali Abassi's curated collection.
+
+The browser contains 185 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
+
 ## Rebuild
 
 `build-catalog.mjs` reads research checkouts, produces `data.js`, caches thumbnails, copies sample audio/video and generates poster frames. Set `HF_RESEARCH_SOURCE_ROOT` if the research checkout is not at the default temporary path.
 
 ```bash
 HF_RESEARCH_SOURCE_ROOT=/path/to/research-sources node build-catalog.mjs
+```
+
+The normal site build regenerates both framework catalogs and validates every local media reference:
+
+```bash
+npm run build
 ```
 
 ## Primary sources
@@ -35,5 +51,13 @@ HF_RESEARCH_SOURCE_ROOT=/path/to/research-sources node build-catalog.mjs
 - [YUV.AI Effects Catalog](https://github.com/hoodini/effects-yuv-ai)
 - [HyperFrames Launches](https://github.com/heygen-com/hyperframes-launches)
 - [HyperFrames Student Kit](https://github.com/nateherkai/hyperframes-student-kit)
+- [Official Remotion repository](https://github.com/remotion-dev/remotion)
+- [Official Remotion API reference](https://www.remotion.dev/docs/api)
+- [Official Remotion templates](https://www.remotion.dev/templates)
+- [Remocn registry](https://github.com/Remocn/remocn)
+- [React Video Editor Remotion templates](https://github.com/reactvideoeditor/remotion-templates)
+- [Remotion Bits](https://github.com/av/remotion-bits)
+- [Remotion Animated](https://github.com/stefanwittwer/remotion-animated)
+- [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 
 License guidance in the document is a research note, not legal advice. Recheck the source repository before reuse.

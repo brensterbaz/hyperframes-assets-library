@@ -1,0 +1,253 @@
+(() => {
+  const data = window.REMOTION_CATALOG;
+  if (!data) throw new Error("Remotion catalog data did not load.");
+
+  const state = { query: "", collection: "all" };
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const esc = (value = "") => String(value).replace(/[&<>'"]/g, (character) => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[character]);
+  const slug = (value = "") => String(value).replace(/[^a-z0-9-]/gi, "-").toLowerCase();
+  const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const toast = $("#remotion-toast");
+  let toastTimer;
+
+  function copy(value) {
+    navigator.clipboard?.writeText(value).catch(() => {});
+    toast.textContent = `Copied · ${value}`;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+  }
+
+  function setStats() {
+    $("#rm-stat-effects").textContent = data.stats.effects;
+    $("#rm-stat-transitions").textContent = data.stats.transitions;
+    $("#rm-stat-shapes").textContent = data.stats.shapesAndAnnotations;
+    $("#rm-stat-templates").textContent = data.stats.templates;
+  }
+
+  function waveform(name, count = 28) {
+    let seed = [...name].reduce((sum, character) => sum + character.charCodeAt(0), 1);
+    return Array.from({length: count}, (_, index) => {
+      seed = (seed * 1664525 + 1013904223 + index) >>> 0;
+      return `<i style="--h:${18 + (seed % 68)}%"></i>`;
+    }).join("");
+  }
+
+  function diagram(item, detail = false) {
+    const classes = `rm-diagram rm-${slug(item.visual)}${detail ? " is-detail" : ""}`;
+    if (item.collection === "shapes") {
+      return `<div class="${classes}" aria-hidden="true"><span class="rm-shape rm-shape-${esc(item.name)}"></span><i class="rm-path-dot"></i></div>`;
+    }
+    if (item.collection === "annotations") {
+      return `<div class="${classes}" aria-hidden="true"><strong>Make the point.</strong><span class="rm-mark"></span></div>`;
+    }
+    if (item.collection === "transitions") {
+      return `<div class="${classes}" aria-hidden="true"><span class="rm-scene-a">A</span><span class="rm-scene-b">B</span><i class="rm-cut-line"></i></div>`;
+    }
+    if (item.visual === "audio" || item.visual === "audio-waveform") {
+      return `<div class="${classes}" aria-hidden="true"><span class="rm-wave">${waveform(item.name)}</span><b>00:${String(item.name.length).padStart(2, "0")}</b></div>`;
+    }
+    if (item.visual === "emoji") {
+      return `<div class="${classes}" aria-hidden="true"><span>😎</span><i></i><i></i><i></i></div>`;
+    }
+    if (["three", "rive", "lottie", "gif", "trail", "motion-blur", "light-leak"].includes(item.visual)) {
+      return `<div class="${classes}" aria-hidden="true"><span class="rm-orb-main"></span><i></i><i></i><i></i><b>${esc(item.symbol)}</b></div>`;
+    }
+    return `<div class="${classes}" aria-hidden="true"><span class="rm-frame-label">FRAME</span><div class="rm-core-window"><i></i><i></i><i></i><strong>${esc(item.symbol)}</strong></div><span class="rm-playhead"></span></div>`;
+  }
+
+  function media(item, detail = false) {
+    if (item.motionUrl) {
+      return `<div class="rm-card-visual rm-video-visual">
+        <video class="rm-preview-video" muted loop playsinline preload="none" data-src="${esc(item.motionUrl)}" aria-label="${esc(item.title)} official motion preview"></video>
+        <span class="rm-media-label"><i></i> Official motion clip</span>
+        ${detail ? "" : `<button class="rm-play-toggle" type="button" data-motion-toggle aria-label="Play ${esc(item.title)} preview" aria-pressed="false">▶</button>`}
+      </div>`;
+    }
+    if (item.previewUrl) {
+      return `<div class="rm-card-visual rm-image-visual ${item.collection === "effects" ? "rm-effect-visual" : ""}">
+        <img src="${esc(item.previewUrl)}" alt="Official preview for ${esc(item.title)}" loading="lazy" />
+        <span class="rm-image-scan" aria-hidden="true"></span>
+        <span class="rm-media-label">Official documentation still</span>
+      </div>`;
+    }
+    return `<div class="rm-card-visual rm-diagram-visual">${diagram(item, detail)}<span class="rm-media-label">Representative motion diagram</span></div>`;
+  }
+
+  function card(item) {
+    const flags = [item.kind, item.deprecated ? "deprecated" : ""].filter(Boolean).map(slug).join(" ");
+    return `<article class="rm-card ${flags}" data-item-id="${esc(item.id)}">
+      ${media(item)}
+      <div class="rm-card-copy">
+        <div class="rm-card-meta"><span>${esc(item.collectionTitle)}</span><code>${esc(item.package)}</code></div>
+        <h3>${esc(item.title)}</h3>
+        <p>${esc(item.description)}</p>
+        <div class="rm-card-foot"><code>${esc(item.symbol)}</code>${item.deprecated ? "<span>Deprecated</span>" : "<span>Official</span>"}</div>
+      </div>
+      <button class="card-open" type="button" data-remotion-open="${esc(item.id)}">Open ${esc(item.title)} details</button>
+    </article>`;
+  }
+
+  function itemSearchText(item) {
+    return [item.name, item.title, item.symbol, item.kind, item.collectionTitle, item.package, item.description, ...(item.tags || [])].join(" ").toLowerCase();
+  }
+
+  function renderFilters() {
+    const allowed = data.collections.filter((collection) => collection.id !== "sound-effects");
+    $("#remotion-filters").innerHTML = [{id:"all", title:"All official", count:data.official.length}, ...allowed]
+      .map((collection) => `<button type="button" class="${state.collection === collection.id ? "active" : ""}" data-remotion-collection="${esc(collection.id)}">${esc(collection.title)} <span>${collection.count}</span></button>`).join("");
+  }
+
+  function renderCatalog() {
+    const query = state.query.trim().toLowerCase();
+    const filtered = data.official.filter((item) => {
+      if (state.collection !== "all" && item.collection !== state.collection) return false;
+      return !query || itemSearchText(item).includes(query);
+    });
+    $("#remotion-grid").innerHTML = filtered.map(card).join("");
+    $("#remotion-results").textContent = `${filtered.length} official entries · ${filtered.filter((item) => item.motionUrl).length} cached clips · ${filtered.filter((item) => item.previewUrl).length} official stills`;
+    $("#remotion-empty").hidden = filtered.length > 0;
+    renderFilters();
+  }
+
+  function renderTemplates() {
+    $("#remotion-template-grid").innerHTML = data.templates.map((item) => `<article class="rm-template-card">
+      <a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer" aria-label="Open ${esc(item.title)} source">
+        <img src="${esc(item.previewUrl)}" alt="Official ${esc(item.title)} template card" loading="lazy" />
+      </a>
+      <div><span>Official starter</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><button type="button" data-copy="${esc(item.installCommand)}">Copy scaffold command</button></div>
+    </article>`).join("");
+  }
+
+  function renderSfx() {
+    $("#remotion-sfx-grid").innerHTML = data.soundEffects.map((item) => `<article class="rm-sfx-card">
+      <div class="rm-mini-wave" aria-hidden="true">${waveform(item.name, 18)}</div>
+      <div><h3>${esc(item.title)}</h3><code>${esc(item.symbol)}</code></div>
+      <a href="${esc(item.docsUrl)}" target="_blank" rel="noreferrer">Docs ↗</a>
+    </article>`).join("");
+  }
+
+  function renderRepositories() {
+    $("#remotion-repositories").innerHTML = data.repositories.map((item, index) => `<article class="rm-repository-card">
+      <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} gallery overview" loading="lazy" />` : diagram({...item, visual:index % 2 ? "three" : "lottie"})}</div>
+      <div class="rm-repo-copy"><span class="rm-repo-index">0${index + 1}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
+        <div class="rm-repo-count"><strong>${esc(item.count)}</strong><span>${esc(item.countLabel)}</span></div>
+        <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(example)}</span>`).join("")}</div>
+        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Inspect repository ↗</a></div>
+    </article>`).join("");
+  }
+
+  function ensureVideo(video) {
+    if (!video || video.src || !video.dataset.src) return;
+    video.src = video.dataset.src;
+    video.load();
+  }
+
+  function playCard(card, manual = false) {
+    if (!manual && reducedMotion()) return;
+    const video = $(".rm-preview-video", card);
+    card.classList.add("is-playing");
+    if (!video) return;
+    ensureVideo(video);
+    video.play().catch(() => card.classList.remove("is-playing"));
+  }
+
+  function stopCard(card, unpin = false) {
+    const video = $(".rm-preview-video", card);
+    if (video) {
+      video.pause();
+      if (video.readyState) video.currentTime = 0;
+    }
+    card.classList.remove("is-playing");
+    if (unpin) {
+      card.classList.remove("is-pinned");
+      const button = $("[data-motion-toggle]", card);
+      if (button) {
+        button.textContent = "▶";
+        button.setAttribute("aria-pressed", "false");
+      }
+    }
+  }
+
+  function toggleMotion(button) {
+    const card = button.closest(".rm-card");
+    if (card.classList.contains("is-pinned")) {
+      stopCard(card, true);
+      return;
+    }
+    $$(".rm-card.is-pinned").forEach((candidate) => stopCard(candidate, true));
+    card.classList.add("is-pinned");
+    button.textContent = "Ⅱ";
+    button.setAttribute("aria-pressed", "true");
+    playCard(card, true);
+  }
+
+  function openDetails(id) {
+    const item = data.items.find((candidate) => candidate.id === id);
+    if (!item) return;
+    const command = item.importHint || item.installCommand || item.sourceUrl;
+    $("#remotion-dialog-content").innerHTML = `${media(item, true)}
+      <div class="dialog-body rm-dialog-body">
+        <p class="section-kicker">${esc(item.collectionTitle)} · ${esc(item.kind)}</p>
+        <h2>${esc(item.title)}</h2>
+        <p>${esc(item.description)}</p>
+        <div class="dialog-facts"><div><span>Package</span><strong>${esc(item.package || "Repository")}</strong></div><div><span>Symbol</span><strong>${esc(item.symbol)}</strong></div><div><span>License signal</span><strong>${esc(item.licenseSignal)}</strong></div></div>
+        ${item.installCommand ? `<div class="command-box"><code>${esc(item.installCommand)}</code><button type="button" data-copy="${esc(item.installCommand)}">Copy install</button></div>` : ""}
+        ${item.importHint ? `<div class="command-box rm-import-box"><code>${esc(item.importHint)}</code><button type="button" data-copy="${esc(item.importHint)}">Copy import</button></div>` : ""}
+        <div class="dialog-links">${item.docsUrl ? `<a href="${esc(item.docsUrl)}" target="_blank" rel="noreferrer">Official documentation ↗</a>` : ""}<a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">GitHub source ↗</a>${command ? `<button type="button" data-copy="${esc(command)}">Copy primary reference</button>` : ""}</div>
+      </div>`;
+    const dialog = $("#remotion-dialog");
+    dialog.showModal();
+    const video = $(".rm-preview-video", dialog);
+    if (video) { ensureVideo(video); video.play().catch(() => {}); }
+  }
+
+  function bindEvents() {
+    $("#remotion-search").addEventListener("input", (event) => { state.query = event.target.value; renderCatalog(); });
+    $("#remotion-clear").addEventListener("click", () => { state.query = ""; state.collection = "all"; $("#remotion-search").value = ""; renderCatalog(); });
+    $("#remotion-filters").addEventListener("click", (event) => {
+      const button = event.target.closest("[data-remotion-collection]");
+      if (!button) return;
+      state.collection = button.dataset.remotionCollection;
+      renderCatalog();
+    });
+    document.addEventListener("click", (event) => {
+      const motion = event.target.closest("[data-motion-toggle]");
+      if (motion) { event.preventDefault(); event.stopPropagation(); toggleMotion(motion); return; }
+      const open = event.target.closest("[data-remotion-open]");
+      if (open) openDetails(open.dataset.remotionOpen);
+      const copyButton = event.target.closest("[data-copy]");
+      if (copyButton) copy(copyButton.dataset.copy);
+    });
+    $("#remotion-grid").addEventListener("mouseover", (event) => {
+      const card = event.target.closest(".rm-card");
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) playCard(card);
+    });
+    $("#remotion-grid").addEventListener("mouseout", (event) => {
+      const card = event.target.closest(".rm-card");
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) stopCard(card);
+    });
+    $("#remotion-grid").addEventListener("focusin", (event) => {
+      const card = event.target.closest(".rm-card");
+      if (card && !card.classList.contains("is-pinned")) playCard(card);
+    });
+    $("#remotion-grid").addEventListener("focusout", (event) => {
+      const card = event.target.closest(".rm-card");
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) stopCard(card);
+    });
+    $(".dialog-close", $("#remotion-dialog")).addEventListener("click", () => $("#remotion-dialog").close());
+    $("#remotion-dialog").addEventListener("click", (event) => { if (event.target === $("#remotion-dialog")) $("#remotion-dialog").close(); });
+    $("#remotion-dialog").addEventListener("close", () => $(".rm-preview-video", $("#remotion-dialog"))?.pause());
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { event.preventDefault(); $("#remotion-search").focus(); }
+    });
+  }
+
+  setStats();
+  renderCatalog();
+  renderTemplates();
+  renderSfx();
+  renderRepositories();
+  bindEvents();
+})();

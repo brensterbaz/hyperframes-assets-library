@@ -1,7 +1,7 @@
 {
-  "name": "HyperFrames Asset Atlas",
-  "short_name": "HF Atlas",
-  "description": "Visual and machine-readable catalog of official HyperFrames registry assets, bundled SFX, starter projects, and curated community libraries.",
+  "name": "Video Asset Atlas",
+  "short_name": "Asset Atlas",
+  "description": "Visual and machine-readable component catalogs for HyperFrames and Remotion.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#eeeae0",

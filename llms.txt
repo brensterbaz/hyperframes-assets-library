@@ -16,3 +16,10 @@ Use catalog.json as the source of truth. Treat each object in items as an indepe
 ## Scope
 
 The official registry is complete at commit 74fadf69c464c0e0658bd7a6b740986fc3aceba8. Community sources are curated and their reuse rights vary. Do not infer a permissive license from public GitHub visibility.
+
+## Remotion Component Atlas
+
+- [Interactive Remotion catalog](/remotion): Search and visually inspect official components, effects, transitions, shapes, templates and community sources.
+- [Remotion structured catalog](/remotion-catalog.json): Preferred source for Mission Control and programmatic ingestion; 185 stable records.
+- [Remotion Obsidian document](/remotion-catalog.md): Markdown with YAML frontmatter, install hints, license signals and media links.
+- [Remotion health manifest](/remotion-health.json): Snapshot commit, package version and verified counts.
