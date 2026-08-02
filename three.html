@@ -39,12 +39,12 @@
         <div class="three-hero-copy">
           <p class="section-kicker">A live field guide to the 3D web</p>
           <h1 id="three-title">Three<span>.</span>js<br><em>in motion</em></h1>
-          <p>Twenty-four real WebGL specimens you can orbit, zoom, pan, pause and restyle—followed by a researched map of free libraries, models, textures and HDRIs.</p>
+          <p>Forty real WebGL specimens you can orbit, zoom, pan, pause and restyle—including houses, trees, terrain, characters, vehicles and game props—followed by a researched map of free libraries, models, textures and HDRIs.</p>
           <div class="three-actions"><a class="three-button primary" href="#studio">Enter the studio ↓</a><a class="three-button" href="https://threejs.org/docs/" target="_blank" rel="noreferrer">Official docs ↗</a></div>
         </div>
         <div class="three-hero-object" aria-hidden="true"><i></i><i></i><i></i><span>WEB<br>GL</span></div>
         <div class="three-stats" aria-label="Three.js catalog totals">
-          <article><strong id="three-stat-specimens">24</strong><span>live specimens</span></article>
+          <article><strong id="three-stat-specimens">40</strong><span>live specimens</span></article>
           <article><strong id="three-stat-code">—</strong><span>code libraries</span></article>
           <article><strong id="three-stat-assets">—</strong><span>asset sources</span></article>
           <article><strong>r185</strong><span>runtime pin</span></article>
@@ -82,7 +82,10 @@
             </div>
             <div class="three-recipe"><pre><code id="three-recipe-code">import * as THREE from "three";</code></pre><button id="three-copy-recipe" type="button">Copy recipe</button><button id="three-copy-prompt" type="button">Copy prompt</button><a id="three-docs-link" href="https://threejs.org/docs/" target="_blank" rel="noreferrer">API docs ↗</a></div>
           </div>
-          <div id="three-specimen-grid" class="three-specimen-grid" aria-label="Select a 3D specimen"></div>
+          <aside class="three-specimen-browser">
+            <div id="three-specimen-filters" class="three-specimen-filters" aria-label="Filter interactive specimens"></div>
+            <div id="three-specimen-grid" class="three-specimen-grid" aria-label="Select a 3D specimen"></div>
+          </aside>
         </div>
       </section>
 
@@ -94,7 +97,8 @@
       </section>
 
       <section id="assets" class="three-ledger-section asset-ledger" aria-labelledby="assets-title">
-        <div class="three-section-heading"><div><p class="section-kicker">Free content sources</p><h2 id="assets-title">Models, materials & worlds.</h2></div><p>These are places to find assets—not a licence shortcut. CC0 sources are the easiest to reuse; repositories marked “varies” require checking the individual model or texture.</p></div>
+        <div class="three-section-heading"><div><p class="section-kicker">Free content sources</p><h2 id="assets-title">Build a world, not a grey box.</h2></div><p>Browse houses, trees, castles, roads, dungeons, characters, vehicles, furniture and terrain. The dioramas are representative Three.js renders; follow each source to inspect the actual pack before downloading.</p></div>
+        <div class="three-asset-toolbar"><div id="three-asset-filters" class="three-filter-row" aria-label="Filter free 3D assets by game category"></div><span id="three-asset-count">—</span></div>
         <div id="three-asset-grid" class="three-asset-grid"></div>
       </section>
 

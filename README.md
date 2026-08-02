@@ -34,11 +34,11 @@ The browser contains 190 Remotion records in total. Research methodology, licens
 ## Three.js scope
 
 - Three.js `0.185.1` is pinned and vendored into the static build with the official `OrbitControls` addon.
-- 24 live procedural WebGL specimens cover geometry, materials, particles, lines, instancing, groups and vertex animation.
+- 40 live procedural WebGL specimens cover geometry, materials, particles, lines, instancing, groups, vertex animation and game-world objects.
 - Every specimen supports drag-to-orbit, wheel zoom, right-drag pan, camera reset, pause, wireframe and light-level controls.
 - 42 researched free code libraries cover React, Vue, Svelte, XR, animation, physics, shaders, geometry, glTF pipelines, avatars and data visualization.
-- 10 model, material, texture and HDRI sources are cataloged separately, with CC0 and per-asset licence signals kept explicit.
-- All 76 records include stable ingestion IDs and reusable prompts; code libraries also include copyable setup commands.
+- 27 game-asset, model, material, texture and HDRI sources are cataloged separately, with CC0 and per-asset licence signals kept explicit.
+- All 109 records include stable ingestion IDs and reusable prompts; code libraries also include copyable setup commands.
 
 The specimens use generated geometry instead of redistributing third-party model files. See [`research/three-sources.json`](research/three-sources.json) for the source and licence ledger.
 

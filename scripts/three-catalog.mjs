@@ -26,6 +26,22 @@ const specimenSeed = [
   ["orbits","Orbit System","Animation","Group","A nested group showing parent-child orbital motion."],
   ["rings","Kinetic Rings","Animation","TorusGeometry","Interlocking rings driven by independent rotation phases."],
   ["polyhedra","Polyhedra Stack","Composition","Group","A composed stack of reusable primitive meshes."],
+  ["cottage","Low-poly Cottage","Buildings","Group","A reusable house assembled from walls, roof, door, windows and chimney."],
+  ["pine-tree","Pine Tree","Nature","Group","A game-ready evergreen made from a trunk and layered foliage cones."],
+  ["forest","Forest Cluster","Nature","InstancedMesh","A compact grove demonstrating varied reusable tree silhouettes."],
+  ["village","Village Block","Buildings","Group","A small settlement of houses, paths, trees and shared props."],
+  ["castle","Castle Keep","Buildings","Group","Walls, battlements, towers and a gate composed from primitives."],
+  ["watchtower","Watchtower","Buildings","Group","A raised wooden lookout with supports, platform and pitched roof."],
+  ["bridge","Stone Bridge","Buildings","Group","A modular crossing with deck, parapets, piers and approach stones."],
+  ["terrain","Terrain Island","Nature","Group","A low-poly island tile with slopes, water, rocks and trees."],
+  ["rocks","Rock Formation","Nature","Group","A varied cluster of faceted stones for terrain dressing."],
+  ["crate","Wooden Crate","Props","Group","A readable game prop built from a box, edge braces and stamped face."],
+  ["barrel","Barrel","Props","Group","A curved storage prop with wooden staves and metal bands."],
+  ["sword-shield","Sword & Shield","Props","Group","A paired fantasy equipment display with simple metallic materials."],
+  ["treasure","Treasure Chest","Props","Group","An opening loot chest with metal bands and glowing coins."],
+  ["coin","Coin Pickup","Props","CylinderGeometry","A spinning collectible with a pulsing ground marker."],
+  ["car","Low-poly Car","Vehicles","Group","A compact vehicle with body, cabin, bumpers and rotating wheels."],
+  ["robot","Robot Character","Characters","Group","A friendly articulated character assembled from skinned-game-style volumes."],
 ];
 
 export function loadThreeResearch(root) {

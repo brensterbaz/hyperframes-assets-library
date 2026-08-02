@@ -72,8 +72,11 @@
 @keyframes rm-scan { 45%,100% { transform: translateX(130%); } }
 .rm-media-label { position: absolute; left: 9px; bottom: 9px; z-index: 3; padding: 5px 7px; border: 1px solid rgba(255,255,255,.25); background: rgba(7,7,10,.78); color: white; font: 7px var(--mono); text-transform: uppercase; letter-spacing: .05em; backdrop-filter: blur(8px); }
 .rm-media-label i { display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: var(--orange); }
-.rm-play-toggle { position: absolute; right: 9px; top: 9px; z-index: 5; width: 34px; height: 34px; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; background: rgba(7,7,10,.78); color: white; cursor: pointer; }
+.rm-motion-control { position: relative; z-index: 6; margin-top: 13px; }
+.rm-play-toggle { position: relative; z-index: 6; width: 100%; min-height: 34px; padding: 7px 10px; display: flex; align-items: center; justify-content: flex-start; gap: 8px; border: 1px solid var(--ink); border-radius: 3px; background: var(--ink); color: white; cursor: pointer; font: 8px var(--mono); text-transform: uppercase; letter-spacing: .04em; }
+.rm-play-toggle span { color: var(--acid); }
 .rm-card.is-pinned .rm-play-toggle { background: var(--acid); color: var(--ink); border-color: var(--ink); }
+.rm-card.is-pinned .rm-play-toggle span { color: var(--ink); }
 .rm-card-copy { padding: 15px; }
 .rm-card-meta, .rm-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--muted); font: 8px var(--mono); text-transform: uppercase; }
 .rm-card-meta code { max-width: 48%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--blue); text-transform: none; }

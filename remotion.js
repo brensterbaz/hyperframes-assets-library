@@ -85,7 +85,6 @@
       return `<div class="rm-card-visual rm-video-visual">
         <video class="rm-preview-video" muted loop playsinline preload="none" data-src="${esc(item.motionUrl)}" aria-label="${esc(item.title)} official motion preview"></video>
         <span class="rm-media-label"><i></i> Official motion clip</span>
-        ${detail ? "" : `<button class="rm-play-toggle" type="button" data-motion-toggle aria-label="Play ${esc(item.title)} preview" aria-pressed="false">▶</button>`}
       </div>`;
     }
     if (item.previewUrl) {
@@ -106,6 +105,7 @@
         <div class="rm-card-meta"><span>${esc(item.collectionTitle)}</span><code>${esc(item.package)}</code></div>
         <h3>${esc(item.title)}</h3>
         <p>${esc(item.description)}</p>
+        ${item.motionUrl ? `<div class="rm-motion-control"><button class="rm-play-toggle" type="button" data-motion-toggle aria-label="Play ${esc(item.title)} preview" aria-pressed="false"><span>▶</span> Play motion preview</button></div>` : ""}
         <div class="rm-card-foot"><code>${esc(item.symbol)}</code>${item.deprecated ? "<span>Deprecated</span>" : "<span>Official</span>"}</div>
       </div>
       <button class="card-open" type="button" data-remotion-open="${esc(item.id)}">Open ${esc(item.title)} details</button>
@@ -264,7 +264,7 @@
       card.classList.remove("is-pinned");
       const button = $("[data-motion-toggle]", card);
       if (button) {
-        button.textContent = "▶";
+        button.innerHTML = "<span>▶</span> Play motion preview";
         button.setAttribute("aria-pressed", "false");
       }
     }
@@ -278,7 +278,7 @@
     }
     $$(".rm-card.is-pinned").forEach((candidate) => stopCard(candidate, true));
     card.classList.add("is-pinned");
-    button.textContent = "Ⅱ";
+    button.innerHTML = "<span>Ⅱ</span> Pause motion preview";
     button.setAttribute("aria-pressed", "true");
     playCard(card, true);
   }

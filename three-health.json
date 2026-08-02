@@ -5,9 +5,9 @@
   "officialCommit": "npm:three@0.185.1",
   "threeVersion": "0.185.1",
   "stats": {
-    "items": 76,
-    "specimens": 24,
+    "items": 109,
+    "specimens": 40,
     "codeLibraries": 42,
-    "assetLibraries": 10
+    "assetLibraries": 27
   }
 }

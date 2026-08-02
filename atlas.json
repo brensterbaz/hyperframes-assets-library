@@ -54,10 +54,10 @@
       "markdown": "/three-catalog.md",
       "health": "/three-health.json",
       "stats": {
-        "items": 76,
-        "specimens": 24,
+        "items": 109,
+        "specimens": 40,
         "codeLibraries": 42,
-        "assetLibraries": 10
+        "assetLibraries": 27
       }
     }
   ]

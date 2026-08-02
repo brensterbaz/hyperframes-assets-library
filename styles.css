@@ -154,6 +154,11 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .asset-type.component { background: #ffd1c5; }
 .asset-body h3 { margin: 18px 0 9px; font: 18px/1.08 var(--display); letter-spacing: -0.035em; text-transform: uppercase; }
 .asset-body p { margin: 0; min-height: 3.9em; color: var(--muted); font-size: 12px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.asset-motion-control { position: relative; z-index: 6; margin-top: 13px; }
+.asset-motion-control .motion-badge { position: relative; inset: auto; max-width: 100%; pointer-events: auto; }
+.asset-motion-control button.motion-badge { width: 100%; justify-content: flex-start; cursor: pointer; text-align: left; }
+.asset-motion-control .card-motion-static { display: inline-flex; }
+.asset-card .card-open { z-index: 4; }
 .tag-row { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 14px; }
 .tag-row span { padding: 4px 7px; background: rgba(17,19,15,.06); border-radius: 4px; color: var(--muted); font: 9px var(--mono); }
 .card-open { position: absolute; inset: 0; border: 0; background: transparent; cursor: pointer; font-size: 0; }

@@ -68,18 +68,18 @@
     const tags = (item.tags || []).slice(0, 4).map((tag) => `<span>${esc(tag)}</span>`).join("");
     const motionClass = item.video ? " has-motion" : item.type === "component" ? " static-component" : "";
     const motionPreview = item.video
-      ? `<video class="asset-motion" muted loop playsinline preload="none" poster="${esc(item.preview)}" data-src="${esc(item.video)}" aria-hidden="true"></video>
-         <span class="motion-badge"><i></i> Hover to play · ${esc(item.videoDuration)}s</span>
-         <span class="motion-progress" style="--motion-duration:${esc(item.videoDuration)}s" aria-hidden="true"></span>`
-      : item.type === "component"
-        ? `<span class="motion-badge static-badge">Static texture effect</span>`
-        : "";
+      ? `<video class="asset-motion" muted loop playsinline preload="none" poster="${esc(item.preview)}" data-src="${esc(item.video)}" aria-hidden="true"></video><span class="motion-progress" style="--motion-duration:${esc(item.videoDuration)}s" aria-hidden="true"></span>`
+      : "";
+    const motionControl = item.video
+      ? `<button class="motion-badge card-motion-toggle" type="button" data-official-motion-toggle data-motion-duration="${esc(item.videoDuration)}" aria-label="Play ${esc(item.title)} preview" aria-pressed="false"><i></i><span>Hover or tap to play · ${esc(item.videoDuration)}s</span></button>`
+      : item.type === "component" ? `<span class="motion-badge static-badge card-motion-static">Static texture effect</span>` : "";
     return `<article class="asset-card${motionClass}" data-name="${esc(item.name)}">
       <div class="asset-visual"><img src="${esc(item.preview)}" alt="Preview of ${esc(item.title)}" loading="lazy" />${motionPreview}</div>
       <div class="asset-body">
         <div class="asset-meta"><span class="asset-type ${esc(item.type)}">${esc(item.type)}</span><span>${esc(item.category)}</span></div>
         <h3>${esc(item.title)}</h3>
         <p>${esc(item.description)}</p>
+        ${motionControl ? `<div class="asset-motion-control">${motionControl}</div>` : ""}
         <div class="tag-row">${tags}</div>
       </div>
       <button class="card-open" type="button" data-open="${esc(item.name)}">Open ${esc(item.title)} details</button>
@@ -97,10 +97,10 @@
     const motionCount = filtered.filter((item) => item.video).length;
     $("#results-count").textContent = `${filtered.length} items · ${motionCount} motion previews`;
     $("#preview-guidance").textContent = state.type === "component"
-      ? "24 animated components play on hover; click for controls. Texture Mask Text is intentionally static."
+      ? "24 animated components play on hover or from the control below each preview. Texture Mask Text is intentionally static."
       : state.type === "block"
-        ? "Every official block has a motion preview. Hover to play; click for a larger controlled player."
-        : "Hover any motion-labelled card to play. Click an official item for a larger controlled player.";
+        ? "Every official block has a motion preview. Hover or use its below-preview control; click the card for a larger player."
+        : "Hover a motion-labelled card or use its below-preview control. Click the card for a larger view.";
     $("#empty-state").hidden = filtered.length > 0;
     renderCategoryFilters();
   }
@@ -145,12 +145,28 @@
     video.play().catch(() => card.classList.remove("is-playing"));
   }
 
-  function stopOfficialMotion(card) {
+  function stopOfficialMotion(card, resetPinned = false) {
     const video = $(".asset-motion", card);
     if (!video) return;
     video.pause();
     if (video.readyState > 0) video.currentTime = 0;
     card.classList.remove("is-playing");
+    if (resetPinned) {
+      card.classList.remove("is-pinned");
+      const button = $("[data-official-motion-toggle]", card);
+      if (button) { button.setAttribute("aria-pressed", "false"); button.setAttribute("aria-label", `Play ${$("h3", card)?.textContent || "asset"} preview`); $("span", button).textContent = `Hover or tap to play · ${button.dataset.motionDuration}s`; }
+    }
+  }
+
+  function toggleOfficialMotion(button) {
+    const card = button.closest(".asset-card");
+    if (card.classList.contains("is-pinned")) { stopOfficialMotion(card, true); return; }
+    $$(".asset-card.is-pinned").forEach((candidate) => stopOfficialMotion(candidate, true));
+    card.classList.add("is-pinned");
+    button.setAttribute("aria-pressed", "true");
+    button.setAttribute("aria-label", `Pause ${$("h3", card)?.textContent || "asset"} preview`);
+    $("span", button).textContent = "Playing · tap to pause";
+    playOfficialMotion(card);
   }
 
   function stopCommunityMotion(card, resetPinned = false) {
@@ -348,6 +364,13 @@
       renderOfficial();
     });
     document.addEventListener("click", (event) => {
+      const officialMotion = event.target.closest("[data-official-motion-toggle]");
+      if (officialMotion) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleOfficialMotion(officialMotion);
+        return;
+      }
       const demoPlay = event.target.closest("[data-demo-play]");
       if (demoPlay) {
         event.preventDefault();
@@ -405,21 +428,21 @@
     });
     $("#official-grid").addEventListener("mouseover", (event) => {
       const card = event.target.closest(".asset-card.has-motion");
-      if (!card || card.contains(event.relatedTarget)) return;
+      if (!card || card.contains(event.relatedTarget) || card.classList.contains("is-pinned")) return;
       playOfficialMotion(card);
     });
     $("#official-grid").addEventListener("mouseout", (event) => {
       const card = event.target.closest(".asset-card.has-motion");
-      if (!card || card.contains(event.relatedTarget)) return;
+      if (!card || card.contains(event.relatedTarget) || card.classList.contains("is-pinned")) return;
       stopOfficialMotion(card);
     });
     $("#official-grid").addEventListener("focusin", (event) => {
       const card = event.target.closest(".asset-card.has-motion");
-      if (card) playOfficialMotion(card);
+      if (card && !card.classList.contains("is-pinned")) playOfficialMotion(card);
     });
     $("#official-grid").addEventListener("focusout", (event) => {
       const card = event.target.closest(".asset-card.has-motion");
-      if (card && !card.contains(event.relatedTarget)) stopOfficialMotion(card);
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) stopOfficialMotion(card);
     });
     $("#examples-grid").addEventListener("mouseover", (event) => {
       const card = event.target.closest(".example-card.has-motion");

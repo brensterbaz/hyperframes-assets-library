@@ -23,9 +23,9 @@ Interactive procedural Three.js specimens plus researched free code, model, text
 
 ## Snapshot
 
-- 24 interactive procedural specimens
+- 40 interactive procedural specimens
 - 42 researched code libraries
-- 10 free asset sources
+- 27 free asset sources
 
 > Publicly downloadable does not mean freely redistributable. Preserve each record's licence signal and recheck the linked source before use.
 
@@ -316,6 +316,198 @@ A composed stack of reusable primitive meshes.
 - Three.js API: `Group`
 - Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
 - Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Polyhedra Stack specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Low-poly Cottage
+
+A reusable house assembled from walls, roof, door, windows and chimney.
+
+- ID: `three:specimen:cottage`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Low-poly Cottage specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Pine Tree
+
+A game-ready evergreen made from a trunk and layered foliage cones.
+
+- ID: `three:specimen:pine-tree`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Nature
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Pine Tree specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Forest Cluster
+
+A compact grove demonstrating varied reusable tree silhouettes.
+
+- ID: `three:specimen:forest`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Nature
+- Three.js API: `InstancedMesh`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/InstancedMesh)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Forest Cluster specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Village Block
+
+A small settlement of houses, paths, trees and shared props.
+
+- ID: `three:specimen:village`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Village Block specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Castle Keep
+
+Walls, battlements, towers and a gate composed from primitives.
+
+- ID: `three:specimen:castle`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Castle Keep specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Watchtower
+
+A raised wooden lookout with supports, platform and pitched roof.
+
+- ID: `three:specimen:watchtower`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Watchtower specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Stone Bridge
+
+A modular crossing with deck, parapets, piers and approach stones.
+
+- ID: `three:specimen:bridge`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Stone Bridge specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Terrain Island
+
+A low-poly island tile with slopes, water, rocks and trees.
+
+- ID: `three:specimen:terrain`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Nature
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Terrain Island specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Rock Formation
+
+A varied cluster of faceted stones for terrain dressing.
+
+- ID: `three:specimen:rocks`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Nature
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Rock Formation specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Wooden Crate
+
+A readable game prop built from a box, edge braces and stamped face.
+
+- ID: `three:specimen:crate`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Wooden Crate specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Barrel
+
+A curved storage prop with wooden staves and metal bands.
+
+- ID: `three:specimen:barrel`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Barrel specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Sword & Shield
+
+A paired fantasy equipment display with simple metallic materials.
+
+- ID: `three:specimen:sword-shield`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Sword & Shield specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Treasure Chest
+
+An opening loot chest with metal bands and glowing coins.
+
+- ID: `three:specimen:treasure`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Treasure Chest specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Coin Pickup
+
+A spinning collectible with a pulsing ground marker.
+
+- ID: `three:specimen:coin`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `CylinderGeometry`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/geometries/CylinderGeometry)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Coin Pickup specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Low-poly Car
+
+A compact vehicle with body, cabin, bumpers and rotating wheels.
+
+- ID: `three:specimen:car`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Vehicles
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Low-poly Car specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Robot Character
+
+A friendly articulated character assembled from skinned-game-style volumes.
+
+- ID: `three:specimen:robot`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Characters
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Robot Character specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
 
 ## Three.js
 
@@ -821,60 +1013,247 @@ Accessible web component for presenting interactive 3D models and AR.
 - Source: [open source](https://github.com/google/model-viewer)
 - Reuse prompt: Evaluate Google Model Viewer for a Three.js project that needs [FEATURE]. Start from its official documentation, install it with “npm install @google/model-viewer”, create one isolated proof of concept, record bundle and rendering costs, and verify the current Apache-2.0 licence signal before production reuse.
 
+## Kenney Nature Kit
+
+Large low-poly environment kit for forests, gardens, terrain dressing and mobile games.
+
+- ID: `three:assets:kenney-nature-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 330 trees · rocks · foliage
+- Source: [open source](https://kenney.nl/assets/nature-kit)
+- Reuse prompt: Find a 330 trees · rocks · foliage asset on Kenney Nature Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Castle Kit
+
+Modular medieval walls, towers, roofs, gates and fortification pieces.
+
+- ID: `three:assets:kenney-castle-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 75 castle pieces
+- Source: [open source](https://kenney.nl/assets/castle-kit)
+- Reuse prompt: Find a 75 castle pieces asset on Kenney Castle Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Survival Kit
+
+Animated survival props and nature assets for camps, crafting and exploration scenes.
+
+- ID: `three:assets:kenney-survival-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 80 survival models
+- Source: [open source](https://kenney.nl/assets/survival-kit)
+- Reuse prompt: Find a 80 survival models asset on Kenney Survival Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Racing Kit
+
+Low-poly vehicles and modular racing-scene pieces ready for prototyping.
+
+- ID: `three:assets:kenney-racing-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: Vehicles · track pieces
+- Source: [open source](https://kenney.nl/assets/racing-kit)
+- Reuse prompt: Find a vehicles · track pieces asset on Kenney Racing Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney Train Kit
+
+Transport models for railway, logistics and town-building scenes.
+
+- ID: `three:assets:kenney-train-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: Trains · rails · stations
+- Source: [open source](https://kenney.nl/assets/train-kit)
+- Reuse prompt: Find a trains · rails · stations asset on Kenney Train Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney City Kit · Industrial
+
+Factories, warehouses and industrial architecture for modular city blocks.
+
+- ID: `three:assets:kenney-city-kit-industrial`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 25 factories · warehouses
+- Source: [open source](https://www.kenney.nl/assets/city-kit-industrial)
+- Reuse prompt: Find a 25 factories · warehouses asset on Kenney City Kit · Industrial for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Kenney City Kit · Roads
+
+Optimized road, intersection and street pieces for towns and driving games.
+
+- ID: `three:assets:kenney-city-kit-roads`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 70 road pieces
+- Source: [open source](https://kenney.nl/assets/city-kit-roads)
+- Reuse prompt: Find a 70 road pieces asset on Kenney City Kit · Roads for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Ultimate Nature
+
+Trees, plants, stones and landscape props in FBX, OBJ and Blend formats.
+
+- ID: `three:assets:quaternius-ultimate-nature`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 150 environment models
+- Source: [open source](https://quaternius.com/packs/ultimatenature.html)
+- Reuse prompt: Find a 150 environment models asset on Quaternius Ultimate Nature for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Medieval Village MegaKit
+
+Grid-snapping walls, roofs, stairs, doors, windows and vines with free glTF downloads.
+
+- ID: `three:assets:quaternius-medieval-village-megakit`
+- Kind: `asset-library`
+- Licence signal: CC0 · 60–70% free tier
+- Category: 304 modular village pieces
+- Source: [open source](https://quaternius.com/packs/medievalvillagemegakit.html)
+- Reuse prompt: Find a 304 modular village pieces asset on Quaternius Medieval Village MegaKit for [SCENE]. Confirm the individual asset’s current licence (CC0 · 60–70% free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Modular Dungeon
+
+Modular walls plus barrels, torches, potions and dungeon dressing props.
+
+- ID: `three:assets:quaternius-modular-dungeon`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 41 dungeon models
+- Source: [open source](https://quaternius.com/packs/medievaldungeon.html)
+- Reuse prompt: Find a 41 dungeon models asset on Quaternius Modular Dungeon for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Platformer Game Kit
+
+Characters, enemies, platforms and collectibles for a complete 3D platformer prototype.
+
+- ID: `three:assets:quaternius-platformer-game-kit`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 112 models · 18 animations
+- Source: [open source](https://quaternius.com/packs/ultimateplatformer.html)
+- Reuse prompt: Find a 112 models · 18 animations asset on Quaternius Platformer Game Kit for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Animated Animals
+
+Animated wildlife with walk, run, attack, jump and death cycles in glTF and source formats.
+
+- ID: `three:assets:quaternius-animated-animals`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 12 animals · 12+ animations each
+- Source: [open source](https://quaternius.com/packs/ultimateanimatedanimals.html)
+- Reuse prompt: Find a 12 animals · 12+ animations each asset on Quaternius Animated Animals for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Ultimate RPG
+
+Weapons, loot, characters and fantasy props with individual PNG reference renders.
+
+- ID: `three:assets:quaternius-ultimate-rpg`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 106 RPG models
+- Source: [open source](https://quaternius.com/packs/ultimaterpg.html)
+- Reuse prompt: Find a 106 rpg models asset on Quaternius Ultimate RPG for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## Quaternius Spaceships
+
+A small public-domain spaceship set for arcade, strategy and background fleets.
+
+- ID: `three:assets:quaternius-spaceships`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 5 low-poly ships
+- Source: [open source](https://quaternius.com/packs/spaceships.html)
+- Reuse prompt: Find a 5 low-poly ships asset on Quaternius Spaceships for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit Forest Nature Pack
+
+Optimized forest models using one gradient atlas; free files include FBX, glTF and OBJ.
+
+- ID: `three:assets:kaykit-forest-nature-pack`
+- Kind: `asset-library`
+- Licence signal: CC0 · free tier
+- Category: 100+ free trees · rocks · bushes
+- Source: [open source](https://kaylousberg.itch.io/kaykit-forest)
+- Reuse prompt: Find a 100+ free trees · rocks · bushes asset on KayKit Forest Nature Pack for [SCENE]. Confirm the individual asset’s current licence (CC0 · free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit Dungeon Pack
+
+Walls, floors, stairs, doors, chests, barrels, furniture, traps and banners for mobile-friendly levels.
+
+- ID: `three:assets:kaykit-dungeon-pack`
+- Kind: `asset-library`
+- Licence signal: CC0 · free tier
+- Category: 200 free modular assets
+- Source: [open source](https://kaylousberg.itch.io/kaykit-dungeon-pack)
+- Reuse prompt: Find a 200 free modular assets asset on KayKit Dungeon Pack for [SCENE]. Confirm the individual asset’s current licence (CC0 · free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit Medieval Builder
+
+Legacy but complete RTS/world-building kit with houses, walls, roads, water and biome variants.
+
+- ID: `three:assets:kaykit-medieval-builder`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 200+ buildings · tiles · scenery
+- Source: [open source](https://kaylousberg.itch.io/kaykit-medieval-builder-pack)
+- Reuse prompt: Find a 200+ buildings · tiles · scenery asset on KayKit Medieval Builder for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit Furniture Bits
+
+Interior furniture for rooms, life simulations and cozy game environments.
+
+- ID: `three:assets:kaykit-furniture-bits`
+- Kind: `asset-library`
+- Licence signal: CC0 · free tier
+- Category: 50+ free furniture models
+- Source: [open source](https://kaylousberg.itch.io/furniture-bits)
+- Reuse prompt: Find a 50+ free furniture models asset on KayKit Furniture Bits for [SCENE]. Confirm the individual asset’s current licence (CC0 · free tier), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
+## KayKit Character Animations
+
+Idle, movement, combat, tools, simulation and special animation clips in FBX and glTF.
+
+- ID: `three:assets:kaykit-character-animations`
+- Kind: `asset-library`
+- Licence signal: CC0
+- Category: 161 humanoid animations
+- Source: [open source](https://kaylousberg.itch.io/kaykit-character-animations)
+- Reuse prompt: Find a 161 humanoid animations asset on KayKit Character Animations for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+
 ## Poly Haven
 
-No-paywall collection of production-ready public-domain assets.
+No-paywall collection of production-ready public-domain assets for realistic worlds.
 
 - ID: `three:assets:poly-haven`
 - Kind: `asset-library`
 - Licence signal: CC0
-- Category: Models · Textures · HDRIs
+- Category: Models · textures · HDRIs
 - Source: [open source](https://polyhaven.com/)
 - Reuse prompt: Find a models · textures · hdris asset on Poly Haven for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## ambientCG
 
-Large library of PBR materials, environments and models with no attribution required.
+Large library of PBR surfaces, environments and models with no attribution required.
 
 - ID: `three:assets:ambientcg`
 - Kind: `asset-library`
 - Licence signal: CC0
-- Category: Materials · HDRIs · Models
+- Category: Materials · HDRIs · models
 - Source: [open source](https://ambientcg.com/)
 - Reuse prompt: Find a materials · hdris · models asset on ambientCG for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
-## Kenney
-
-Modular low-poly packs, UI, audio and game assets; the Kenney logo is excluded.
-
-- ID: `three:assets:kenney`
-- Kind: `asset-library`
-- Licence signal: CC0 on asset pages
-- Category: Game asset packs
-- Source: [open source](https://kenney.nl/assets)
-- Reuse prompt: Find a game asset packs asset on Kenney for [SCENE]. Confirm the individual asset’s current licence (CC0 on asset pages), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
-
-## Quaternius
-
-Characters, environments, props and animation packs for personal and commercial work.
-
-- ID: `three:assets:quaternius`
-- Kind: `asset-library`
-- Licence signal: CC0
-- Category: Low-poly models
-- Source: [open source](https://quaternius.com/)
-- Reuse prompt: Find a low-poly models asset on Quaternius for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
-
 ## CGBookcase
 
-Hundreds of tileable PBR texture sets available without attribution.
+Hundreds of tileable PBR texture sets for paths, walls, roofs, bark and terrain.
 
 - ID: `three:assets:cgbookcase`
 - Kind: `asset-library`
 - Licence signal: CC0
-- Category: PBR textures
+- Category: PBR terrain · building textures
 - Source: [open source](https://www.cgbookcase.com/textures)
-- Reuse prompt: Find a pbr textures asset on CGBookcase for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+- Reuse prompt: Find a pbr terrain · building textures asset on CGBookcase for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## ShareTextures
 
@@ -883,31 +1262,31 @@ Large free library; no automated downloads, hotlinking or asset redistribution.
 - ID: `three:assets:sharetextures`
 - Kind: `asset-library`
 - Licence signal: Custom CC0-style restrictions
-- Category: Textures · Models · Atlases
+- Category: Textures · models · atlases
 - Source: [open source](https://www.sharetextures.com/)
 - Reuse prompt: Find a textures · models · atlases asset on ShareTextures for [SCENE]. Confirm the individual asset’s current licence (Custom CC0-style restrictions), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## Poly Pizza
 
-Searchable library of free low-poly models; inspect each model’s Creative Commons terms.
+Search houses, trees, characters, vehicles and props; inspect each model’s Creative Commons terms.
 
 - ID: `three:assets:poly-pizza`
 - Kind: `asset-library`
 - Licence signal: Varies per model
-- Category: Low-poly models
+- Category: 10,500+ low-poly models
 - Source: [open source](https://poly.pizza/)
-- Reuse prompt: Find a low-poly models asset on Poly Pizza for [SCENE]. Confirm the individual asset’s current licence (Varies per model), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+- Reuse prompt: Find a 10,500+ low-poly models asset on Poly Pizza for [SCENE]. Confirm the individual asset’s current licence (Varies per model), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## Khronos glTF Sample Assets
 
-Canonical test and showcase models for glTF features, each with its own licence metadata.
+Canonical test and showcase models for loaders, animation, materials and compression features.
 
 - ID: `three:assets:khronos-gltf-sample-assets`
 - Kind: `asset-library`
 - Licence signal: Varies per asset
-- Category: glTF models
+- Category: Reference glTF models
 - Source: [open source](https://github.com/KhronosGroup/glTF-Sample-Assets)
-- Reuse prompt: Find a gltf models asset on Khronos glTF Sample Assets for [SCENE]. Confirm the individual asset’s current licence (Varies per asset), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+- Reuse prompt: Find a reference gltf models asset on Khronos glTF Sample Assets for [SCENE]. Confirm the individual asset’s current licence (Varies per asset), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## NASA 3D Resources
 
@@ -916,9 +1295,9 @@ Spacecraft, terrain, imagery and printable models; NASA marks and third-party ma
 - ID: `three:assets:nasa-3d-resources`
 - Kind: `asset-library`
 - Licence signal: NASA media guidelines
-- Category: Space models · Textures
+- Category: Spacecraft · terrain · textures
 - Source: [open source](https://science.nasa.gov/3d-resources/)
-- Reuse prompt: Find a space models · textures asset on NASA 3D Resources for [SCENE]. Confirm the individual asset’s current licence (NASA media guidelines), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
+- Reuse prompt: Find a spacecraft · terrain · textures asset on NASA 3D Resources for [SCENE]. Confirm the individual asset’s current licence (NASA media guidelines), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## OpenGameArt
 
@@ -927,7 +1306,7 @@ Community game-art repository spanning public domain, Creative Commons and GPL a
 - ID: `three:assets:opengameart`
 - Kind: `asset-library`
 - Licence signal: Varies per asset
-- Category: Models · Textures · Audio
+- Category: Models · textures · audio
 - Source: [open source](https://opengameart.org/)
 - Reuse prompt: Find a models · textures · audio asset on OpenGameArt for [SCENE]. Confirm the individual asset’s current licence (Varies per asset), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
