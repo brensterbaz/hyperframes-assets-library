@@ -1,0 +1,11 @@
+{
+  "name": "hyperframes-asset-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deployable visual and machine-readable atlas of HyperFrames assets.",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "preview": "npx --yes serve dist -l 4177"
+  }
+}

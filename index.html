@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2311130f'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='20' fill='%23d8ff45' font-family='monospace'%3EHF%3C/text%3E%3C/svg%3E" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A researched visual catalog of official and community HyperFrames assets." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#11130f" />
+    <title>HyperFrames Asset Atlas</title>
+    <link rel="alternate" type="application/json" href="catalog.json" title="HyperFrames Asset Atlas structured catalog" />
+    <link rel="alternate" type="text/markdown" href="catalog.md" title="HyperFrames Asset Atlas Obsidian document" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">Skip to catalog</a>
+
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="HyperFrames Asset Atlas home">
+        <span class="wordmark-mark">HF</span>
+        <span>Asset Atlas</span>
+      </a>
+      <nav aria-label="Document sections">
+        <a href="#official">Official</a>
+        <a href="#starters">Starters</a>
+        <a href="#audio">Audio</a>
+        <a href="#community">Community</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <span class="edition">Research edition · 02 Aug 2026</span>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <p class="eyebrow">A field guide to video-ready building blocks</p>
+        <h1 id="hero-title"><span>Hyper</span><span>Frames</span><em>assets.</em></h1>
+        <div class="hero-copy">
+          <p>A visual, searchable inventory of the official registry, bundled sound effects, starter projects, and the most useful public community libraries found on GitHub.</p>
+          <p class="scope-note"><strong>Scope:</strong> the official registry is complete at the pinned commit below. Community research is curated, because GitHub is open-ended and reuse rights vary by repository.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#official">Browse everything</a>
+          <a class="button" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noreferrer">Open official GitHub ↗</a>
+        </div>
+        <div class="metric-strip" aria-label="Catalog totals">
+          <article><strong id="stat-blocks">—</strong><span>official blocks</span></article>
+          <article><strong id="stat-components">—</strong><span>official components</span></article>
+          <article><strong id="stat-examples">—</strong><span>starter examples</span></article>
+          <article><strong id="stat-sfx">—</strong><span>bundled SFX</span></article>
+        </div>
+      </section>
+
+      <section class="orientation" aria-labelledby="orientation-title">
+        <div>
+          <p class="section-kicker">Read this first</p>
+          <h2 id="orientation-title">Not every “asset” behaves the same.</h2>
+        </div>
+        <div class="orientation-grid">
+          <article class="definition definition-block">
+            <span>01 · Block</span>
+            <h3>Standalone sub-composition</h3>
+            <p>Has its own dimensions, duration, timeline and preview. Install it, then mount it with <code>data-composition-src</code>.</p>
+          </article>
+          <article class="definition definition-component">
+            <span>02 · Component</span>
+            <h3>Effect snippet</h3>
+            <p>CSS, HTML or JavaScript merged into a host composition. Useful for captions, grain, wipes, masks and small effects.</p>
+          </article>
+          <article class="definition definition-example">
+            <span>03 · Starter</span>
+            <h3>Whole-project starting point</h3>
+            <p>Created with <code>hyperframes init --example</code>. Best for learning structure or beginning a new video treatment.</p>
+          </article>
+          <article class="definition definition-media">
+            <span>04 · Media</span>
+            <h3>Frozen audio or imagery</h3>
+            <p>Bundled SFX are local and deterministic. HeyGen’s larger music/image catalogs are resolved on demand and are not stored in this GitHub registry.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="official" class="catalog-section ruled" aria-labelledby="official-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Official registry · complete</p>
+            <h2 id="official-title">Installable blocks & components</h2>
+          </div>
+          <div class="section-note">
+            <span class="status-dot"></span>
+            Pinned to <a href="https://github.com/heygen-com/hyperframes/commit/74fadf69c464c0e0658bd7a6b740986fc3aceba8" target="_blank" rel="noreferrer"><code>74fadf6</code></a> · CLI <code>0.7.88</code>
+          </div>
+        </div>
+
+        <div id="catalog" class="catalog-controls">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="catalog-search" type="search" placeholder="Try “lower third”, “map”, “caption”…" autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <div class="type-switch" role="group" aria-label="Filter by registry item type">
+            <button class="active" data-type="all">All</button>
+            <button data-type="block">Blocks</button>
+            <button data-type="component">Components</button>
+          </div>
+          <button id="clear-filters" class="clear-button" type="button">Reset filters</button>
+        </div>
+        <div id="category-filters" class="category-filters" aria-label="Filter by category"></div>
+        <div class="results-line"><span id="results-count">—</span><span id="preview-guidance">Hover any motion-labelled card to play, or click for a larger view.</span></div>
+        <div id="official-grid" class="asset-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <span>0 matches</span>
+          <p>Try a broader term or reset the filters.</p>
+        </div>
+      </section>
+
+      <section id="starters" class="catalog-section dark-section" aria-labelledby="starters-title">
+        <div class="section-heading inverted">
+          <div>
+            <p class="section-kicker">Official starter projects</p>
+            <h2 id="starters-title">Eight ways to begin</h2>
+          </div>
+          <p>Contact sheets were rendered locally from the supported examples. Several legacy examples produce stricter lint findings under CLI 0.7.88, so treat them as visual starting points and run <code>check</code> after adapting.</p>
+        </div>
+        <div id="examples-grid" class="example-grid"></div>
+      </section>
+
+      <section id="audio" class="catalog-section audio-section" aria-labelledby="audio-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Bundled offline library</p>
+            <h2 id="audio-title">19 sound effects you already have</h2>
+          </div>
+          <p>These ship with the media skill. Listen here, then resolve by intent so the file is copied into your project and recorded in its media ledger.</p>
+        </div>
+        <div id="sfx-grid" class="sfx-grid"></div>
+      </section>
+
+      <section id="community" class="catalog-section community-section ruled" aria-labelledby="community-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Further GitHub research</p>
+            <h2 id="community-title">The ecosystem beyond the registry</h2>
+          </div>
+          <p>Community entries are deliberately separated from official assets. “Reusable” describes their technical structure, not blanket permission to redistribute; the license table below controls that decision.</p>
+        </div>
+
+        <div class="repo-ledger" id="repo-ledger"></div>
+
+        <article class="library-block" id="motion-library">
+          <div class="library-intro">
+            <div>
+              <p class="library-label">01 · Reusable motion overlays</p>
+              <h3>HyperFrames Motion Library</h3>
+            </div>
+            <p>Twenty parameterized 16:9 templates focused on data visualization, transparent overlays and knowledge explainers. Hover a card or use its play button to run the real sample render.</p>
+            <a href="https://github.com/nutllwhy/hyperframes-motion-library" target="_blank" rel="noreferrer">Repository ↗</a>
+          </div>
+          <div id="motion-grid" class="community-grid video-grid"></div>
+        </article>
+
+        <article class="library-block" id="education-library">
+          <div class="library-intro">
+            <div>
+              <p class="library-label">02 · Education & training</p>
+              <h3>Hyperslides Educational Catalog</h3>
+            </div>
+            <p>Thirty-one V4 variable-native templates with real motion renders: timelines, process flows, decision models, ethics cards, FAQs and trainer-led layouts. Hover or tap play to preview. MIT-licensed.</p>
+            <a href="https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog" target="_blank" rel="noreferrer">Repository ↗</a>
+          </div>
+          <div id="education-grid" class="community-grid"></div>
+        </article>
+
+        <article class="library-block" id="prompt-library">
+          <div class="library-intro">
+            <div>
+              <p class="library-label">03 · Visual prompt recipes</p>
+              <h3>Xiaolan Motion Prompt Bank</h3>
+            </div>
+            <p>Fifty-seven named recipes with animated references across captions, product ads, data, logos, transitions and VFX. Hover or tap play to preview; use the linked recipes as reproducible briefs.</p>
+            <a href="https://github.com/cindyxu1030/xiaolan-prompt-bank" target="_blank" rel="noreferrer">Repository ↗</a>
+          </div>
+          <div id="prompt-grid" class="community-grid compact-grid"></div>
+        </article>
+
+        <article class="effects-feature">
+          <div class="effects-copy">
+            <p class="library-label">04 · Live effect-ID catalog</p>
+            <h3>YUV.AI Effects Catalog</h3>
+            <p>A single HyperFrames-compatible HTML artifact containing <strong id="effects-count">—</strong> live demos. It is unusually useful for art direction because every effect has a stable, copyable ID.</p>
+            <div id="effects-groups" class="effect-groups"></div>
+            <div class="button-row">
+              <a class="button button-primary" href="https://effects.yuv.ai" target="_blank" rel="noreferrer">Open live catalog ↗</a>
+              <a class="button" href="https://github.com/hoodini/effects-yuv-ai" target="_blank" rel="noreferrer">View source ↗</a>
+            </div>
+          </div>
+          <a class="effects-shot" href="https://effects.yuv.ai" target="_blank" rel="noreferrer">
+            <img src="assets/community/effects-yuv/catalog.jpg" alt="Viewport capture of the YUV.AI HyperFrames effects catalog" loading="lazy" />
+            <span>Live page · 90 effect IDs</span>
+          </a>
+        </article>
+      </section>
+
+      <section id="sources" class="catalog-section source-section" aria-labelledby="sources-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Decision guide</p>
+            <h2 id="sources-title">What you can safely reuse</h2>
+          </div>
+          <p>Always check the repository at the time you use it. A missing license generally means copyright remains with the author even when the code is public.</p>
+        </div>
+        <div class="license-table" role="table" aria-label="Source and reuse guidance">
+          <div class="license-row license-head" role="row"><span>Source</span><span>What is shared</span><span>License signal</span><span>Practical guidance</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noreferrer">heygen-com/hyperframes</a><span>Registry + framework + examples</span><strong class="license-ok">Apache-2.0</strong><span>Best default. Keep attribution/notice requirements.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog" target="_blank" rel="noreferrer">Hyperslides catalog</a><span>31 V4 + 14 legacy education templates</span><strong class="license-ok">MIT</strong><span>Reusable with the MIT notice preserved.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/cindyxu1030/xiaolan-prompt-bank" target="_blank" rel="noreferrer">Xiaolan prompt bank</a><span>Prompts + example GIFs</span><strong class="license-care">CC BY-NC-SA 4.0</strong><span>Prompt bank is non-commercial; the author states your rendered videos are yours.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/nateherkai/hyperframes-student-kit" target="_blank" rel="noreferrer">Student Kit</a><span>12 finished production projects</span><strong class="license-ok">MIT code</strong><span>AIS brand assets are excluded from reuse. Replace them before shipping.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/nutllwhy/hyperframes-motion-library" target="_blank" rel="noreferrer">Motion Library</a><span>20 parameterized templates + sample renders</span><strong class="license-stop">No license detected</strong><span>Study or link; ask the author before redistribution/commercial reuse.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/heygen-com/hyperframes-launches" target="_blank" rel="noreferrer">HyperFrames Launches</a><span>16 HeyGen production compositions</span><strong class="license-stop">No license detected</strong><span>Excellent reference source; verify rights for code and LFS media before reuse.</span></div>
+          <div class="license-row" role="row"><a href="https://github.com/hoodini/effects-yuv-ai" target="_blank" rel="noreferrer">YUV.AI effects</a><span>90 effect demos in one HTML catalog</span><strong class="license-care">MIT stated in page</strong><span>Confirm repository license file/status before copying beyond the linked skills.</span></div>
+        </div>
+        <div class="source-footnotes">
+          <p><strong>Method.</strong> Registry manifests and catalog thumbnails came from the official repository and preview CDN; community repositories were inspected by tree, README, manifest, sample render and license. Counts are a point-in-time snapshot dated 2 August 2026.</p>
+          <p><strong>Useful commands.</strong> <code>npx hyperframes catalog --json</code> lists the live official registry. <code>npx hyperframes add &lt;name&gt;</code> installs a block/component. <code>npx hyperframes init my-video --example &lt;name&gt;</code> creates a starter project.</p>
+        </div>
+        <aside class="machine-access" aria-labelledby="machine-access-title">
+          <div>
+            <p class="section-kicker">Hermes · Obsidian · Mission Control</p>
+            <h3 id="machine-access-title">Ready for ingestion</h3>
+            <p>The deployment includes stable machine-readable endpoints, YAML-frontmatter Markdown and relative media URLs that resolve against the Vercel origin.</p>
+          </div>
+          <div class="machine-links">
+            <a href="catalog.json"><span>Structured data</span><strong>catalog.json ↗</strong></a>
+            <a href="catalog.md"><span>Obsidian import</span><strong>catalog.md ↗</strong></a>
+            <a href="llms.txt"><span>Agent routing</span><strong>llms.txt ↗</strong></a>
+            <a href="health.json"><span>Build health</span><strong>health.json ↗</strong></a>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <p>HyperFrames Asset Atlas · independent research document · generated 02 Aug 2026</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <dialog id="detail-dialog">
+      <button class="dialog-close" type="button" aria-label="Close details">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite">Copied</div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

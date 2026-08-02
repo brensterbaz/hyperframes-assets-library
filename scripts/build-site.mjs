@@ -1,0 +1,289 @@
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
+import { fileURLToPath } from "node:url";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const dist = path.join(root, "dist");
+
+function loadCatalog() {
+  const sandbox = { window: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(root, "data.js"), "utf8"), sandbox, { filename: "data.js" });
+  if (!sandbox.window.HF_CATALOG) throw new Error("data.js did not expose window.HF_CATALOG");
+  return sandbox.window.HF_CATALOG;
+}
+
+function urlFor(value) {
+  return value ? `/${String(value).replace(/^\//, "")}` : null;
+}
+
+function officialItem(item) {
+  return {
+    id: `official:${item.type}:${item.name}`,
+    name: item.name,
+    title: item.title,
+    kind: item.type,
+    collection: "official-registry",
+    category: item.category,
+    description: item.description,
+    tags: item.tags || [],
+    durationSeconds: item.duration,
+    previewDurationSeconds: item.videoDuration || null,
+    dimensions: item.dimensions,
+    installCommand: item.command,
+    previewUrl: urlFor(item.preview),
+    motionUrl: urlFor(item.video),
+    sourceUrl: item.sourceUrl,
+    docsUrl: item.docsUrl,
+  };
+}
+
+function communityItem(item, collection, kind) {
+  return {
+    id: `community:${collection}:${item.name}`,
+    name: item.name,
+    title: item.title,
+    kind,
+    collection,
+    category: item.category || item.type || null,
+    description: item.description || null,
+    tags: item.tags || [],
+    durationSeconds: item.videoDuration ?? item.duration ?? null,
+    previewUrl: urlFor(item.preview),
+    motionUrl: urlFor(item.video),
+    sourceUrl: item.sourceUrl,
+  };
+}
+
+function buildIngestionCatalog(data) {
+  const collections = [
+    { id: "official-registry", title: "Official HyperFrames Registry", license: "Apache-2.0" },
+    { id: "official-examples", title: "Official Starter Examples", license: "Apache-2.0" },
+    { id: "bundled-sfx", title: "Bundled Sound Effects", license: "See official repository" },
+    { id: "motion-library", title: "HyperFrames Motion Library", license: "No license detected" },
+    { id: "educational-catalog", title: "Hyperslides Educational Catalog", license: "MIT" },
+    { id: "prompt-bank", title: "Xiaolan Motion Prompt Bank", license: "CC BY-NC-SA 4.0" },
+    { id: "yuv-effects", title: "YUV.AI Effects Catalog", license: "MIT stated on catalog page; verify repository" },
+  ];
+  const items = [
+    ...data.official.map(officialItem),
+    ...data.examples.map((item) => ({
+      id: `official:example:${item.name}`,
+      name: item.name,
+      title: item.title,
+      kind: "starter-example",
+      collection: "official-examples",
+      category: item.category,
+      description: item.description,
+      tags: [],
+      durationSeconds: item.duration,
+      dimensions: item.dimensions,
+      installCommand: item.command,
+      previewUrl: urlFor(item.preview),
+      motionUrl: null,
+      sourceUrl: item.sourceUrl,
+    })),
+    ...data.sfx.map((item) => ({
+      id: `media:sfx:${item.name}`,
+      name: item.name,
+      title: item.title,
+      kind: "sound-effect",
+      collection: "bundled-sfx",
+      category: "Audio",
+      description: item.description,
+      tags: ["audio", "sfx"],
+      durationSeconds: item.duration,
+      audioUrl: urlFor(item.audio),
+      resolveCommand: item.command,
+    })),
+    ...data.motionLibrary.map((item) => communityItem(item, "motion-library", "motion-template")),
+    ...data.education.map((item) => communityItem(item, "educational-catalog", "educational-template")),
+    ...data.promptBank.map((item) => communityItem(item, "prompt-bank", "motion-recipe")),
+    ...data.effects.ids.map((name) => ({
+      id: `community:yuv-effects:${name}`,
+      name,
+      title: name,
+      kind: "effect-id",
+      collection: "yuv-effects",
+      category: name.split(".")[0],
+      description: "Live effect identifier in the YUV.AI HyperFrames-compatible catalog.",
+      tags: ["effect", name.split(".")[0]],
+      sourceUrl: "https://effects.yuv.ai",
+    })),
+  ];
+
+  const licenses = new Map(collections.map((collection) => [collection.id, collection.license]));
+  const standaloneItems = items.map((item) => ({ ...item, licenseSignal: licenses.get(item.collection) || "Verify source" }));
+  const motionCount = standaloneItems.filter((item) => item.motionUrl).length;
+  return {
+    schemaVersion: "1.0.0",
+    title: "HyperFrames Asset Atlas",
+    description: "Visual and machine-readable catalog of official HyperFrames registry assets, bundled SFX, starter projects, and curated community libraries.",
+    generatedAt: data.generatedAt,
+    officialCommit: data.officialCommit,
+    cliVersion: data.cliVersion,
+    sourceRepository: "https://github.com/heygen-com/hyperframes",
+    ingestion: {
+      preferredDocument: "/catalog.md",
+      structuredData: "/catalog.json",
+      llmIndex: "/llms.txt",
+      health: "/health.json",
+      apiAliases: ["/api/catalog", "/api/health", "/obsidian"],
+    },
+    stats: {
+      items: standaloneItems.length,
+      motionPreviews: motionCount,
+      officialBlocks: data.official.filter((item) => item.type === "block").length,
+      officialComponents: data.official.filter((item) => item.type === "component").length,
+      starterExamples: data.examples.length,
+      soundEffects: data.sfx.length,
+      motionTemplates: data.motionLibrary.length,
+      educationalTemplates: data.education.length,
+      promptRecipes: data.promptBank.length,
+      effectIds: data.effects.ids.length,
+    },
+    collections,
+    items: standaloneItems,
+  };
+}
+
+function markdownFor(catalog) {
+  const lines = [
+    "---",
+    "title: HyperFrames Asset Atlas",
+    "type: asset-catalog",
+    `generated: ${catalog.generatedAt}`,
+    `official_commit: ${catalog.officialCommit}`,
+    `hyperframes_cli: ${catalog.cliVersion}`,
+    "tags:",
+    "  - hyperframes",
+    "  - video-assets",
+    "  - motion-design",
+    "  - mission-control",
+    "ingestion_status: ready",
+    "---",
+    "",
+    "# HyperFrames Asset Atlas",
+    "",
+    catalog.description,
+    "",
+    "## Ingestion entry points",
+    "",
+    "- Interactive atlas: [open the visual catalog](/)",
+    "- Structured catalog: [catalog.json](/catalog.json)",
+    "- LLM routing index: [llms.txt](/llms.txt)",
+    "- Health and counts: [health.json](/health.json)",
+    "",
+    "## Snapshot",
+    "",
+    "| Metric | Count |",
+    "| --- | ---: |",
+    ...Object.entries(catalog.stats).map(([key, value]) => `| ${key.replace(/([A-Z])/g, " $1").replace(/^./, (c) => c.toUpperCase())} | ${value} |`),
+    "",
+    "> Reuse rights vary by collection. Review the source repository and license field before copying an asset into production.",
+    "",
+  ];
+
+  for (const collection of catalog.collections) {
+    const items = catalog.items.filter((item) => item.collection === collection.id);
+    lines.push(`## ${collection.title}`, "", `License signal: **${collection.license}** · ${items.length} entries`, "");
+    for (const item of items) {
+      lines.push(`### ${item.title}`, "", item.description || "No description supplied.", "");
+      lines.push(`- ID: \`${item.id}\``);
+      lines.push(`- Kind: \`${item.kind}\``);
+      if (item.category) lines.push(`- Category: ${item.category}`);
+      if (item.tags?.length) lines.push(`- Tags: ${item.tags.map((tag) => `\`${tag}\``).join(", ")}`);
+      if (item.installCommand) lines.push(`- Install: \`${item.installCommand}\``);
+      if (item.resolveCommand) lines.push(`- Resolve: \`${item.resolveCommand}\``);
+      if (item.durationSeconds != null) lines.push(`- Duration: ${item.durationSeconds}s`);
+      if (item.dimensions) lines.push(`- Canvas: ${item.dimensions.width}×${item.dimensions.height}`);
+      if (item.previewUrl) lines.push(`- Poster: [preview](${item.previewUrl})`);
+      if (item.motionUrl) lines.push(`- Motion: [play preview](${item.motionUrl})`);
+      if (item.audioUrl) lines.push(`- Audio: [play sound](${item.audioUrl})`);
+      if (item.docsUrl) lines.push(`- Documentation: [catalog page](${item.docsUrl})`);
+      if (item.sourceUrl) lines.push(`- Source: [repository or live catalog](${item.sourceUrl})`);
+      lines.push("");
+    }
+  }
+  return `${lines.join("\n")}\n`;
+}
+
+function llmsFor(catalog) {
+  return `# HyperFrames Asset Atlas
+
+> A visual and machine-readable library of ${catalog.stats.items} HyperFrames-related assets with ${catalog.stats.motionPreviews} local motion previews.
+
+## Canonical resources
+
+- [Interactive catalog](/): Search, filter, preview motion, inspect licensing, and copy install commands.
+- [Structured catalog](/catalog.json): Preferred source for Mission Control, agents, databases, and programmatic ingestion.
+- [Obsidian document](/catalog.md): Markdown with YAML frontmatter, stable item IDs, source links, and local media links.
+- [Health manifest](/health.json): Build status, schema version, snapshot commit, and verified counts.
+
+## Ingestion guidance
+
+Use catalog.json as the source of truth. Treat each object in items as an independent record keyed by id. Preserve collection and license metadata. Resolve relative media URLs against this site's deployment origin. The Markdown document is optimized for Obsidian import and human browsing.
+
+## Scope
+
+The official registry is complete at commit ${catalog.officialCommit}. Community sources are curated and their reuse rights vary. Do not infer a permissive license from public GitHub visibility.
+`;
+}
+
+function validateMedia(catalog) {
+  const missing = [];
+  for (const item of catalog.items) {
+    for (const key of ["previewUrl", "motionUrl", "audioUrl"]) {
+      if (!item[key]) continue;
+      const local = path.join(root, item[key].replace(/^\//, ""));
+      if (!fs.existsSync(local)) missing.push(`${item.id}:${key}:${item[key]}`);
+    }
+  }
+  if (missing.length) throw new Error(`Missing local media:\n${missing.join("\n")}`);
+}
+
+const data = loadCatalog();
+const catalog = buildIngestionCatalog(data);
+validateMedia(catalog);
+
+const generated = {
+  "catalog.json": `${JSON.stringify(catalog, null, 2)}\n`,
+  "catalog.md": markdownFor(catalog),
+  "llms.txt": llmsFor(catalog),
+  "health.json": `${JSON.stringify({
+    ok: true,
+    schemaVersion: catalog.schemaVersion,
+    generatedAt: catalog.generatedAt,
+    officialCommit: catalog.officialCommit,
+    stats: catalog.stats,
+  }, null, 2)}\n`,
+  "manifest.webmanifest": `${JSON.stringify({
+    name: "HyperFrames Asset Atlas",
+    short_name: "HF Atlas",
+    description: catalog.description,
+    start_url: "/",
+    display: "standalone",
+    background_color: "#eeeae0",
+    theme_color: "#11130f",
+  }, null, 2)}\n`,
+  "robots.txt": "User-agent: *\nAllow: /\n",
+};
+
+for (const [name, contents] of Object.entries(generated)) {
+  fs.writeFileSync(path.join(root, name), contents);
+}
+
+fs.rmSync(dist, { recursive: true, force: true });
+fs.mkdirSync(dist, { recursive: true });
+
+for (const file of ["index.html", "styles.css", "app.js", "data.js", "preview.png", ...Object.keys(generated)]) {
+  fs.copyFileSync(path.join(root, file), path.join(dist, file));
+}
+fs.cpSync(path.join(root, "assets"), path.join(dist, "assets"), { recursive: true });
+
+console.log(JSON.stringify({
+  output: dist,
+  items: catalog.stats.items,
+  motionPreviews: catalog.stats.motionPreviews,
+  copiedMediaFiles: fs.readdirSync(path.join(dist, "assets"), { recursive: true }).length,
+}, null, 2));

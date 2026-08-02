@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-08-02",
+  "officialCommit": "74fadf69c464c0e0658bd7a6b740986fc3aceba8",
+  "stats": {
+    "items": 363,
+    "motionPreviews": 245,
+    "officialBlocks": 113,
+    "officialComponents": 25,
+    "starterExamples": 8,
+    "soundEffects": 19,
+    "motionTemplates": 20,
+    "educationalTemplates": 31,
+    "promptRecipes": 57,
+    "effectIds": 90
+  }
+}

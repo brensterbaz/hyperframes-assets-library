@@ -1,0 +1,18 @@
+# HyperFrames Asset Atlas
+
+> A visual and machine-readable library of 363 HyperFrames-related assets with 245 local motion previews.
+
+## Canonical resources
+
+- [Interactive catalog](/): Search, filter, preview motion, inspect licensing, and copy install commands.
+- [Structured catalog](/catalog.json): Preferred source for Mission Control, agents, databases, and programmatic ingestion.
+- [Obsidian document](/catalog.md): Markdown with YAML frontmatter, stable item IDs, source links, and local media links.
+- [Health manifest](/health.json): Build status, schema version, snapshot commit, and verified counts.
+
+## Ingestion guidance
+
+Use catalog.json as the source of truth. Treat each object in items as an independent record keyed by id. Preserve collection and license metadata. Resolve relative media URLs against this site's deployment origin. The Markdown document is optimized for Obsidian import and human browsing.
+
+## Scope
+
+The official registry is complete at commit 74fadf69c464c0e0658bd7a6b740986fc3aceba8. Community sources are curated and their reuse rights vary. Do not infer a permissive license from public GitHub visibility.
