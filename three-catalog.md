@@ -23,7 +23,7 @@ Interactive procedural Three.js specimens plus researched free code, model, text
 
 ## Snapshot
 
-- 40 interactive procedural specimens
+- 56 interactive procedural specimens
 - 52 researched code libraries
 - 41 free asset sources
 
@@ -508,6 +508,198 @@ A friendly articulated character assembled from skinned-game-style volumes.
 - Three.js API: `Group`
 - Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
 - Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Robot Character specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Furniture Set
+
+A readable table, seating and sofa grouping for interior asset packs.
+
+- ID: `three:specimen:furniture`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Furniture Set specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Restaurant Set
+
+A counter, dining table, plate, food and cookware for restaurant libraries.
+
+- ID: `three:specimen:restaurant`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Restaurant Set specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## City Block
+
+A street block with roads, varied buildings, lamps and traffic scale cues.
+
+- ID: `three:specimen:city`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the City Block specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Factory Floor
+
+Industrial machinery, conveyor rollers, pipes and warehouse equipment.
+
+- ID: `three:specimen:factory`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Factory Floor specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Modular Cave
+
+A rocky tunnel arch with crystals and underground floor dressing.
+
+- ID: `three:specimen:cave`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Nature
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Modular Cave specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Cube Pet
+
+A compact animated cube-style dog with ears, muzzle, tail and walking legs.
+
+- ID: `three:specimen:pet`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Characters
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Cube Pet specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Animated Animal
+
+A low-poly quadruped silhouette with a readable walking cycle.
+
+- ID: `three:specimen:animal`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Characters
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Animated Animal specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Spacecraft
+
+A low-poly ship with cockpit, fuselage, wings, engines and flight motion.
+
+- ID: `three:specimen:spacecraft`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Vehicles
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Spacecraft specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Sci-Fi Props
+
+A futuristic screen, energy crate, robot unit and weapon-like equipment set.
+
+- ID: `three:specimen:sci-fi-props`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Sci-Fi Props specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Space Station Module
+
+A modular corridor/station cluster with airlocks, windows and antennae.
+
+- ID: `three:specimen:space-station`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Buildings
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Space Station Module specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## 3D Icon Grid
+
+A floating set of product-style symbols for UI, explainers and dashboards.
+
+- ID: `three:specimen:icon-grid`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Props
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the 3D Icon Grid specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Spatial UI
+
+Layered panels, controls and cursor feedback arranged in 3D space.
+
+- ID: `three:specimen:spatial-ui`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Systems
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Spatial UI specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Physics Stack
+
+A collision-test stack with bouncing bodies and a ground contact marker.
+
+- ID: `three:specimen:physics-stack`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Systems
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Physics Stack specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Asset Pipeline
+
+Source, optimization and runtime stages shown as a directional 3D pipeline.
+
+- ID: `three:specimen:asset-pipeline`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Systems
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Asset Pipeline specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Component Scene
+
+Nested reusable scene components that communicate framework composition.
+
+- ID: `three:specimen:component-scene`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Systems
+- Three.js API: `Group`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/objects/Group)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Component Scene specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
+
+## Render Test
+
+A controlled material-and-light test for renderers, shaders and post effects.
+
+- ID: `three:specimen:render-test`
+- Kind: `interactive-specimen`
+- Licence signal: Three.js MIT; specimen code original to this atlas
+- Category: Materials
+- Three.js API: `MeshPhysicalMaterial`
+- Documentation: [open docs](https://threejs.org/docs/#api/en/materials/MeshPhysicalMaterial)
+- Reuse prompt: Build an original interactive Three.js scene for [SUBJECT] using the Render Test specimen as a technical starting point. Add OrbitControls, responsive sizing, restrained lighting, a pause control, reduced-motion support, and dispose generated GPU resources when the scene is removed.
 
 ## Three.js
 

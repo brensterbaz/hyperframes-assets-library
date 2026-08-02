@@ -58,6 +58,15 @@
     }).join("");
   }
 
+  function effectDiagram(item, detail = false) {
+    const scene = (side) => `<span class="rm-effect-scene ${side}"><i class="rm-effect-sun"></i><i class="rm-effect-horizon"></i><i class="rm-effect-subject"></i><i class="rm-effect-chip"></i><b>24</b></span>`;
+    return `<div class="rm-effect-behavior rm-effect-${esc(item.name)}${detail ? " is-detail" : ""}" aria-label="Representative before and after diagram for ${esc(item.title)}">
+      <span class="rm-effect-panel rm-effect-before">${scene("source")}<em>Source</em></span>
+      <span class="rm-effect-panel rm-effect-after">${scene("effect")}<em>Effect</em></span>
+      <strong>${esc(item.title)}</strong>
+    </div>`;
+  }
+
   function diagram(item, detail = false) {
     const classes = `rm-diagram rm-${slug(item.visual)}${detail ? " is-detail" : ""}`;
     if (item.collection === "shapes") {
@@ -67,7 +76,7 @@
       return `<div class="${classes}" aria-hidden="true"><strong>Make the point.</strong><span class="rm-mark"></span></div>`;
     }
     if (item.collection === "transitions") {
-      return `<div class="${classes}" aria-hidden="true"><span class="rm-scene-a">A</span><span class="rm-scene-b">B</span><i class="rm-cut-line"></i></div>`;
+      return `<div class="${classes}" aria-hidden="true"><span class="rm-scene-a">A</span><span class="rm-scene-b">B</span><i class="rm-transition-cue"><b>${esc(item.title)}</b><span>→</span></i></div>`;
     }
     if (item.visual === "audio" || item.visual === "audio-waveform") {
       return `<div class="${classes}" aria-hidden="true"><span class="rm-wave">${waveform(item.name)}</span><b>00:${String(item.name.length).padStart(2, "0")}</b></div>`;
@@ -88,8 +97,11 @@
         <span class="rm-media-label"><i></i> Official motion clip</span>
       </div>`;
     }
+    if (item.collection === "effects") {
+      return `<div class="rm-card-visual rm-effect-diagram-visual">${effectDiagram(item, detail)}<span class="rm-media-label">Representative effect behavior</span></div>`;
+    }
     if (item.previewUrl) {
-      return `<div class="rm-card-visual rm-image-visual ${item.collection === "effects" ? "rm-effect-visual" : ""}">
+      return `<div class="rm-card-visual rm-image-visual">
         <img src="${esc(item.previewUrl)}" alt="Official preview for ${esc(item.title)}" loading="lazy" />
         <span class="rm-image-scan" aria-hidden="true"></span>
         <span class="rm-media-label">Official documentation still</span>
@@ -130,7 +142,7 @@
       return !query || itemSearchText(item).includes(query);
     });
     $("#remotion-grid").innerHTML = filtered.map(card).join("");
-    $("#remotion-results").textContent = `${filtered.length} official entries · ${filtered.filter((item) => item.motionUrl).length} cached clips · ${filtered.filter((item) => item.previewUrl).length} official stills`;
+    $("#remotion-results").textContent = `${filtered.length} official entries · ${filtered.filter((item) => item.motionUrl).length} cached clips · ${filtered.filter((item) => item.collection === "effects").length} effect diagrams`;
     $("#remotion-empty").hidden = filtered.length > 0;
     renderFilters();
   }

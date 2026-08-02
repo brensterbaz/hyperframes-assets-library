@@ -42,6 +42,22 @@ const specimenSeed = [
   ["coin","Coin Pickup","Props","CylinderGeometry","A spinning collectible with a pulsing ground marker."],
   ["car","Low-poly Car","Vehicles","Group","A compact vehicle with body, cabin, bumpers and rotating wheels."],
   ["robot","Robot Character","Characters","Group","A friendly articulated character assembled from skinned-game-style volumes."],
+  ["furniture","Furniture Set","Props","Group","A readable table, seating and sofa grouping for interior asset packs."],
+  ["restaurant","Restaurant Set","Props","Group","A counter, dining table, plate, food and cookware for restaurant libraries."],
+  ["city","City Block","Buildings","Group","A street block with roads, varied buildings, lamps and traffic scale cues."],
+  ["factory","Factory Floor","Buildings","Group","Industrial machinery, conveyor rollers, pipes and warehouse equipment."],
+  ["cave","Modular Cave","Nature","Group","A rocky tunnel arch with crystals and underground floor dressing."],
+  ["pet","Cube Pet","Characters","Group","A compact animated cube-style dog with ears, muzzle, tail and walking legs."],
+  ["animal","Animated Animal","Characters","Group","A low-poly quadruped silhouette with a readable walking cycle."],
+  ["spacecraft","Spacecraft","Vehicles","Group","A low-poly ship with cockpit, fuselage, wings, engines and flight motion."],
+  ["sci-fi-props","Sci-Fi Props","Props","Group","A futuristic screen, energy crate, robot unit and weapon-like equipment set."],
+  ["space-station","Space Station Module","Buildings","Group","A modular corridor/station cluster with airlocks, windows and antennae."],
+  ["icon-grid","3D Icon Grid","Props","Group","A floating set of product-style symbols for UI, explainers and dashboards."],
+  ["spatial-ui","Spatial UI","Systems","Group","Layered panels, controls and cursor feedback arranged in 3D space."],
+  ["physics-stack","Physics Stack","Systems","Group","A collision-test stack with bouncing bodies and a ground contact marker."],
+  ["asset-pipeline","Asset Pipeline","Systems","Group","Source, optimization and runtime stages shown as a directional 3D pipeline."],
+  ["component-scene","Component Scene","Systems","Group","Nested reusable scene components that communicate framework composition."],
+  ["render-test","Render Test","Materials","MeshPhysicalMaterial","A controlled material-and-light test for renderers, shaders and post effects."],
 ];
 
 export function loadThreeResearch(root) {

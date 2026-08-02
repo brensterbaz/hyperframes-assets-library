@@ -12,6 +12,7 @@
   const humanize = (value = "") => String(value).replace(/^\d+-/, "").replaceAll("-", " ").replace(/\b\w/g, (character) => character.toUpperCase());
   const toast = $("#toast");
   let toastTimer;
+  let motionFrameObserver;
 
   async function writeClipboard(text) {
     if (navigator.clipboard?.writeText && window.isSecureContext) {
@@ -75,7 +76,7 @@
       ? `<button class="motion-badge card-motion-toggle" type="button" data-official-motion-toggle data-motion-duration="${esc(item.videoDuration)}" aria-label="Play ${esc(item.title)} preview" aria-pressed="false"><i></i><span>Hover or tap to play · ${esc(item.videoDuration)}s</span></button>`
       : item.type === "component" ? `<span class="motion-badge static-badge card-motion-static">Static texture effect</span>` : "";
     return `<article class="asset-card${motionClass}" data-name="${esc(item.name)}">
-      <div class="asset-visual"><img src="${esc(item.preview)}" alt="Preview of ${esc(item.title)}" loading="lazy" />${motionPreview}</div>
+      <div class="asset-visual"><img src="${esc(item.preview)}" alt="Official poster for ${esc(item.title)}" loading="lazy" />${motionPreview}<span class="asset-media-status"><span>Official poster</span><b>Official motion frame</b></span></div>
       <div class="asset-body">
         <div class="asset-meta"><span class="asset-type ${esc(item.type)}">${esc(item.type)}</span><span>${esc(item.category)}</span></div>
         <h3>${esc(item.title)}</h3>
@@ -104,6 +105,7 @@
         : "Hover a motion-labelled card or use its below-preview control. Click the card for a larger view.";
     $("#empty-state").hidden = filtered.length > 0;
     renderCategoryFilters();
+    prepareVisibleMotionFrames();
   }
 
   function openDetails(name) {
@@ -137,11 +139,41 @@
     video.load();
   }
 
+  function seekRepresentativeFrame(video, card) {
+    if (!video || !card || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const duration = Number($("[data-motion-duration]", card)?.dataset.motionDuration || 0);
+    const seek = () => {
+      const end = Number.isFinite(video.duration) ? video.duration : duration;
+      const target = Math.max(.18, Math.min(end - .12, duration * .42));
+      if (!(target > 0)) return;
+      video.addEventListener("seeked", () => card.classList.add("has-sampled-frame"), {once:true});
+      video.currentTime = target;
+    };
+    if (video.readyState >= 1) seek();
+    else video.addEventListener("loadedmetadata", seek, {once:true});
+  }
+
+  function prepareVisibleMotionFrames() {
+    motionFrameObserver?.disconnect();
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+    motionFrameObserver = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const card = entry.target;
+      const video = $(".asset-motion", card);
+      ensureVideoSource(video);
+      seekRepresentativeFrame(video, card);
+      motionFrameObserver.unobserve(card);
+    }), {rootMargin:"180px 0px", threshold:.08});
+    $$(".asset-card.has-motion").forEach((card) => motionFrameObserver.observe(card));
+  }
+
   function playOfficialMotion(card) {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const video = $(".asset-motion", card);
     if (!video) return;
     ensureVideoSource(video);
+    card.classList.remove("has-sampled-frame");
+    if (video.readyState > 0) video.currentTime = 0;
     card.classList.add("is-playing");
     video.play().catch(() => card.classList.remove("is-playing"));
   }
@@ -150,8 +182,8 @@
     const video = $(".asset-motion", card);
     if (!video) return;
     video.pause();
-    if (video.readyState > 0) video.currentTime = 0;
     card.classList.remove("is-playing");
+    seekRepresentativeFrame(video, card);
     if (resetPinned) {
       card.classList.remove("is-pinned");
       const button = $("[data-official-motion-toggle]", card);

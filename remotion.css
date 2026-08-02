@@ -88,6 +88,81 @@
 .rm-card .card-open { z-index: 4; }
 .rm-card .rm-play-toggle { z-index: 6; }
 
+/* Effects use a controlled source scene so the named operation—not an arbitrary
+   documentation screenshot—is the thing being compared. */
+.rm-effect-diagram-visual { background: #101015; }
+.rm-effect-behavior { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; background: #0d1119; color: white; }
+.rm-effect-panel { position: relative; min-width: 0; overflow: hidden; border-right: 1px solid rgba(255,255,255,.42); }
+.rm-effect-panel:last-of-type { border-right: 0; }
+.rm-effect-panel > em { position: absolute; left: 7px; top: 7px; z-index: 5; padding: 3px 5px; background: rgba(5,7,12,.78); color: white; font: normal 6px var(--mono); letter-spacing: .07em; text-transform: uppercase; }
+.rm-effect-behavior > strong { position: absolute; right: 7px; top: 7px; z-index: 6; max-width: 42%; padding: 3px 5px; background: var(--acid); color: var(--ink); font: 6px var(--mono); text-align: right; text-transform: uppercase; }
+.rm-effect-scene { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(165deg,#73d7fa 0 52%,#435b8f 53% 58%,#e7a95d 59% 100%); }
+.rm-effect-horizon { position: absolute; left: -20%; right: -20%; bottom: -10%; height: 52%; background: repeating-linear-gradient(90deg,transparent 0 15px,rgba(22,27,45,.32) 16px),repeating-linear-gradient(0deg,transparent 0 13px,rgba(22,27,45,.28) 14px); transform: perspective(90px) rotateX(48deg); }
+.rm-effect-sun { position: absolute; right: 13%; top: 19%; width: 28px; height: 28px; border-radius: 50%; background: #ffe063; box-shadow: 0 0 14px #ffe063; }
+.rm-effect-subject { position: absolute; left: 20%; bottom: 17%; width: 34%; height: 51%; border-radius: 48% 48% 12% 12%; background: linear-gradient(90deg,#121625 0 48%,#ff4f87 49%); box-shadow: 8px 7px 0 rgba(18,22,37,.25); transform: rotate(-6deg); }
+.rm-effect-chip { position: absolute; left: 45%; top: 26%; width: 32%; height: 22%; border: 3px solid white; background: #3e5cff; transform: rotate(6deg); }
+.rm-effect-scene > b { position: absolute; right: 10%; bottom: 13%; color: white; font: 24px var(--display); text-shadow: 2px 2px #111; }
+.rm-effect-after::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.rm-effect-after .rm-effect-scene { transform-origin: center; }
+
+.rm-effect-grayscale .rm-effect-after .rm-effect-scene { filter: grayscale(1); }
+.rm-effect-invert .rm-effect-after .rm-effect-scene { filter: invert(1); }
+.rm-effect-hue .rm-effect-after .rm-effect-scene { filter: hue-rotate(145deg); }
+.rm-effect-brightness .rm-effect-after .rm-effect-scene { filter: brightness(1.6); }
+.rm-effect-contrast .rm-effect-after .rm-effect-scene { filter: contrast(2); }
+.rm-effect-saturation .rm-effect-after .rm-effect-scene { filter: saturate(2.8); }
+.rm-effect-duotone .rm-effect-after .rm-effect-scene { filter: grayscale(1) sepia(1) hue-rotate(164deg) saturate(4) contrast(1.35); }
+.rm-effect-tint .rm-effect-after::after, .rm-effect-linear-gradient-tint .rm-effect-after::after { background: rgba(255,79,135,.55); mix-blend-mode: color; }
+.rm-effect-linear-gradient .rm-effect-after::after, .rm-effect-linear-gradient-tint .rm-effect-after::after { background: linear-gradient(135deg,rgba(95,228,255,.65),rgba(255,79,135,.72)); mix-blend-mode: color; }
+.rm-effect-thermal-vision .rm-effect-after .rm-effect-scene { filter: grayscale(1) contrast(1.8) sepia(1) saturate(8) hue-rotate(315deg); }
+.rm-effect-color-key .rm-effect-after .rm-effect-subject { opacity: .1; outline: 2px dashed white; }
+.rm-effect-color-key .rm-effect-after { background: repeating-conic-gradient(#bbb 0 25%,#eee 0 50%) 50%/12px 12px; }
+
+.rm-effect-blur .rm-effect-after .rm-effect-scene { filter: blur(5px); transform: scale(1.08); }
+.rm-effect-zoom-blur .rm-effect-after .rm-effect-scene { filter: blur(3px); transform: scale(1.18); }
+.rm-effect-linear-progressive-blur .rm-effect-after .rm-effect-scene { filter: blur(5px); mask-image: linear-gradient(90deg,transparent,#000 72%); }
+.rm-effect-radial-progressive-blur .rm-effect-after .rm-effect-scene { filter: blur(5px); mask-image: radial-gradient(circle at 50% 50%,transparent 18%,#000 62%); }
+.rm-effect-drop-shadow .rm-effect-after .rm-effect-subject { filter: drop-shadow(10px 10px 3px rgba(0,0,0,.8)); }
+.rm-effect-glow .rm-effect-after .rm-effect-subject { filter: drop-shadow(0 0 9px white) drop-shadow(0 0 15px var(--acid)); }
+.rm-effect-shine .rm-effect-after::after { background: linear-gradient(115deg,transparent 25%,rgba(255,255,255,.86) 43%,transparent 58%); }
+.rm-effect-light-leak .rm-effect-after::after { background: radial-gradient(circle at 8% 90%,rgba(255,55,65,.85),transparent 44%),radial-gradient(circle at 90% 10%,rgba(255,220,80,.62),transparent 36%); mix-blend-mode: screen; }
+.rm-effect-light-trail .rm-effect-after .rm-effect-chip { box-shadow: -12px 6px rgba(95,228,255,.65),-24px 12px rgba(95,228,255,.35),-36px 18px rgba(95,228,255,.16); }
+.rm-effect-starburst .rm-effect-after::after { background: repeating-conic-gradient(from 10deg at 76% 32%,rgba(255,255,255,.8) 0 2deg,transparent 2deg 13deg); }
+.rm-effect-vignette .rm-effect-after::after { box-shadow: inset 0 0 50px 22px rgba(0,0,0,.9); }
+
+.rm-effect-pixelate .rm-effect-after .rm-effect-scene, .rm-effect-linear-progressive-pixelate .rm-effect-after .rm-effect-scene, .rm-effect-radial-progressive-pixelate .rm-effect-after .rm-effect-scene { filter: contrast(1.2); }
+.rm-effect-pixelate .rm-effect-after::after, .rm-effect-linear-progressive-pixelate .rm-effect-after::after, .rm-effect-radial-progressive-pixelate .rm-effect-after::after { background: repeating-linear-gradient(0deg,transparent 0 7px,rgba(5,7,12,.45) 8px),repeating-linear-gradient(90deg,transparent 0 7px,rgba(5,7,12,.45) 8px); }
+.rm-effect-linear-progressive-pixelate .rm-effect-after::after { mask-image: linear-gradient(90deg,transparent,#000); }
+.rm-effect-radial-progressive-pixelate .rm-effect-after::after { mask-image: radial-gradient(circle,transparent,#000 72%); }
+.rm-effect-halftone .rm-effect-after::after, .rm-effect-halftone-linear-gradient .rm-effect-after::after, .rm-effect-dot-grid .rm-effect-after::after { background: radial-gradient(circle,#101015 2px,transparent 2.5px) 0 0/8px 8px; mix-blend-mode: multiply; }
+.rm-effect-halftone-linear-gradient .rm-effect-after::after { mask-image: linear-gradient(90deg,transparent,#000); }
+.rm-effect-checkerboard .rm-effect-after::after { background: repeating-conic-gradient(rgba(10,12,20,.72) 0 25%,transparent 0 50%) 50%/18px 18px; }
+.rm-effect-pixel-dissolve .rm-effect-after::after { background: repeating-conic-gradient(transparent 0 25%,#0d1119 0 50%) 50%/12px 12px; mask-image: linear-gradient(90deg,#000,transparent); }
+
+.rm-effect-burlap .rm-effect-after::after { background: repeating-linear-gradient(0deg,rgba(102,66,35,.38) 0 2px,transparent 2px 5px),repeating-linear-gradient(90deg,rgba(102,66,35,.38) 0 2px,transparent 2px 5px); mix-blend-mode: multiply; }
+.rm-effect-flannel .rm-effect-after::after { background: repeating-linear-gradient(0deg,rgba(130,15,34,.46) 0 7px,transparent 7px 18px),repeating-linear-gradient(90deg,rgba(20,37,74,.55) 0 7px,transparent 7px 18px); mix-blend-mode: multiply; }
+.rm-effect-paper .rm-effect-after::after { background: repeating-radial-gradient(ellipse at 20% 30%,rgba(90,70,40,.18) 0 1px,transparent 1px 5px); mix-blend-mode: multiply; }
+.rm-effect-noise .rm-effect-after::after, .rm-effect-white-noise .rm-effect-after::after, .rm-effect-speckle .rm-effect-after::after { background: repeating-radial-gradient(circle at 30% 40%,rgba(255,255,255,.7) 0 1px,transparent 1px 4px); mix-blend-mode: overlay; }
+.rm-effect-pattern .rm-effect-after::after { background: repeating-linear-gradient(135deg,rgba(255,255,255,.46) 0 4px,transparent 4px 13px); }
+.rm-effect-scanlines .rm-effect-after::after, .rm-effect-lines .rm-effect-after::after, .rm-effect-gridlines .rm-effect-after::after { background: repeating-linear-gradient(0deg,rgba(5,7,12,.62) 0 1px,transparent 1px 6px); }
+.rm-effect-gridlines .rm-effect-after::after { background: repeating-linear-gradient(0deg,rgba(5,7,12,.52) 0 1px,transparent 1px 13px),repeating-linear-gradient(90deg,rgba(5,7,12,.52) 0 1px,transparent 1px 13px); }
+.rm-effect-venetian-blinds .rm-effect-after::after { background: repeating-linear-gradient(0deg,rgba(5,7,12,.86) 0 6px,transparent 6px 13px); }
+.rm-effect-tv-signal-off .rm-effect-after .rm-effect-scene { filter: grayscale(1) contrast(2.3); transform: scaleY(.06); }
+
+.rm-effect-mirror .rm-effect-after .rm-effect-scene { transform: scaleX(-1); }
+.rm-effect-scale .rm-effect-after .rm-effect-scene { transform: scale(.72); }
+.rm-effect-translate .rm-effect-after .rm-effect-scene { transform: translate(18px,-9px); }
+.rm-effect-skew .rm-effect-after .rm-effect-scene { transform: skewX(-17deg) scale(.92); }
+.rm-effect-fisheye .rm-effect-after .rm-effect-scene, .rm-effect-barrel-distortion .rm-effect-after .rm-effect-scene { border-radius: 50%; transform: scale(1.22); }
+.rm-effect-corner-pin .rm-effect-after .rm-effect-scene { clip-path: polygon(12% 7%,95% 18%,82% 94%,2% 75%); transform: scale(.92); }
+.rm-effect-wave .rm-effect-after .rm-effect-scene, .rm-effect-waves .rm-effect-after .rm-effect-scene, .rm-effect-zigzag .rm-effect-after .rm-effect-scene { clip-path: polygon(0 5%,12% 0,25% 8%,38% 0,50% 8%,62% 0,75% 8%,88% 0,100% 6%,100% 94%,88% 100%,75% 92%,62% 100%,50% 92%,38% 100%,25% 92%,12% 100%,0 95%); transform: skewY(-3deg); }
+.rm-effect-noise-displacement .rm-effect-after .rm-effect-scene, .rm-effect-roughen-edges .rm-effect-after .rm-effect-scene { clip-path: polygon(2% 2%,97% 0,94% 7%,100% 13%,96% 20%,100% 28%,95% 37%,100% 46%,96% 58%,100% 68%,95% 78%,99% 87%,95% 98%,4% 96%,0 87%,4% 74%,0 61%,4% 50%,0 39%,5% 28%,0 16%); }
+.rm-effect-shrinkwrap .rm-effect-after .rm-effect-scene { clip-path: polygon(10% 8%,89% 3%,97% 45%,82% 96%,16% 89%,2% 48%); transform: scale(.9); }
+.rm-effect-emboss .rm-effect-after .rm-effect-scene { filter: grayscale(1) contrast(2) drop-shadow(2px 2px white); }
+.rm-effect-contour-lines .rm-effect-after .rm-effect-scene, .rm-effect-liquid-contours .rm-effect-after .rm-effect-scene, .rm-effect-evolve .rm-effect-after .rm-effect-scene { filter: grayscale(1) contrast(3); opacity: .72; }
+.rm-effect-rings .rm-effect-after::after { background: repeating-radial-gradient(circle at center,transparent 0 8px,rgba(255,255,255,.75) 9px 11px); }
+.rm-effect-chromatic-aberration .rm-effect-after .rm-effect-subject { box-shadow: -6px 0 rgba(0,240,255,.7),6px 0 rgba(255,0,95,.7); }
+
 .rm-diagram-visual { background: #0c0c11; }
 .rm-diagram { position: absolute; inset: 0; overflow: hidden; color: white; background: radial-gradient(circle at 70% 20%, rgba(62,92,255,.5), transparent 40%), #0c0c11; }
 .rm-diagram > *, .rm-diagram::before, .rm-diagram::after { animation-play-state: paused !important; }
@@ -143,12 +218,20 @@
 
 .rm-scene-a, .rm-scene-b { position: absolute; inset: 0; display: grid; place-items: center; font: 72px var(--display); }
 .rm-scene-a { background: var(--blue); }.rm-scene-b { background: var(--orange); transform: translateX(100%); animation: rm-slide-cut 2.8s ease-in-out infinite; }
+.rm-diagram[class*="rm-transition-"] .rm-scene-b { animation-delay: -1.05s; }
+.rm-transition-cue { position: absolute !important; left: 50% !important; top: 50% !important; z-index: 5; width: auto !important; height: auto !important; margin: 0 !important; padding: 5px 7px; display: flex; align-items: center; gap: 6px; border: 1px solid white !important; border-radius: 0 !important; background: rgba(8,8,12,.82); color: white; transform: translate(-50%,-50%); animation: none !important; font: normal 6px var(--mono); text-transform: uppercase; }
+.rm-transition-cue span { color: var(--acid); font-size: 12px; }
+.rm-transition-slide .rm-scene-b { animation-name: rm-slide-cut; }
 .rm-transition-fade .rm-scene-b { transform: none; opacity: 0; animation-name: rm-fade-cut; }
 .rm-transition-wipe .rm-scene-b { transform: none; clip-path: inset(0 100% 0 0); animation-name: rm-wipe-cut; }
 .rm-transition-flip .rm-scene-b { transform: rotateY(90deg); transform-origin: left; animation-name: rm-flip-cut; }
 .rm-transition-clock-wipe .rm-scene-b { transform: none; clip-path: polygon(50% 50%,50% 0,50% 0); animation-name: rm-clock-cut; }
 .rm-transition-iris .rm-scene-b { transform: none; clip-path: circle(0 at 50% 50%); animation-name: rm-iris-cut; }
 .rm-transition-none .rm-scene-b { animation: rm-hard-cut 2.8s steps(1) infinite; }.rm-transition-push-cut .rm-scene-b { animation-name: rm-push-cut; }
+.rm-transition-none .rm-transition-cue span::before { content: "│"; font-size: 16px; }.rm-transition-none .rm-transition-cue span { font-size: 0; }
+.rm-transition-clock-wipe .rm-transition-cue span::before { content: "◷"; }.rm-transition-clock-wipe .rm-transition-cue span { font-size: 0; }
+.rm-transition-iris .rm-transition-cue span::before { content: "◎"; }.rm-transition-iris .rm-transition-cue span { font-size: 0; }
+.rm-transition-flip { perspective: 350px; }
 @keyframes rm-slide-cut { 0%,18% { transform: translateX(100%); } 50%,74% { transform: none; } 100% { transform: translateX(-100%); } }
 @keyframes rm-push-cut { 0%,18% { transform: translateX(100%); } 42%,76% { transform: none; } 100% { transform: translateX(-100%); } }
 @keyframes rm-fade-cut { 0%,18% { opacity: 0; } 50%,74% { opacity: 1; } 100% { opacity: 0; } }
@@ -371,7 +454,7 @@
 }
 
 @media (max-width: 540px) {
-  .rm-hero h1 { font-size: clamp(49px,15vw,68px); line-height: .84; }
+  .rm-hero h1 { font-size: clamp(45px,13vw,60px); line-height: .86; }
   .rm-hero h1 em { margin-left: 0; max-width: 100%; font-size: .84em; letter-spacing: -.065em; }
   .rm-orbit { display: none; }
   .rm-grid, .rm-template-grid, .rm-sfx-grid { grid-template-columns: 1fr; }

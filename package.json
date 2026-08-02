@@ -6,6 +6,7 @@
   "description": "Deployable visual and machine-readable atlas of HyperFrames, Remotion and Three.js assets.",
   "scripts": {
     "build": "node scripts/build-site.mjs",
+    "audit:visuals": "node scripts/visual-mapping-audit.mjs",
     "preview": "npx --yes serve dist -l 4177"
   },
   "dependencies": {

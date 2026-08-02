@@ -104,6 +104,67 @@ function objectFactory(key) {
   else if (key === "coin") { object=gamePart(group,new THREE.CylinderGeometry(1.05,1.05,.22,40),0xffd166,[0,-.1,0],[1,1,1],[Math.PI/2,0,0],{metalness:.72,roughness:.2,emissive:0x5a3800,emissiveIntensity:.28});gamePart(group,new THREE.TorusGeometry(1.3,.035,8,64),0x69f5c6,[0,-1.82,0],[1,1,1],[Math.PI/2,0,0],{emissive:0x256d58,emissiveIntensity:.55});update=(time)=>{object.rotation.y=time*2.1;object.position.y=-.1+Math.sin(time*2)*.28;group.children[1].scale.setScalar(1+Math.sin(time*2)*.12);}; }
   else if (key === "car") { gamePart(group,new THREE.BoxGeometry(2.9,.72,1.45),0xff6b55,[0,-.95,0]);gamePart(group,new THREE.BoxGeometry(1.45,.72,1.28),0x9bd9e8,[.15,-.3,0],[1,1,1],[0,0,0],{metalness:.2,roughness:.18});const wheels=[];[-1,1].forEach((x)=>[-.74,.74].forEach((z)=>{const wheel=gamePart(group,new THREE.CylinderGeometry(.38,.38,.28,20),0x252a2b,[x,-1.42,z],[1,1,1],[Math.PI/2,0,0],{roughness:.8});wheels.push(wheel);}));gamePart(group,new THREE.BoxGeometry(.16,.23,1.12),0xffd166,[1.52,-.95,0]);update=(time,delta)=>{group.rotation.y+=delta*.13;wheels.forEach((wheel)=>wheel.rotation.y-=delta*2.2);}; }
   else if (key === "robot") { const head=gamePart(group,new THREE.BoxGeometry(1.15,.9,1),0xf1d6a4,[0,.78,0]);gamePart(group,new THREE.BoxGeometry(1.35,1.35,.85),0x69f5c6,[0,-.38,0]);[-.36,.36].forEach((x)=>gamePart(group,new THREE.SphereGeometry(.11,18,12),0x18252a,[x,.82,.51], [1,1,1], [0,0,0], {emissive:0x69f5c6,emissiveIntensity:.6}));const arms=[],legs=[];[-1,1].forEach((side)=>{arms.push(gamePart(group,new THREE.CapsuleGeometry(.18,.9,6,12),0x9d7cff,[side*.88,-.35,0],[1,1,1],[0,0,side*.2]));legs.push(gamePart(group,new THREE.CapsuleGeometry(.21,.85,6,12),0x384b50,[side*.36,-1.42,0]));});gamePart(group,new THREE.CylinderGeometry(.08,.08,.5,8),0xffd166,[0,1.48,0]);gamePart(group,new THREE.SphereGeometry(.13,16,10),0xff6b55,[0,1.78,0], [1,1,1], [0,0,0], {emissive:0xff3a29,emissiveIntensity:.5});update=(time)=>{head.rotation.y=Math.sin(time*.8)*.35;arms[0].rotation.x=Math.sin(time*1.8)*.5;arms[1].rotation.x=-Math.sin(time*1.8)*.5;group.rotation.y=Math.sin(time*.25)*.2;}; }
+  else if (key === "furniture") {
+    gamePart(group,new THREE.BoxGeometry(2.2,.18,1.15),0xb98258,[0,-.72,0]);[-.82,.82].forEach((x)=>[-.38,.38].forEach((z)=>gamePart(group,new THREE.BoxGeometry(.13,1.25,.13),0x69452f,[x,-1.35,z])));
+    [-1.5,1.5].forEach((x)=>{gamePart(group,new THREE.BoxGeometry(.72,.12,.72),0x9d7cff,[x,-1.05,0]);gamePart(group,new THREE.BoxGeometry(.72,.86,.12),0x8066d5,[x,-.58,-.3]);});
+    gamePart(group,new THREE.BoxGeometry(1.7,.58,.72),0x69f5c6,[0,-1.55,-1.35]);gamePart(group,new THREE.BoxGeometry(1.7,.82,.18),0x4dbb96,[0,-1.05,-1.66]);update=standardSpin(group,.08);
+  }
+  else if (key === "restaurant") {
+    gamePart(group,new THREE.BoxGeometry(2.5,.72,.62),0x4e6871,[.42,-1.52,-1.05]);gamePart(group,new THREE.BoxGeometry(2.35,.14,.8),0xf0c98e,[.42,-1.1,-1.05]);
+    gamePart(group,new THREE.CylinderGeometry(.88,.88,.12,40),0xd9e3df,[-.85,-1.08,.42]);gamePart(group,new THREE.CylinderGeometry(.45,.52,.2,28),0xff7b54,[-.85,-.96,.42]);
+    for(let i=0;i<5;i++)gamePart(group,new THREE.SphereGeometry(.12,14,9),[0x63b95f,0xffd166,0xff6b55][i%3],[-1.15+i*.16,-.78,.42]);
+    gamePart(group,new THREE.CylinderGeometry(.12,.18,.7,16),0x69f5c6,[1.1,-.69,-1.05], [1,1,1], [0,0,0], {transparent:true,opacity:.72});gamePart(group,new THREE.TorusGeometry(.46,.08,12,32),0x343a42,[.35,-.92,-.7],[1,1,1],[Math.PI/2,0,0]);update=standardSpin(group,.08);
+  }
+  else if (key === "city") {
+    const blocks=[[-1.35,.9,.2,0x69f5c6],[-.4,1.4,-.55,0x9d7cff],[.72,1.05,.45,0xffd166],[1.5,1.65,-.45,0xff6b8b]];
+    blocks.forEach(([x,h,z,color],i)=>{gamePart(group,new THREE.BoxGeometry(.72,h,.74),color,[x,-1.92+h/2,z]);for(let y=0;y<3;y++)gamePart(group,new THREE.BoxGeometry(.1,.1,.03),0xdaf9ff,[x-.18+(y%2)*.36,-1.7+y*.28,z+.385],[1,1,1],[0,0,0],{emissive:0x7adfff,emissiveIntensity:.55});});
+    gamePart(group,new THREE.PlaneGeometry(5,4),0x48545b,[0,-1.98,0],[1,1,1],[-Math.PI/2,0,0]);gamePart(group,new THREE.BoxGeometry(5,.04,.42),0x1e252b,[0,-1.94,1.1]);for(let x=-2;x<=2;x+=.55)gamePart(group,new THREE.BoxGeometry(.26,.045,.035),0xffd166,[x,-1.9,1.1]);update=standardSpin(group,.055);
+  }
+  else if (key === "factory") {
+    gamePart(group,new THREE.BoxGeometry(2.9,.3,.9),0x343d42,[0,-1.48,.55]);const rollers=[];for(let x=-1.25;x<=1.25;x+=.42)rollers.push(gamePart(group,new THREE.CylinderGeometry(.12,.12,.9,14),0x9aa4a5,[x,-1.26,.55],[1,1,1],[Math.PI/2,0,0],{metalness:.65}));
+    gamePart(group,new THREE.BoxGeometry(1.05,1.45,1.05),0x557b9d,[-1,-1.15,-.78]);gamePart(group,new THREE.CylinderGeometry(.62,.72,1.55,18),0xffd166,[.7,-1.12,-.8]);gamePart(group,new THREE.TorusGeometry(.48,.12,12,28),0xff6b55,[.7,-.38,-.8],[1,1,1],[Math.PI/2,0,0]);
+    gamePart(group,new THREE.CylinderGeometry(.14,.14,2.7,12),0x77858c,[1.5,-.78,-.4],[1,1,1],[0,0,.42]);update=(time,delta)=>{group.rotation.y+=delta*.06;rollers.forEach((roller)=>roller.rotation.y-=delta*2.4);};
+  }
+  else if (key === "cave") {
+    for(let i=0;i<11;i++){const a=Math.PI*(i/10);const rock=mesh(new THREE.DodecahedronGeometry(.42+(i%3)*.08,0),i%2?0x59636a:0x768083,{flatShading:true,roughness:.9});rock.position.set(Math.cos(a)*1.75,-1.8+Math.sin(a)*2.05,-.25);rock.rotation.set(a*.7,i*.3,a);group.add(rock);}group.add(makeRocks(8,1.9));
+    [-1.1,.95].forEach((x,i)=>{const crystal=gamePart(group,new THREE.ConeGeometry(.22,.95,5),i?0x9d7cff:0x69f5c6,[x,-1.35,.55],[1,1,1],[0,0,i?.18:-.22],{emissive:i?0x372b66:0x1e654f,emissiveIntensity:.65});});update=standardSpin(group,.06);
+  }
+  else if (key === "pet" || key === "animal") {
+    const pet=key==="pet", body=gamePart(group,new THREE.BoxGeometry(pet?1.45:1.8,.82,.82),pet?0xe6b878:0x9b6a45,[0,-.72,0]);const head=gamePart(group,new THREE.BoxGeometry(.8,.78,.75),pet?0xf0c98e:0xaa7650,[1.02,-.55,0]);
+    [-.24,.24].forEach((z)=>gamePart(group,new THREE.ConeGeometry(.16,.38,4),0x7a4c33,[1.02,-.02,z],[1,1,1],[0,0,Math.PI]));gamePart(group,new THREE.BoxGeometry(.38,.28,.42),0x503326,[1.45,-.66,0]);
+    const legs=[];[-.48,.48].forEach((x)=>[-.28,.28].forEach((z)=>legs.push(gamePart(group,new THREE.BoxGeometry(.19,.78,.19),0x6c4936,[x,-1.48,z]))));const tail=gamePart(group,new THREE.CylinderGeometry(.08,.11,.9,8),0x7a4c33,[-1,-.42,0],[1,1,1],[0,0,-.85]);
+    update=(time,delta)=>{group.rotation.y+=delta*.08;legs.forEach((leg,i)=>leg.rotation.z=Math.sin(time*2.7+i*Math.PI)*.28);tail.rotation.z=-.85+Math.sin(time*3)*.3;head.rotation.y=Math.sin(time*.8)*.15;body.position.y=-.72+Math.abs(Math.sin(time*2.7))*.05;};
+  }
+  else if (key === "spacecraft") {
+    gamePart(group,new THREE.CapsuleGeometry(.48,2.25,10,22),0xd7e1e1,[0,0,0],[1,1,1],[0,0,Math.PI/2],{metalness:.58,roughness:.22});gamePart(group,new THREE.SphereGeometry(.4,28,18),0x69f5c6,[.55,.24,0],[1,.52,.72],[0,0,0],{metalness:.15,roughness:.12});
+    [-1,1].forEach((side)=>{gamePart(group,new THREE.BoxGeometry(1.35,.11,1.05),0x557b9d,[-.25,-.12,side*.76],[1,1,1],[side*.1,0,0],{metalness:.5});gamePart(group,new THREE.CylinderGeometry(.23,.31,.65,16),0xff6b55,[-1.5,-.05,side*.36],[1,1,1],[0,0,Math.PI/2],{emissive:0x7a190e,emissiveIntensity:.6});});update=(time)=>{group.rotation.y=Math.sin(time*.32)*.35;group.rotation.z=Math.sin(time*.55)*.09;group.position.y=Math.sin(time*.8)*.18;};
+  }
+  else if (key === "sci-fi-props") {
+    gamePart(group,new THREE.BoxGeometry(1.15,1.15,1.15),0x293e4b,[-1,-1.15,.25],[1,1,1],[0,.25,0],{metalness:.5});gamePart(group,new THREE.BoxGeometry(.88,.7,.04),0x69f5c6,[.65,-.62,.45],[1,1,1],[0,-.12,0],{emissive:0x2aa887,emissiveIntensity:.75});gamePart(group,new THREE.BoxGeometry(.12,1.2,.12),0x555f66,[.65,-1.45,.22]);
+    gamePart(group,new THREE.CylinderGeometry(.18,.24,1.7,12),0x9d7cff,[1.3,-1.08,-.55],[1,1,1],[0,0,.95],{metalness:.72});const bot=gamePart(group,new THREE.SphereGeometry(.55,24,18),0xffd166,[-.1,.3,-.45],[1,.72,1]);gamePart(group,new THREE.TorusGeometry(.7,.08,10,32),0xff6b55,[-.1,.3,-.45],[1,1,1],[Math.PI/2,0,0],{emissive:0x7a190e,emissiveIntensity:.6});update=(time,delta)=>{group.rotation.y+=delta*.08;bot.position.y=.3+Math.sin(time*1.7)*.14;};
+  }
+  else if (key === "space-station") {
+    gamePart(group,new THREE.CylinderGeometry(.78,.78,3.1,18),0xbec9cb,[0,-.15,0],[1,1,1],[0,0,Math.PI/2],{metalness:.58});[-1.45,1.45].forEach((x)=>gamePart(group,new THREE.TorusGeometry(.82,.12,12,36),0x557b9d,[x,-.15,0],[1,1,1],[0,Math.PI/2,0],{metalness:.6}));
+    [-1,1].forEach((z)=>{gamePart(group,new THREE.BoxGeometry(1.35,.18,1.05),0x305b76,[0,-.05,z*1.15],[1,1,1],[0,0,0],{emissive:0x13394d,emissiveIntensity:.4});gamePart(group,new THREE.CylinderGeometry(.34,.34,.9,14),0x9d7cff,[0,-.15,z*.72],[1,1,1],[Math.PI/2,0,0]);});gamePart(group,new THREE.CylinderGeometry(.07,.07,1.8,8),0xffd166,[0,1.2,0]);update=standardSpin(group,.09);
+  }
+  else if (key === "icon-grid") {
+    const icons=[new THREE.BoxGeometry(.7,.7,.22),new THREE.SphereGeometry(.4,24,16),new THREE.TorusGeometry(.38,.13,12,28),new THREE.ConeGeometry(.42,.75,4)];icons.forEach((geo,i)=>{const item=mesh(geo,[0x69f5c6,0xffd166,0xff6b8b,0x9d7cff][i],{metalness:.32});item.position.set((i%2-.5)*1.35,(i<2?.55:-.75),0);group.add(item);});update=(time,delta)=>{group.rotation.y+=delta*.15;group.children.forEach((item,i)=>item.rotation.z=time*(.18+i*.08));};
+  }
+  else if (key === "spatial-ui") {
+    [[-1.15,.35,-.3,1.45,.9,0x263b70],[.35,.05,.15,1.65,1.05,0x1d5b55],[1.2,-.45,.55,1.1,.68,0x70354e]].forEach(([x,y,z,w,h,color],i)=>{gamePart(group,new THREE.BoxGeometry(w,h,.08),color,[x,y,z],[1,1,1],[0,-.28+i*.26,0],{emissive:color,emissiveIntensity:.16});for(let r=0;r<3;r++)gamePart(group,new THREE.BoxGeometry(w*.62,.06,.03),r===0?0x69f5c6:0xc9d3d5,[x,y+h*.2-r*.18,z+.06],[1,1,1],[0,-.28+i*.26,0]);});const cursor=gamePart(group,new THREE.ConeGeometry(.16,.55,3),0xffd166,[.2,-.18,1],[1,1,1],[0,0,-.7]);update=(time)=>{group.rotation.y=Math.sin(time*.35)*.18;cursor.position.x=.2+Math.sin(time*1.2)*.55;cursor.position.y=-.18+Math.cos(time*.9)*.3;};
+  }
+  else if (key === "physics-stack") {
+    const bodies=[];for(let i=0;i<5;i++){const body=gamePart(group,new THREE.BoxGeometry(.75,.75,.75),[0x69f5c6,0x9d7cff,0xffd166][i%3],[0,-1.55+i*.78,0],[1,1,1],[i*.11,i*.16,0]);bodies.push(body);}const ball=gamePart(group,new THREE.SphereGeometry(.38,28,18),0xff6b55,[1.25,-1.4,0]);gamePart(group,new THREE.TorusGeometry(.55,.035,8,40),0x69f5c6,[1.25,-1.92,0],[1,1,1],[Math.PI/2,0,0],{emissive:0x256d58,emissiveIntensity:.6});update=(time)=>{ball.position.y=-1.4+Math.abs(Math.sin(time*1.8))*2.1;bodies.forEach((body,i)=>body.rotation.z=Math.sin(time*.7+i)*.05);};
+  }
+  else if (key === "asset-pipeline") {
+    const stages=[];[-1.55,0,1.55].forEach((x,i)=>{const stage=gamePart(group,i===0?new THREE.IcosahedronGeometry(.55,0):i===1?new THREE.BoxGeometry(.9,.9,.9):new THREE.SphereGeometry(.55,28,18),[0xff6b8b,0xffd166,0x69f5c6][i],[x,-.35,0],[1,1,1],[0,0,0],{metalness:i===2?.5:.1});stages.push(stage);if(i<2){gamePart(group,new THREE.BoxGeometry(.55,.08,.08),0x9d7cff,[x+.78,-.35,0]);gamePart(group,new THREE.ConeGeometry(.16,.36,4),0x9d7cff,[x+1.08,-.35,0],[1,1,1],[0,0,-Math.PI/2]);}});update=(time)=>stages.forEach((stage,i)=>{stage.rotation.x=time*(.2+i*.08);stage.rotation.y=time*(.3+i*.09);});
+  }
+  else if (key === "component-scene") {
+    const parent=new THREE.Group();group.add(parent);const core=gamePart(parent,new THREE.BoxGeometry(1.15,1.15,1.15),0x69f5c6,[0,-.3,0]);[-1,1].forEach((side)=>{const child=new THREE.Group();child.position.x=side*1.35;gamePart(child,new THREE.SphereGeometry(.42,24,16),side>0?0xffd166:0x9d7cff);gamePart(child,new THREE.TorusGeometry(.62,.04,8,36),0xff6b55,[0,0,0],[1,1,1],[Math.PI/2,0,0]);parent.add(child);});update=(time)=>{parent.rotation.y=time*.25;core.rotation.x=time*.4;parent.children.slice(1).forEach((child,i)=>child.rotation.z=time*(i?-.55:.55));};
+  }
+  else if (key === "render-test") {
+    const geos=[new THREE.SphereGeometry(.62,36,24),new THREE.SphereGeometry(.62,36,24),new THREE.SphereGeometry(.62,36,24)];geos.forEach((geo,i)=>{const mats=[new THREE.MeshStandardMaterial({color:0xff6b8b,roughness:.82}),new THREE.MeshStandardMaterial({color:0xffd166,roughness:.2,metalness:.8}),new THREE.MeshPhysicalMaterial({color:0x9d7cff,roughness:.05,transmission:.65,thickness:1,transparent:true})];const item=new THREE.Mesh(geo,mats[i]);item.position.set((i-1)*1.35,-.55,0);item.castShadow=true;group.add(item);});gamePart(group,new THREE.PlaneGeometry(4.6,2.7),0x23302f,[0,-1.24,0],[1,1,1],[-Math.PI/2,0,0]);update=standardSpin(group,.06);
+  }
   return {group,update};
 }
 
@@ -129,8 +190,9 @@ function renderSpecimens() {
   renderSpecimenFilters();
 }
 function renderSpecimenFilters() {
-  const categories=["all","game-world",...new Set(data.specimens.filter((item)=>item.index<=24).map((item)=>item.category))];
-  $("#three-specimen-filters").innerHTML=categories.map((category)=>`<button type="button" data-specimen-filter="${esc(category)}" class="${state.specimenCategory===category?"active":""}">${category==="all"?`All · ${data.specimens.length}`:category==="game-world"?"Game world · 16":esc(category)}</button>`).join("");
+  const gameCategories=new Set(["Buildings","Nature","Props","Vehicles","Characters"]);const gameCount=data.specimens.filter((item)=>gameCategories.has(item.category)).length;
+  const categories=["all","game-world",...new Set(data.specimens.map((item)=>item.category))];
+  $("#three-specimen-filters").innerHTML=categories.map((category)=>`<button type="button" data-specimen-filter="${esc(category)}" class="${state.specimenCategory===category?"active":""}">${category==="all"?`All · ${data.specimens.length}`:category==="game-world"?`Game world · ${gameCount}`:esc(category)}</button>`).join("");
 }
 function renderLibraryFilters() {
   const categories=["all",...new Set(data.codeLibraries.map((item)=>item.category))];
@@ -138,44 +200,35 @@ function renderLibraryFilters() {
 }
 function libraryToSpecimen(item) {
   const text=`${item.name} ${item.category} ${item.description}`.toLowerCase();
-  if (/img2threejs|procedural assets/.test(text)) return "polyhedra";
-  if (/racing|vehicle|car/.test(text)) return "car";
-  if (/avatar|vrm|talking|character/.test(text)) return "robot";
-  if (/voxel|terrain|world|game engine/.test(text)) return "terrain";
-  if (/physics|rapier|cannon|oimo|controller|game controls/.test(text)) return "capsule";
-  if (/particle|quarks|point cloud|splat|potree/.test(text)) return "particles";
-  if (/globe|force graph|data viz|geospatial/.test(text)) return "galaxy";
-  if (/xr|augmented|virtual reality|mindar|webxr/.test(text)) return "orbits";
-  if (/shader|postprocess|pathtracer|rendering|material|csm/.test(text)) return "glass";
-  if (/animation|tween|spring|theatre|camera/.test(text)) return "rings";
-  if (/text|font|ui|layout|flex/.test(text)) return "extrude";
-  if (/bvh|csg|spatial|geometry/.test(text)) return "lattice";
-  if (/gltf|loader|draco|meshopt|model viewer|asset pipeline|procedural asset/.test(text)) return "polyhedra";
-  if (/game architecture|entity-component|koota|yuka/.test(text)) return "village";
-  if (/framework|react|vue|svelte|core|stdlib|threepipe/.test(text)) return "torus-knot";
-  return "sphere";
+  if (/racing|vehicle/.test(text)) return "car";
+  if (/avatar|vrm|talking character/.test(text)) return "robot";
+  if (/voxel|terrain/.test(text)) return "terrain";
+  if (/gaussian|particle|quarks|point cloud|splat|potree/.test(text)) return "particles";
+  if (/globe|force graph|geospatial/.test(text)) return "galaxy";
+  const byCategory={Core:"component-scene",Framework:"component-scene",Helpers:"component-scene",Controls:"orbits",Animation:"rings",Rendering:"render-test",Shaders:"render-test",Text:"extrude",Geometry:"lattice",Pipeline:"asset-pipeline",Physics:"physics-stack",Simulation:"physics-stack",Particles:"particles","Data Viz":"galaxy",Data:"galaxy",Avatars:"robot",XR:"orbits",UI:"spatial-ui",Layout:"spatial-ui",Viewer:"asset-pipeline","Procedural Assets":"polyhedra","Game Controls":"robot","Game Architecture":"component-scene","Game Engine":"city","Game Reference":"city"};
+  return byCategory[item.category]||"component-scene";
 }
 function renderLibraries() {
   const query=state.query.trim().toLowerCase();const items=data.codeLibraries.filter((item)=>(state.category==="all"||item.category===state.category)&&(!query||[item.name,item.repo,item.category,item.description,item.license,item.popularitySignal,item.lastPush,item.stars].join(" ").toLowerCase().includes(query)));
   $("#three-library-count").textContent=`${items.length} of ${data.codeLibraries.length} libraries · visualized`;
-  $("#three-library-grid").innerHTML=items.map((item)=>{const specimen=libraryToSpecimen(item);return `<article class="three-library-card"><button class="three-library-preview" type="button" data-live-preview="${esc(specimen)}" aria-label="Open representative ${esc(specimen)} specimen for ${esc(item.name)} in the live 3D workbench"><img data-library-thumbnail="${esc(specimen)}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Representative Three.js render for ${esc(item.name)}" /><span>${esc(item.category)} · representative render</span><i>Open live 3D ↗</i></button><div class="three-library-copy"><div class="card-meta"><span>${esc(item.category)}</span><span>${esc(item.license)}</span></div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"CURATED"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}<code>${esc(item.install)}</code><div class="three-card-actions"><button type="button" data-copy="${esc(item.install)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></article>`}).join("");
+  $("#three-library-grid").innerHTML=items.map((item)=>{const specimen=libraryToSpecimen(item);return `<article class="three-library-card"><button class="three-library-preview" type="button" data-live-preview="${esc(specimen)}" aria-label="Open representative ${esc(specimen)} concept for ${esc(item.name)} in the live 3D workbench"><img data-library-thumbnail="${esc(specimen)}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Representative technical concept for ${esc(item.name)}" /><span>${esc(item.category)} · representative concept</span><i>Open live 3D ↗</i></button><div class="three-library-copy"><div class="card-meta"><span>${esc(item.category)}</span><span>${esc(item.license)}</span></div><h3>${esc(item.name)}</h3><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"CURATED"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}<code>${esc(item.install)}</code><div class="three-card-actions"><button type="button" data-copy="${esc(item.install)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></article>`}).join("");
   applyLibraryThumbnails();
   renderLibraryFilters();
 }
 function assetVisualKeys(item) {
   const main=visualToSpecimen(item.visual||"model");
-  const supporting=({Nature:["terrain","rocks"],Buildings:["cottage","bridge"],Props:["barrel","coin"],Vehicles:["car","bridge"],Characters:["robot","capsule"],Materials:["glass","toon"],Dungeons:["treasure","castle"],General:["polyhedra","crate"]})[item.assetType]||["polyhedra","sphere"];
+  const supporting=({restaurant:["furniture","crate"],city:["car","cottage"],factory:["crate","barrel"],cave:["rocks","treasure"],pet:["animal","robot"],animal:["pet","forest"],spacecraft:["space-station","orbits"],"sci-fi-props":["robot","crate"],"space-station":["spacecraft","sci-fi-props"],"icon-grid":["coin","spatial-ui"],furniture:["cottage","restaurant"],forest:["pine-tree","terrain"],castle:["watchtower","bridge"],dungeon:["treasure","cave"],materials:["glass","render-test"]})[main]||({Nature:["terrain","rocks"],Buildings:["cottage","bridge"],Props:["barrel","coin"],Vehicles:["car","spacecraft"],Characters:["robot","animal"],Materials:["glass","render-test"],Dungeons:["treasure","cave"],General:["polyhedra","crate"]})[item.assetType]||["polyhedra","sphere"];
   return [...new Set([main,...supporting,"sphere","polyhedra"])].slice(0,3);
 }
 function renderAssets() {
   const items=data.assetLibraries.filter((item)=>state.assetCategory==="all"||item.assetType===state.assetCategory);
   $("#three-asset-count").textContent=`${items.length} of ${data.assetLibraries.length} free sources · 3-view aids`;
   $("#three-asset-filters").innerHTML=["all",...new Set(data.assetLibraries.map((item)=>item.assetType))].map((category)=>`<button type="button" data-asset-category="${esc(category)}" class="${state.assetCategory===category?"active":""}">${category==="all"?"All sources":esc(category)}</button>`).join("");
-  $("#three-asset-grid").innerHTML=items.map((item)=>{const visuals=assetVisualKeys(item);return `<article class="three-asset-card"><button class="three-asset-preview" type="button" data-live-preview="${esc(visuals[0])}" aria-label="Open representative ${esc(visuals[0])} specimen for ${esc(item.name)} in the live 3D workbench"><span class="three-asset-hero"><img data-asset-thumbnail="${esc(visuals[0])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Representative Three.js category preview for ${esc(item.name)}" /></span><span class="three-asset-support"><img data-asset-thumbnail="${esc(visuals[1])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Supporting representative render for ${esc(item.name)}" /><img data-asset-thumbnail="${esc(visuals[2])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Second supporting representative render for ${esc(item.name)}" /></span><span class="three-asset-preview-label">${esc(item.assetType)} · representative 3-view</span><i>Open live 3D ↗</i></button><div class="three-asset-copy"><span class="asset-number">${String(item.index).padStart(2,"0")}</span><div><span class="three-license">${esc(item.license)}</span><h3>${esc(item.name)}</h3><strong>${esc(item.category)}</strong><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity asset-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"POPULAR"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}</div><div class="three-card-actions"><button type="button" data-copy="${esc(item.reusePrompt)}">Copy research prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">Browse assets ↗</a></div></div></article>`}).join("");
+  $("#three-asset-grid").innerHTML=items.map((item)=>{const visuals=assetVisualKeys(item);return `<article class="three-asset-card"><button class="three-asset-preview" type="button" data-live-preview="${esc(visuals[0])}" aria-label="Open representative ${esc(visuals[0])} category model for ${esc(item.name)} in the live 3D workbench"><span class="three-asset-hero"><img data-asset-thumbnail="${esc(visuals[0])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Representative Three.js category model for ${esc(item.name)}" /></span><span class="three-asset-support"><img data-asset-thumbnail="${esc(visuals[1])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Supporting representative category model for ${esc(item.name)}" /><img data-asset-thumbnail="${esc(visuals[2])}" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Second supporting representative category model for ${esc(item.name)}" /></span><span class="three-asset-preview-label">${esc(item.assetType)} · representative category models</span><i>Open live 3D ↗</i></button><div class="three-asset-copy"><span class="asset-number">${String(item.index).padStart(2,"0")}</span><div><span class="three-license">${esc(item.license)}</span><h3>${esc(item.name)}</h3><strong>${esc(item.category)}</strong><p>${esc(item.description)}</p>${item.stars||item.popularitySignal?`<div class="three-popularity asset-popularity"><strong>${item.stars?`★ ${fmtStars(item.stars)}`:"POPULAR"}</strong><span>${esc(item.popularitySignal||`Last push ${item.lastPush}`)}</span></div>`:""}</div><div class="three-card-actions"><button type="button" data-copy="${esc(item.reusePrompt)}">Copy research prompt</button><a href="${esc(item.url)}" target="_blank" rel="noreferrer">Browse assets ↗</a></div></div></article>`}).join("");
   applyAssetThumbnails();
 }
 function visualToSpecimen(visual) {
-  return ({forest:"forest",castle:"castle",survival:"crate",car:"car",train:"car",industrial:"village",roads:"bridge",nature:"pine-tree",village:"village",dungeon:"treasure",platformer:"robot",animal:"robot",rpg:"sword-shield",spaceship:"orbits",furniture:"crate",character:"robot",materials:"sphere",model:"polyhedra",samples:"torus-knot",space:"orbits"})[visual]||"polyhedra";
+  return ({forest:"forest",castle:"castle",survival:"crate",car:"car",train:"car",factory:"factory",roads:"bridge",nature:"pine-tree",village:"village",city:"city",dungeon:"treasure",cave:"cave",platformer:"robot",animal:"animal",pet:"pet",rpg:"sword-shield",spacecraft:"spacecraft","space-station":"space-station","sci-fi-props":"sci-fi-props",furniture:"furniture",restaurant:"restaurant","icon-grid":"icon-grid",character:"robot",materials:"render-test",model:"polyhedra",samples:"asset-pipeline"})[visual]||"polyhedra";
 }
 function applyAssetThumbnails() {
   document.querySelectorAll("[data-asset-thumbnail]").forEach((image)=>{const source=thumbnailCache.get(image.dataset.assetThumbnail);if(source)image.src=source;});
