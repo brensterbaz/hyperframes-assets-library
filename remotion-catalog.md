@@ -2188,6 +2188,7 @@ Nothing except an empty canvas.
 - Preview: [open still](/assets/remotion/templates/blank.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/blank)
 - Source: [GitHub](https://github.com/remotion-dev/template-empty)
+- Reuse prompt: Start a Remotion project from the “Blank” template for [SUBJECT]. Nothing except an empty canvas. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Hello World
 
@@ -2201,6 +2202,7 @@ A beginner playground with a simple animation.
 - Preview: [open still](/assets/remotion/templates/hello-world.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/hello-world)
 - Source: [GitHub](https://github.com/remotion-dev/template-helloworld)
+- Reuse prompt: Start a Remotion project from the “Hello World” template for [SUBJECT]. A beginner playground with a simple animation. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Next.js SaaS
 
@@ -2214,6 +2216,7 @@ A Next.js application for programmatic video generation.
 - Preview: [open still](/assets/remotion/templates/next.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/next)
 - Source: [GitHub](https://github.com/remotion-dev/template-next-app-dir-tailwind)
+- Reuse prompt: Start a Remotion project from the “Next.js SaaS” template for [SUBJECT]. A Next.js application for programmatic video generation. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Next.js · Vercel Sandbox
 
@@ -2227,6 +2230,7 @@ Render videos on demand through Vercel Sandbox.
 - Preview: [open still](/assets/remotion/templates/vercel.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/vercel)
 - Source: [GitHub](https://github.com/remotion-dev/template-vercel)
+- Reuse prompt: Start a Remotion project from the “Next.js · Vercel Sandbox” template for [SUBJECT]. Render videos on demand through Vercel Sandbox. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Next.js · No Tailwind
 
@@ -2240,6 +2244,7 @@ Next.js App Router video SaaS without Tailwind CSS.
 - Preview: [open still](/assets/remotion/templates/next-no-tailwind.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/next-no-tailwind)
 - Source: [GitHub](https://github.com/remotion-dev/template-next-app-dir)
+- Reuse prompt: Start a Remotion project from the “Next.js · No Tailwind” template for [SUBJECT]. Next.js App Router video SaaS without Tailwind CSS. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Next.js · Pages Router
 
@@ -2253,6 +2258,7 @@ Programmatic video app using the legacy Pages Router.
 - Preview: [open still](/assets/remotion/templates/next-pages-dir.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/next-pages-dir)
 - Source: [GitHub](https://github.com/remotion-dev/template-next-pages-dir)
+- Reuse prompt: Start a Remotion project from the “Next.js · Pages Router” template for [SUBJECT]. Programmatic video app using the legacy Pages Router. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Recorder
 
@@ -2266,6 +2272,7 @@ A browser-based video production and screen recording tool.
 - Preview: [open still](/assets/remotion/templates/recorder.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/recorder)
 - Source: [GitHub](https://github.com/remotion-dev/recorder)
+- Reuse prompt: Start a Remotion project from the “Recorder” template for [SUBJECT]. A browser-based video production and screen recording tool. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Prompt to Motion Graphics
 
@@ -2279,6 +2286,7 @@ SaaS starter for AI-generated motion graphics.
 - Preview: [open still](/assets/remotion/templates/prompt-to-motion-graphics.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/prompt-to-motion-graphics)
 - Source: [GitHub](https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas)
+- Reuse prompt: Start a Remotion project from the “Prompt to Motion Graphics” template for [SUBJECT]. SaaS starter for AI-generated motion graphics. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### JavaScript
 
@@ -2292,6 +2300,7 @@ The default starter animation written in plain JavaScript.
 - Preview: [open still](/assets/remotion/templates/javascript.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/javascript)
 - Source: [GitHub](https://github.com/remotion-dev/template-helloworld-javascript)
+- Reuse prompt: Start a Remotion project from the “JavaScript” template for [SUBJECT]. The default starter animation written in plain JavaScript. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Render Server
 
@@ -2305,6 +2314,7 @@ Express.js server for rendering Remotion media.
 - Preview: [open still](/assets/remotion/templates/render-server.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/render-server)
 - Source: [GitHub](https://github.com/remotion-dev/template-render-server)
+- Reuse prompt: Start a Remotion project from the “Render Server” template for [SUBJECT]. Express.js server for rendering Remotion media. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Electron
 
@@ -2318,6 +2328,7 @@ Desktop app for locally rendering Remotion videos.
 - Preview: [open still](/assets/remotion/templates/electron.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/electron)
 - Source: [GitHub](https://github.com/remotion-dev/template-electron)
+- Reuse prompt: Start a Remotion project from the “Electron” template for [SUBJECT]. Desktop app for locally rendering Remotion videos. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### React Router 7
 
@@ -2331,6 +2342,7 @@ Video SaaS template with React Router and Lambda.
 - Preview: [open still](/assets/remotion/templates/react-router.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/react-router)
 - Source: [GitHub](https://github.com/remotion-dev/template-react-router)
+- Reuse prompt: Start a Remotion project from the “React Router 7” template for [SUBJECT]. Video SaaS template with React Router and Lambda. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### 3D
 
@@ -2344,6 +2356,7 @@ React Three Fiber starter for Remotion 3D scenes.
 - Preview: [open still](/assets/remotion/templates/three.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/three)
 - Source: [GitHub](https://github.com/remotion-dev/template-three)
+- Reuse prompt: Start a Remotion project from the “3D” template for [SUBJECT]. React Three Fiber starter for Remotion 3D scenes. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Stills
 
@@ -2357,6 +2370,7 @@ Dynamic PNG and JPEG generation with a built-in server.
 - Preview: [open still](/assets/remotion/templates/still.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/still)
 - Source: [GitHub](https://github.com/remotion-dev/template-still)
+- Reuse prompt: Start a Remotion project from the “Stills” template for [SUBJECT]. Dynamic PNG and JPEG generation with a built-in server. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Audiogram
 
@@ -2370,6 +2384,7 @@ Podcast captions and waveform visualization.
 - Preview: [open still](/assets/remotion/templates/audiogram.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/audiogram)
 - Source: [GitHub](https://github.com/remotion-dev/template-audiogram)
+- Reuse prompt: Start a Remotion project from the “Audiogram” template for [SUBJECT]. Podcast captions and waveform visualization. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Music Visualization
 
@@ -2383,6 +2398,7 @@ Text, spectrum and waveform visuals for music clips.
 - Preview: [open still](/assets/remotion/templates/music-visualization.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/music-visualization)
 - Source: [GitHub](https://github.com/remotion-dev/template-music-visualization)
+- Reuse prompt: Start a Remotion project from the “Music Visualization” template for [SUBJECT]. Text, spectrum and waveform visuals for music clips. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Prompt to Video
 
@@ -2396,6 +2412,7 @@ Generate a narrated image story from a prompt.
 - Preview: [open still](/assets/remotion/templates/prompt-to-video.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/prompt-to-video)
 - Source: [GitHub](https://github.com/remotion-dev/template-prompt-to-video)
+- Reuse prompt: Start a Remotion project from the “Prompt to Video” template for [SUBJECT]. Generate a narrated image story from a prompt. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Skia
 
@@ -2409,6 +2426,7 @@ React Native Skia starter for advanced graphics.
 - Preview: [open still](/assets/remotion/templates/skia.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/skia)
 - Source: [GitHub](https://github.com/remotion-dev/template-skia)
+- Reuse prompt: Start a Remotion project from the “Skia” template for [SUBJECT]. React Native Skia starter for advanced graphics. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Overlay
 
@@ -2422,6 +2440,7 @@ Transparent overlays for editing software.
 - Preview: [open still](/assets/remotion/templates/overlay.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/overlay)
 - Source: [GitHub](https://github.com/remotion-dev/template-overlay)
+- Reuse prompt: Start a Remotion project from the “Overlay” template for [SUBJECT]. Transparent overlays for editing software. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Code Hike
 
@@ -2435,6 +2454,7 @@ Beautiful syntax-aware code snippet animations.
 - Preview: [open still](/assets/remotion/templates/code-hike.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/code-hike)
 - Source: [GitHub](https://github.com/remotion-dev/template-code-hike)
+- Reuse prompt: Start a Remotion project from the “Code Hike” template for [SUBJECT]. Beautiful syntax-aware code snippet animations. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### Stargazer
 
@@ -2448,6 +2468,7 @@ Celebrate repository stars with an animated video.
 - Preview: [open still](/assets/remotion/templates/stargazer.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/stargazer)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/main/packages/template-stargazer)
+- Reuse prompt: Start a Remotion project from the “Stargazer” template for [SUBJECT]. Celebrate repository stars with an animated video. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ### TikTok Captions
 
@@ -2461,10 +2482,11 @@ Generate word-by-word captions using Whisper.cpp.
 - Preview: [open still](/assets/remotion/templates/tiktok.png)
 - Documentation: [official docs](https://www.remotion.dev/templates/tiktok)
 - Source: [GitHub](https://github.com/remotion-dev/template-tiktok)
+- Reuse prompt: Start a Remotion project from the “TikTok Captions” template for [SUBJECT]. Generate word-by-word captions using Whisper.cpp. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.
 
 ## Community libraries
 
-6 records
+11 records
 
 ### Remocn
 
@@ -2472,9 +2494,11 @@ Copy-paste Remotion registry covering typography, shaders, transitions, UI block
 
 - ID: `remotion:community:remocn:remocn`
 - Kind: `community-library`
+- Install: `git clone https://github.com/Remocn/remocn.git`
 - License signal: MIT
 - Preview: [open still](/assets/remotion/community/remocn.png)
 - Source: [GitHub](https://github.com/Remocn/remocn)
+- Reuse prompt: Use Remocn to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Soft Blur In, Shader Mesh Gradient, Swirl Dissolve), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
 ### RVE Remotion Templates
 
@@ -2482,8 +2506,10 @@ Nine-category collection of data, text, backgrounds, transitions, branding, intr
 
 - ID: `remotion:community:reactvideoeditor:remotion-templates`
 - Kind: `community-library`
+- Install: `git clone https://github.com/reactvideoeditor/remotion-templates.git`
 - License signal: MIT stated in README; no detected license file
 - Source: [GitHub](https://github.com/reactvideoeditor/remotion-templates)
+- Reuse prompt: Use RVE Remotion Templates to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Bar Chart, Glitch Text, Matrix Rain), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
 ### Remotion Bits
 
@@ -2491,9 +2517,11 @@ Package, CLI, jsrepo and MCP-discoverable components for text, counters, particl
 
 - ID: `remotion:community:av:remotion-bits`
 - Kind: `community-library`
+- Install: `git clone https://github.com/av/remotion-bits.git`
 - License signal: MIT stated in README; no detected license file
 - Preview: [open still](/assets/remotion/community/remotion-bits.png)
 - Source: [GitHub](https://github.com/av/remotion-bits)
+- Reuse prompt: Use Remotion Bits to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Animated Text, Particle System, Scene 3D), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
 ### Remotion Animated
 
@@ -2501,8 +2529,10 @@ An Animated wrapper plus Fade, Move, Rotate, Scale and Size animation primitives
 
 - ID: `remotion:community:stefanwittwer:remotion-animated`
 - Kind: `community-library`
+- Install: `git clone https://github.com/stefanwittwer/remotion-animated.git`
 - License signal: MIT
 - Source: [GitHub](https://github.com/stefanwittwer/remotion-animated)
+- Reuse prompt: Use Remotion Animated to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Animated, Fade, Move), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
 ### Video Shotcraft
 
@@ -2510,8 +2540,10 @@ Agent-oriented cinematic shot system with 161 motion previews and a production-r
 
 - ID: `remotion:community:vincentwei1021:video-shotcraft`
 - Kind: `community-library`
+- Install: `git clone https://github.com/Vincentwei1021/video-shotcraft.git`
 - License signal: Apache-2.0; bundled media has separate attribution terms
 - Source: [GitHub](https://github.com/Vincentwei1021/video-shotcraft)
+- Reuse prompt: Use Video Shotcraft to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Deck Deal Fly-in, Row Embed, Spotlight Hero Card), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
 ### Remotion Templates Collection
 
@@ -2519,5 +2551,62 @@ A research index spanning captions, audio visualizers, effects, 3D, deployment a
 
 - ID: `remotion:community:ali-abassi:remotion-templates`
 - Kind: `community-library`
+- Install: `git clone https://github.com/ali-abassi/remotion-templates.git`
 - License signal: No license detected; linked projects vary
 - Source: [GitHub](https://github.com/ali-abassi/remotion-templates)
+- Reuse prompt: Use Remotion Templates Collection to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Remotion Subtitles, Audio Visualizers, GLTF Example), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Remotion UI
+
+Registry-first primitives, scenes and compositions with a CLI and machine-readable agent indexes.
+
+- ID: `remotion:community:riaz37:remotion-ui`
+- Kind: `community-library`
+- Install: `npx remotion-ui@latest init my-video`
+- License signal: MIT
+- Source: [GitHub](https://github.com/riaz37/remotion-ui)
+- Reuse prompt: Use Remotion UI to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Social Clip, Captions, Charts), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Remotion Scenes
+
+Large scene library covering text, shapes, transitions, effects, UI, themes, particles and cinematic motion.
+
+- ID: `remotion:community:lifeprompt-team:remotion-scenes`
+- Kind: `community-library`
+- Install: `npx degit lifeprompt-team/remotion-scenes my-video`
+- License signal: MIT
+- Source: [GitHub](https://github.com/lifeprompt-team/remotion-scenes)
+- Reuse prompt: Use Remotion Scenes to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Text Kinetic, Liquid Morph, VHS Effect), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Clippkit
+
+Reusable intros, text effects, transitions and complete video scenes with documentation previews.
+
+- ID: `remotion:community:reactvideoeditor:clippkit`
+- Kind: `community-library`
+- Install: `git clone https://github.com/reactvideoeditor/clippkit.git`
+- License signal: MIT
+- Source: [GitHub](https://github.com/reactvideoeditor/clippkit)
+- Reuse prompt: Use Clippkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Hero Intros, Split-screen Layouts, Text Effects), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Curvable Motion
+
+Deterministic, prop-driven text, background and composite launch scenes distributed as a package.
+
+- ID: `remotion:community:curvable:motion`
+- Kind: `community-library`
+- Install: `npm install @curvable/motion remotion react`
+- License signal: MIT
+- Source: [GitHub](https://github.com/Curvable/motion)
+- Reuse prompt: Use Curvable Motion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Typewriter, Cascading Text, Grainient), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Editor Pro Max
+
+Agent-driven video editor kit with 25 reusable components and 10 ready-made compositions.
+
+- ID: `remotion:community:hainrixz:editor-pro-max`
+- Kind: `community-library`
+- Install: `git clone https://github.com/Hainrixz/editor-pro-max.git`
+- License signal: MIT; Remotion and dependencies retain their own terms
+- Source: [GitHub](https://github.com/Hainrixz/editor-pro-max)
+- Reuse prompt: Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.

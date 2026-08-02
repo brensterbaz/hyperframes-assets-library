@@ -165,11 +165,21 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .dark-section .section-kicker { color: var(--acid); }
 .example-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .example-card { border: 1px solid rgba(255,255,255,.18); border-radius: 22px; overflow: hidden; background: #1b1e18; }
-.example-card img { width: 100%; aspect-ratio: 3/1; object-fit: cover; border-bottom: 1px solid rgba(255,255,255,.18); }
-.example-copy { padding: 22px; display: grid; grid-template-columns: 1fr auto; gap: 18px; }
+.example-visual { position: relative; aspect-ratio: 16/9; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,.18); background: #090a08; }
+.example-card img, .example-card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.example-card video { object-fit: contain; opacity: 0; transition: opacity .2s ease; }
+.example-card.is-playing video { opacity: 1; }
+.example-card .motion-badge { z-index: 3; }
+.example-card.is-playing .motion-badge { background: var(--acid); color: var(--ink); }
+.example-copy { padding: 22px; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 18px; }
 .example-copy h3 { margin: 0 0 7px; font: 23px var(--display); text-transform: uppercase; }
 .example-copy p { margin: 0; color: rgba(255,255,255,.6); font-size: 12px; }
 .copy-command { border: 1px solid rgba(255,255,255,.25); background: transparent; color: var(--acid); padding: 8px 11px; border-radius: 9px; font: 10px var(--mono); cursor: pointer; align-self: start; }
+.reuse-actions { display: flex; flex-direction: column; align-items: stretch; gap: 7px; min-width: 152px; }
+.reuse-actions a { padding: 7px 2px 0; color: rgba(255,255,255,.65); font: 9px var(--mono); text-align: center; }
+.copy-prompt { padding: 8px 10px; border: 1px solid var(--ink); border-radius: 7px; background: var(--blue); color: white; font: 9px var(--mono); cursor: pointer; }
+.copy-prompt:hover, .copy-prompt:focus-visible { background: var(--acid); color: var(--ink); outline: none; }
+.copy-failed { background: #b92e25 !important; color: white !important; }
 
 .audio-section { background: var(--acid); }
 .audio-section .section-kicker { color: var(--ink); }
@@ -189,8 +199,12 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .repo-card .repo-index { font: 10px var(--mono); color: var(--muted); }
 .repo-card h3 { margin: 28px 0 8px; font: 19px var(--display); text-transform: uppercase; }
 .repo-card p { margin: 0; color: var(--muted); font-size: 12px; }
-.repo-card a { margin-top: auto; padding-top: 18px; font: 11px var(--mono); }
+.repo-card a { font: 10px var(--mono); }
 .repo-card .license-chip { align-self: flex-start; margin-top: 14px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 99px; font: 9px var(--mono); }
+.repo-actions { margin-top: auto; padding-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.repo-actions button { padding: 7px; border: 1px solid var(--line); background: transparent; font: 8px var(--mono); cursor: pointer; }
+.repo-actions button:hover { background: var(--acid); }
+.repo-actions a { grid-column: 1 / -1; padding-top: 5px; }
 .library-block { padding: 72px 0; border-top: 2px solid var(--ink); }
 .library-intro { display: grid; grid-template-columns: 1fr 1.2fr auto; gap: 42px; align-items: end; margin-bottom: 30px; }
 .library-intro h3, .effects-copy h3 { margin: 0; font: clamp(32px, 4vw, 58px)/.95 var(--display); letter-spacing: -.05em; text-transform: uppercase; }
@@ -206,6 +220,7 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .community-card h4 { margin: 0 0 7px; font: 15px/1.05 var(--display); text-transform: uppercase; letter-spacing: -.03em; }
 .community-card p { margin: 0; min-height: 3.2em; color: var(--muted); font-size: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .community-card .card-footer { margin-top: 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; color: var(--muted); font: 9px var(--mono); }
+.community-card .copy-prompt { position: relative; z-index: 3; width: 100%; margin-top: 12px; }
 .community-card a { position: absolute; inset: 0; z-index: 1; font-size: 0; }
 .community-play { position: absolute; right: 10px; top: 10px; z-index: 4; width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; background: rgba(9,10,8,.78); color: white; cursor: pointer; backdrop-filter: blur(10px); box-shadow: 0 5px 18px rgba(0,0,0,.16); transition: transform .18s ease, background .18s ease, color .18s ease; }
 .community-play:hover, .community-play:focus-visible { transform: scale(1.08); background: var(--acid); color: var(--ink); outline: none; }
@@ -213,6 +228,17 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .community-card.is-pinned .community-play { background: var(--acid); color: var(--ink); border-color: var(--ink); }
 .community-card.is-pinned .community-play span { margin-left: 0; }
 .compact-grid .community-card .visual { aspect-ratio: 1.55/1; }
+.project-reference-block { padding-top: 0; border-top: 0; }
+.project-reference-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.project-reference-columns > div { padding: 20px; border: 1px solid var(--ink); border-radius: 16px; background: rgba(255,255,255,.45); }
+.project-reference-columns h4 { margin: 0 0 14px; font: 13px var(--mono); text-transform: uppercase; }
+.project-reference-grid { display: grid; gap: 7px; }
+.project-reference-card { padding: 12px; border: 1px solid rgba(17,19,15,.2); background: var(--paper-2); }
+.project-reference-card > span { color: var(--muted); font: 7px var(--mono); text-transform: uppercase; }
+.project-reference-card h5 { margin: 7px 0 10px; font: 13px var(--display); text-transform: uppercase; }
+.project-reference-card > div { display: flex; justify-content: space-between; gap: 10px; }
+.project-reference-card button { padding: 5px 7px; border: 0; background: var(--blue); color: white; font: 8px var(--mono); cursor: pointer; }
+.project-reference-card a { font: 8px var(--mono); }
 .effects-feature { padding: 72px 0 0; border-top: 2px solid var(--ink); display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center; }
 .effects-copy > p:not(.library-label) { color: #555c7d; }
 .effects-copy .button-row { justify-content: flex-start; }
@@ -221,6 +247,12 @@ h2 { margin: 0; max-width: 900px; font: clamp(42px, 6vw, 88px)/0.98 var(--displa
 .effects-shot { position: relative; display: block; border: 1px solid var(--ink); border-radius: 18px; overflow: hidden; box-shadow: 18px 18px 0 var(--acid); }
 .effects-shot img { width: 100%; aspect-ratio: 1.44/1; object-fit: cover; object-position: top; }
 .effects-shot span { position: absolute; left: 12px; bottom: 12px; padding: 7px 10px; background: var(--ink); color: white; border-radius: 99px; font: 9px var(--mono); }
+.effect-prompt-library { margin-top: 72px; padding-top: 72px; border-top: 2px solid var(--ink); }
+.effect-prompt-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 7px; }
+.effect-prompt-grid button { min-width: 0; padding: 10px; display: flex; justify-content: space-between; gap: 8px; border: 1px solid rgba(17,19,15,.25); background: rgba(255,255,255,.55); cursor: pointer; text-align: left; }
+.effect-prompt-grid button:hover, .effect-prompt-grid button:focus-visible { background: var(--acid); outline: 2px solid var(--ink); }
+.effect-prompt-grid code { overflow: hidden; text-overflow: ellipsis; font-size: 8px; }
+.effect-prompt-grid span { flex: 0 0 auto; color: var(--blue); font: 7px var(--mono); text-transform: uppercase; }
 
 .source-section { background: var(--paper-2); }
 .license-table { border: 1px solid var(--ink); }
@@ -294,6 +326,8 @@ dialog::backdrop { background: rgba(8,9,7,.72); backdrop-filter: blur(7px); }
   .section-heading > p, .section-note { justify-self: start; }
   .asset-grid, .community-grid { grid-template-columns: repeat(2, 1fr); }
   .example-grid, .sfx-grid { grid-template-columns: 1fr; }
+  .project-reference-columns { grid-template-columns: 1fr; }
+  .effect-prompt-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .library-intro { grid-template-columns: 1fr; gap: 14px; align-items: start; }
   .license-row { grid-template-columns: 1fr 1fr; }
   .license-row > * { border-bottom: 1px solid var(--line); }
@@ -316,6 +350,8 @@ dialog::backdrop { background: rgba(8,9,7,.72); backdrop-filter: blur(7px); }
   .asset-grid, .community-grid, .repo-ledger { grid-template-columns: 1fr; }
   .results-line { flex-direction: column; }
   .example-copy { grid-template-columns: 1fr; }
+  .reuse-actions { min-width: 0; }
+  .effect-prompt-grid { grid-template-columns: 1fr; }
   .license-row { grid-template-columns: 1fr; }
   .license-row > * { border-right: 0; }
   .machine-links { grid-template-columns: 1fr; }

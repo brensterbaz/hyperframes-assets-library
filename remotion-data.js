@@ -6,7 +6,7 @@ window.REMOTION_CATALOG = {
   "officialRepository": "https://github.com/remotion-dev/remotion",
   "officialDocs": "https://www.remotion.dev/docs",
   "stats": {
-    "items": 185,
+    "items": 190,
     "officialComponents": 125,
     "coreAndMedia": 26,
     "effects": 62,
@@ -14,7 +14,7 @@ window.REMOTION_CATALOG = {
     "shapesAndAnnotations": 18,
     "templates": 22,
     "soundEffects": 32,
-    "communityLibraries": 6,
+    "communityLibraries": 11,
     "cachedOfficialPreviews": 97,
     "motionClips": 11
   },
@@ -4175,7 +4175,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/blank.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Blank” template for [SUBJECT]. Nothing except an empty canvas. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:hello-world",
@@ -4201,7 +4202,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/hello-world.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Hello World” template for [SUBJECT]. A beginner playground with a simple animation. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:next",
@@ -4227,7 +4229,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/next.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js SaaS” template for [SUBJECT]. A Next.js application for programmatic video generation. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:vercel",
@@ -4253,7 +4256,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/vercel.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js · Vercel Sandbox” template for [SUBJECT]. Render videos on demand through Vercel Sandbox. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:next-no-tailwind",
@@ -4279,7 +4283,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/next-no-tailwind.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js · No Tailwind” template for [SUBJECT]. Next.js App Router video SaaS without Tailwind CSS. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:next-pages-dir",
@@ -4305,7 +4310,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/next-pages-dir.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js · Pages Router” template for [SUBJECT]. Programmatic video app using the legacy Pages Router. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:recorder",
@@ -4331,7 +4337,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/recorder.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Recorder” template for [SUBJECT]. A browser-based video production and screen recording tool. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:prompt-to-motion-graphics",
@@ -4357,7 +4364,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/prompt-to-motion-graphics.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Prompt to Motion Graphics” template for [SUBJECT]. SaaS starter for AI-generated motion graphics. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:javascript",
@@ -4383,7 +4391,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/javascript.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “JavaScript” template for [SUBJECT]. The default starter animation written in plain JavaScript. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:render-server",
@@ -4409,7 +4418,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/render-server.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Render Server” template for [SUBJECT]. Express.js server for rendering Remotion media. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:electron",
@@ -4435,7 +4445,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/electron.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Electron” template for [SUBJECT]. Desktop app for locally rendering Remotion videos. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:react-router",
@@ -4461,7 +4472,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/react-router.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “React Router 7” template for [SUBJECT]. Video SaaS template with React Router and Lambda. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:three",
@@ -4487,7 +4499,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/three.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “3D” template for [SUBJECT]. React Three Fiber starter for Remotion 3D scenes. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:still",
@@ -4513,7 +4526,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/still.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Stills” template for [SUBJECT]. Dynamic PNG and JPEG generation with a built-in server. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:audiogram",
@@ -4539,7 +4553,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/audiogram.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Audiogram” template for [SUBJECT]. Podcast captions and waveform visualization. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:music-visualization",
@@ -4565,7 +4580,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/music-visualization.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Music Visualization” template for [SUBJECT]. Text, spectrum and waveform visuals for music clips. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:prompt-to-video",
@@ -4591,7 +4607,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/prompt-to-video.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Prompt to Video” template for [SUBJECT]. Generate a narrated image story from a prompt. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:skia",
@@ -4617,7 +4634,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/skia.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Skia” template for [SUBJECT]. React Native Skia starter for advanced graphics. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:overlay",
@@ -4643,7 +4661,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/overlay.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Overlay” template for [SUBJECT]. Transparent overlays for editing software. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:code-hike",
@@ -4669,7 +4688,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/code-hike.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Code Hike” template for [SUBJECT]. Beautiful syntax-aware code snippet animations. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:stargazer",
@@ -4695,7 +4715,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/stargazer.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Stargazer” template for [SUBJECT]. Celebrate repository stars with an animated video. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:tiktok",
@@ -4721,7 +4742,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/tiktok.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “TikTok Captions” template for [SUBJECT]. Generate word-by-word captions using Whisper.cpp. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:community:remocn:remocn",
@@ -4745,7 +4767,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/Remocn/remocn",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/Remocn/remocn.git",
       "importHint": null,
       "licenseSignal": "MIT",
       "previewUrl": "assets/remotion/community/remocn.png",
@@ -4760,7 +4782,8 @@ window.REMOTION_CATALOG = {
         "Swirl Dissolve",
         "Animated Bar Chart",
         "Terminal Simulator"
-      ]
+      ],
+      "reusePrompt": "Use Remocn to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Soft Blur In, Shader Mesh Gradient, Swirl Dissolve), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:reactvideoeditor:remotion-templates",
@@ -4784,7 +4807,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/reactvideoeditor/remotion-templates",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/reactvideoeditor/remotion-templates.git",
       "importHint": null,
       "licenseSignal": "MIT stated in README; no detected license file",
       "previewUrl": null,
@@ -4799,7 +4822,8 @@ window.REMOTION_CATALOG = {
         "Matrix Rain",
         "Film Burn",
         "Lower Third"
-      ]
+      ],
+      "reusePrompt": "Use RVE Remotion Templates to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Bar Chart, Glitch Text, Matrix Rain), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:av:remotion-bits",
@@ -4823,7 +4847,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/av/remotion-bits",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/av/remotion-bits.git",
       "importHint": null,
       "licenseSignal": "MIT stated in README; no detected license file",
       "previewUrl": "assets/remotion/community/remotion-bits.png",
@@ -4838,7 +4862,8 @@ window.REMOTION_CATALOG = {
         "Scene 3D",
         "Code Block",
         "Staggered Motion"
-      ]
+      ],
+      "reusePrompt": "Use Remotion Bits to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Animated Text, Particle System, Scene 3D), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:stefanwittwer:remotion-animated",
@@ -4863,7 +4888,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/stefanwittwer/remotion-animated",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/stefanwittwer/remotion-animated.git",
       "importHint": null,
       "licenseSignal": "MIT",
       "previewUrl": null,
@@ -4879,7 +4904,8 @@ window.REMOTION_CATALOG = {
         "Rotate",
         "Scale",
         "Size"
-      ]
+      ],
+      "reusePrompt": "Use Remotion Animated to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Animated, Fade, Move), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:vincentwei1021:video-shotcraft",
@@ -4903,7 +4929,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/Vincentwei1021/video-shotcraft",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/Vincentwei1021/video-shotcraft.git",
       "importHint": null,
       "licenseSignal": "Apache-2.0; bundled media has separate attribution terms",
       "previewUrl": null,
@@ -4918,7 +4944,8 @@ window.REMOTION_CATALOG = {
         "Spotlight Hero Card",
         "2.5D Page Camera",
         "Digit Roll"
-      ]
+      ],
+      "reusePrompt": "Use Video Shotcraft to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Deck Deal Fly-in, Row Embed, Spotlight Hero Card), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:ali-abassi:remotion-templates",
@@ -4942,7 +4969,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/ali-abassi/remotion-templates",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/ali-abassi/remotion-templates.git",
       "importHint": null,
       "licenseSignal": "No license detected; linked projects vary",
       "previewUrl": null,
@@ -4957,7 +4984,208 @@ window.REMOTION_CATALOG = {
         "GLTF Example",
         "TikTok Template",
         "GitHub Stats"
-      ]
+      ],
+      "reusePrompt": "Use Remotion Templates Collection to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Remotion Subtitles, Audio Visualizers, GLTF Example), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:riaz37:remotion-ui",
+      "framework": "remotion",
+      "name": "riaz37/remotion-ui",
+      "title": "Remotion UI",
+      "symbol": "riaz37/remotion-ui",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Registry-first primitives, scenes and compositions with a CLI and machine-readable agent indexes.",
+      "tags": [
+        "community",
+        "github",
+        "Social Clip",
+        "Captions",
+        "Charts",
+        "AI Composers",
+        "Creator Reels"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/riaz37/remotion-ui",
+      "installCommand": "npx remotion-ui@latest init my-video",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 120,
+      "countLabel": "source-owned components",
+      "examples": [
+        "Social Clip",
+        "Captions",
+        "Charts",
+        "AI Composers",
+        "Creator Reels"
+      ],
+      "reusePrompt": "Use Remotion UI to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Social Clip, Captions, Charts), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:lifeprompt-team:remotion-scenes",
+      "framework": "remotion",
+      "name": "lifeprompt-team/remotion-scenes",
+      "title": "Remotion Scenes",
+      "symbol": "lifeprompt-team/remotion-scenes",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Large scene library covering text, shapes, transitions, effects, UI, themes, particles and cinematic motion.",
+      "tags": [
+        "community",
+        "github",
+        "Text Kinetic",
+        "Liquid Morph",
+        "VHS Effect",
+        "Aurora Background",
+        "Stats Cards"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/lifeprompt-team/remotion-scenes",
+      "installCommand": "npx degit lifeprompt-team/remotion-scenes my-video",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 201,
+      "countLabel": "professional scenes",
+      "examples": [
+        "Text Kinetic",
+        "Liquid Morph",
+        "VHS Effect",
+        "Aurora Background",
+        "Stats Cards"
+      ],
+      "reusePrompt": "Use Remotion Scenes to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Text Kinetic, Liquid Morph, VHS Effect), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:reactvideoeditor:clippkit",
+      "framework": "remotion",
+      "name": "reactvideoeditor/clippkit",
+      "title": "Clippkit",
+      "symbol": "reactvideoeditor/clippkit",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Reusable intros, text effects, transitions and complete video scenes with documentation previews.",
+      "tags": [
+        "community",
+        "github",
+        "Hero Intros",
+        "Split-screen Layouts",
+        "Text Effects",
+        "Transitions",
+        "Full Scenes"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/reactvideoeditor/clippkit",
+      "installCommand": "git clone https://github.com/reactvideoeditor/clippkit.git",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": "Growing",
+      "countLabel": "component registry",
+      "examples": [
+        "Hero Intros",
+        "Split-screen Layouts",
+        "Text Effects",
+        "Transitions",
+        "Full Scenes"
+      ],
+      "reusePrompt": "Use Clippkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Hero Intros, Split-screen Layouts, Text Effects), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:curvable:motion",
+      "framework": "remotion",
+      "name": "Curvable/motion",
+      "title": "Curvable Motion",
+      "symbol": "Curvable/motion",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Deterministic, prop-driven text, background and composite launch scenes distributed as a package.",
+      "tags": [
+        "community",
+        "github",
+        "Typewriter",
+        "Cascading Text",
+        "Grainient",
+        "Floating Stack",
+        "Prompt Input"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/Curvable/motion",
+      "installCommand": "npm install @curvable/motion remotion react",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 14,
+      "countLabel": "launch-video scenes",
+      "examples": [
+        "Typewriter",
+        "Cascading Text",
+        "Grainient",
+        "Floating Stack",
+        "Prompt Input"
+      ],
+      "reusePrompt": "Use Curvable Motion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Typewriter, Cascading Text, Grainient), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:hainrixz:editor-pro-max",
+      "framework": "remotion",
+      "name": "Hainrixz/editor-pro-max",
+      "title": "Editor Pro Max",
+      "symbol": "Hainrixz/editor-pro-max",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Agent-driven video editor kit with 25 reusable components and 10 ready-made compositions.",
+      "tags": [
+        "community",
+        "github",
+        "TikTok",
+        "Presentation",
+        "Testimonial",
+        "Talking Head",
+        "Podcast Clip"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/Hainrixz/editor-pro-max",
+      "installCommand": "git clone https://github.com/Hainrixz/editor-pro-max.git",
+      "importHint": null,
+      "licenseSignal": "MIT; Remotion and dependencies retain their own terms",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 35,
+      "countLabel": "components + templates",
+      "examples": [
+        "TikTok",
+        "Presentation",
+        "Testimonial",
+        "Talking Head",
+        "Podcast Clip"
+      ],
+      "reusePrompt": "Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     }
   ],
   "official": [
@@ -8237,7 +8465,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/blank.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Blank” template for [SUBJECT]. Nothing except an empty canvas. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:hello-world",
@@ -8263,7 +8492,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/hello-world.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Hello World” template for [SUBJECT]. A beginner playground with a simple animation. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:next",
@@ -8289,7 +8519,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/next.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js SaaS” template for [SUBJECT]. A Next.js application for programmatic video generation. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:vercel",
@@ -8315,7 +8546,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/vercel.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js · Vercel Sandbox” template for [SUBJECT]. Render videos on demand through Vercel Sandbox. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:next-no-tailwind",
@@ -8341,7 +8573,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/next-no-tailwind.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js · No Tailwind” template for [SUBJECT]. Next.js App Router video SaaS without Tailwind CSS. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:next-pages-dir",
@@ -8367,7 +8600,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/next-pages-dir.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Next.js · Pages Router” template for [SUBJECT]. Programmatic video app using the legacy Pages Router. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:recorder",
@@ -8393,7 +8627,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/recorder.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Recorder” template for [SUBJECT]. A browser-based video production and screen recording tool. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:prompt-to-motion-graphics",
@@ -8419,7 +8654,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/prompt-to-motion-graphics.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Prompt to Motion Graphics” template for [SUBJECT]. SaaS starter for AI-generated motion graphics. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:javascript",
@@ -8445,7 +8681,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/javascript.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “JavaScript” template for [SUBJECT]. The default starter animation written in plain JavaScript. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:render-server",
@@ -8471,7 +8708,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/render-server.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Render Server” template for [SUBJECT]. Express.js server for rendering Remotion media. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:electron",
@@ -8497,7 +8735,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/electron.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Electron” template for [SUBJECT]. Desktop app for locally rendering Remotion videos. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:react-router",
@@ -8523,7 +8762,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/react-router.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “React Router 7” template for [SUBJECT]. Video SaaS template with React Router and Lambda. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:three",
@@ -8549,7 +8789,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/three.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “3D” template for [SUBJECT]. React Three Fiber starter for Remotion 3D scenes. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:still",
@@ -8575,7 +8816,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/still.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Stills” template for [SUBJECT]. Dynamic PNG and JPEG generation with a built-in server. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:audiogram",
@@ -8601,7 +8843,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/audiogram.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Audiogram” template for [SUBJECT]. Podcast captions and waveform visualization. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:music-visualization",
@@ -8627,7 +8870,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/music-visualization.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Music Visualization” template for [SUBJECT]. Text, spectrum and waveform visuals for music clips. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:prompt-to-video",
@@ -8653,7 +8897,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/prompt-to-video.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Prompt to Video” template for [SUBJECT]. Generate a narrated image story from a prompt. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:skia",
@@ -8679,7 +8924,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/skia.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Skia” template for [SUBJECT]. React Native Skia starter for advanced graphics. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:overlay",
@@ -8705,7 +8951,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/overlay.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Overlay” template for [SUBJECT]. Transparent overlays for editing software. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:code-hike",
@@ -8731,7 +8978,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/code-hike.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Code Hike” template for [SUBJECT]. Beautiful syntax-aware code snippet animations. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:stargazer",
@@ -8757,7 +9005,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/stargazer.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “Stargazer” template for [SUBJECT]. Celebrate repository stars with an animated video. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     },
     {
       "id": "remotion:template:tiktok",
@@ -8783,7 +9032,8 @@ window.REMOTION_CATALOG = {
       "previewUrl": "assets/remotion/templates/tiktok.png",
       "motionUrl": null,
       "visual": "template",
-      "deprecated": false
+      "deprecated": false,
+      "reusePrompt": "Start a Remotion project from the “TikTok Captions” template for [SUBJECT]. Generate word-by-word captions using Whisper.cpp. Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio."
     }
   ],
   "soundEffects": [
@@ -9643,7 +9893,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/Remocn/remocn",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/Remocn/remocn.git",
       "importHint": null,
       "licenseSignal": "MIT",
       "previewUrl": "assets/remotion/community/remocn.png",
@@ -9658,7 +9908,8 @@ window.REMOTION_CATALOG = {
         "Swirl Dissolve",
         "Animated Bar Chart",
         "Terminal Simulator"
-      ]
+      ],
+      "reusePrompt": "Use Remocn to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Soft Blur In, Shader Mesh Gradient, Swirl Dissolve), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:reactvideoeditor:remotion-templates",
@@ -9682,7 +9933,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/reactvideoeditor/remotion-templates",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/reactvideoeditor/remotion-templates.git",
       "importHint": null,
       "licenseSignal": "MIT stated in README; no detected license file",
       "previewUrl": null,
@@ -9697,7 +9948,8 @@ window.REMOTION_CATALOG = {
         "Matrix Rain",
         "Film Burn",
         "Lower Third"
-      ]
+      ],
+      "reusePrompt": "Use RVE Remotion Templates to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Bar Chart, Glitch Text, Matrix Rain), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:av:remotion-bits",
@@ -9721,7 +9973,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/av/remotion-bits",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/av/remotion-bits.git",
       "importHint": null,
       "licenseSignal": "MIT stated in README; no detected license file",
       "previewUrl": "assets/remotion/community/remotion-bits.png",
@@ -9736,7 +9988,8 @@ window.REMOTION_CATALOG = {
         "Scene 3D",
         "Code Block",
         "Staggered Motion"
-      ]
+      ],
+      "reusePrompt": "Use Remotion Bits to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Animated Text, Particle System, Scene 3D), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:stefanwittwer:remotion-animated",
@@ -9761,7 +10014,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/stefanwittwer/remotion-animated",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/stefanwittwer/remotion-animated.git",
       "importHint": null,
       "licenseSignal": "MIT",
       "previewUrl": null,
@@ -9777,7 +10030,8 @@ window.REMOTION_CATALOG = {
         "Rotate",
         "Scale",
         "Size"
-      ]
+      ],
+      "reusePrompt": "Use Remotion Animated to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Animated, Fade, Move), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:vincentwei1021:video-shotcraft",
@@ -9801,7 +10055,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/Vincentwei1021/video-shotcraft",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/Vincentwei1021/video-shotcraft.git",
       "importHint": null,
       "licenseSignal": "Apache-2.0; bundled media has separate attribution terms",
       "previewUrl": null,
@@ -9816,7 +10070,8 @@ window.REMOTION_CATALOG = {
         "Spotlight Hero Card",
         "2.5D Page Camera",
         "Digit Roll"
-      ]
+      ],
+      "reusePrompt": "Use Video Shotcraft to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Deck Deal Fly-in, Row Embed, Spotlight Hero Card), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     },
     {
       "id": "remotion:community:ali-abassi:remotion-templates",
@@ -9840,7 +10095,7 @@ window.REMOTION_CATALOG = {
       ],
       "docsUrl": null,
       "sourceUrl": "https://github.com/ali-abassi/remotion-templates",
-      "installCommand": null,
+      "installCommand": "git clone https://github.com/ali-abassi/remotion-templates.git",
       "importHint": null,
       "licenseSignal": "No license detected; linked projects vary",
       "previewUrl": null,
@@ -9855,7 +10110,208 @@ window.REMOTION_CATALOG = {
         "GLTF Example",
         "TikTok Template",
         "GitHub Stats"
-      ]
+      ],
+      "reusePrompt": "Use Remotion Templates Collection to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Remotion Subtitles, Audio Visualizers, GLTF Example), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:riaz37:remotion-ui",
+      "framework": "remotion",
+      "name": "riaz37/remotion-ui",
+      "title": "Remotion UI",
+      "symbol": "riaz37/remotion-ui",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Registry-first primitives, scenes and compositions with a CLI and machine-readable agent indexes.",
+      "tags": [
+        "community",
+        "github",
+        "Social Clip",
+        "Captions",
+        "Charts",
+        "AI Composers",
+        "Creator Reels"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/riaz37/remotion-ui",
+      "installCommand": "npx remotion-ui@latest init my-video",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 120,
+      "countLabel": "source-owned components",
+      "examples": [
+        "Social Clip",
+        "Captions",
+        "Charts",
+        "AI Composers",
+        "Creator Reels"
+      ],
+      "reusePrompt": "Use Remotion UI to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Social Clip, Captions, Charts), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:lifeprompt-team:remotion-scenes",
+      "framework": "remotion",
+      "name": "lifeprompt-team/remotion-scenes",
+      "title": "Remotion Scenes",
+      "symbol": "lifeprompt-team/remotion-scenes",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Large scene library covering text, shapes, transitions, effects, UI, themes, particles and cinematic motion.",
+      "tags": [
+        "community",
+        "github",
+        "Text Kinetic",
+        "Liquid Morph",
+        "VHS Effect",
+        "Aurora Background",
+        "Stats Cards"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/lifeprompt-team/remotion-scenes",
+      "installCommand": "npx degit lifeprompt-team/remotion-scenes my-video",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 201,
+      "countLabel": "professional scenes",
+      "examples": [
+        "Text Kinetic",
+        "Liquid Morph",
+        "VHS Effect",
+        "Aurora Background",
+        "Stats Cards"
+      ],
+      "reusePrompt": "Use Remotion Scenes to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Text Kinetic, Liquid Morph, VHS Effect), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:reactvideoeditor:clippkit",
+      "framework": "remotion",
+      "name": "reactvideoeditor/clippkit",
+      "title": "Clippkit",
+      "symbol": "reactvideoeditor/clippkit",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Reusable intros, text effects, transitions and complete video scenes with documentation previews.",
+      "tags": [
+        "community",
+        "github",
+        "Hero Intros",
+        "Split-screen Layouts",
+        "Text Effects",
+        "Transitions",
+        "Full Scenes"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/reactvideoeditor/clippkit",
+      "installCommand": "git clone https://github.com/reactvideoeditor/clippkit.git",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": "Growing",
+      "countLabel": "component registry",
+      "examples": [
+        "Hero Intros",
+        "Split-screen Layouts",
+        "Text Effects",
+        "Transitions",
+        "Full Scenes"
+      ],
+      "reusePrompt": "Use Clippkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Hero Intros, Split-screen Layouts, Text Effects), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:curvable:motion",
+      "framework": "remotion",
+      "name": "Curvable/motion",
+      "title": "Curvable Motion",
+      "symbol": "Curvable/motion",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Deterministic, prop-driven text, background and composite launch scenes distributed as a package.",
+      "tags": [
+        "community",
+        "github",
+        "Typewriter",
+        "Cascading Text",
+        "Grainient",
+        "Floating Stack",
+        "Prompt Input"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/Curvable/motion",
+      "installCommand": "npm install @curvable/motion remotion react",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 14,
+      "countLabel": "launch-video scenes",
+      "examples": [
+        "Typewriter",
+        "Cascading Text",
+        "Grainient",
+        "Floating Stack",
+        "Prompt Input"
+      ],
+      "reusePrompt": "Use Curvable Motion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Typewriter, Cascading Text, Grainient), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:hainrixz:editor-pro-max",
+      "framework": "remotion",
+      "name": "Hainrixz/editor-pro-max",
+      "title": "Editor Pro Max",
+      "symbol": "Hainrixz/editor-pro-max",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Agent-driven video editor kit with 25 reusable components and 10 ready-made compositions.",
+      "tags": [
+        "community",
+        "github",
+        "TikTok",
+        "Presentation",
+        "Testimonial",
+        "Talking Head",
+        "Podcast Clip"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/Hainrixz/editor-pro-max",
+      "installCommand": "git clone https://github.com/Hainrixz/editor-pro-max.git",
+      "importHint": null,
+      "licenseSignal": "MIT; Remotion and dependencies retain their own terms",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 35,
+      "countLabel": "components + templates",
+      "examples": [
+        "TikTok",
+        "Presentation",
+        "Testimonial",
+        "Talking Head",
+        "Podcast Clip"
+      ],
+      "reusePrompt": "Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     }
   ]
 };

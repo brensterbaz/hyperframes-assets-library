@@ -4,8 +4,8 @@
   "generatedAt": "2026-08-02",
   "officialCommit": "74fadf69c464c0e0658bd7a6b740986fc3aceba8",
   "stats": {
-    "items": 363,
-    "motionPreviews": 245,
+    "items": 403,
+    "motionPreviews": 253,
     "officialBlocks": 113,
     "officialComponents": 25,
     "starterExamples": 8,
@@ -13,6 +13,8 @@
     "motionTemplates": 20,
     "educationalTemplates": 31,
     "promptRecipes": 57,
-    "effectIds": 90
+    "effectIds": 90,
+    "productionProjects": 28,
+    "ecosystemSources": 12
   }
 }

@@ -24,6 +24,23 @@ function urlFor(value) {
   return value ? `/${String(value).replace(/^\//, "")}` : null;
 }
 
+function humanize(value) {
+  return String(value || "")
+    .replace(/^\d+-/, "")
+    .replaceAll("-", " ")
+    .replace(/\b\w/g, (character) => character.toUpperCase());
+}
+
+function hyperframesReusePrompt(item, kind) {
+  const title = item.title || humanize(item.name);
+  const description = item.description ? ` The reference behavior is: ${item.description}` : "";
+  const useCase = kind === "educational-template" ? "an educational scene"
+    : kind === "motion-recipe" ? "an original motion study"
+      : kind === "motion-template" ? "a reusable motion-graphics scene"
+        : "a HyperFrames composition";
+  return `Create ${useCase} inspired by “${title}” for [SUBJECT].${description} Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.`;
+}
+
 function officialItem(item) {
   return {
     id: `official:${item.type}:${item.name}`,
@@ -59,10 +76,12 @@ function communityItem(item, collection, kind) {
     previewUrl: urlFor(item.preview),
     motionUrl: urlFor(item.video),
     sourceUrl: item.sourceUrl,
+    reusePrompt: hyperframesReusePrompt(item, kind),
   };
 }
 
 function buildIngestionCatalog(data) {
+  const ecosystem = JSON.parse(fs.readFileSync(path.join(root, "research", "hyperframes-ecosystem.json"), "utf8"));
   const collections = [
     { id: "official-registry", title: "Official HyperFrames Registry", license: "Apache-2.0" },
     { id: "official-examples", title: "Official Starter Examples", license: "Apache-2.0" },
@@ -71,6 +90,8 @@ function buildIngestionCatalog(data) {
     { id: "educational-catalog", title: "Hyperslides Educational Catalog", license: "MIT" },
     { id: "prompt-bank", title: "Xiaolan Motion Prompt Bank", license: "CC BY-NC-SA 4.0" },
     { id: "yuv-effects", title: "YUV.AI Effects Catalog", license: "MIT stated on catalog page; verify repository" },
+    { id: "production-references", title: "Production Project References", license: "Varies by source; verify before reuse" },
+    { id: "ecosystem-sources", title: "Verified Ecosystem Sources", license: "Varies by repository" },
   ];
   const items = [
     ...data.official.map(officialItem),
@@ -87,8 +108,9 @@ function buildIngestionCatalog(data) {
       dimensions: item.dimensions,
       installCommand: item.command,
       previewUrl: urlFor(item.preview),
-      motionUrl: null,
+      motionUrl: urlFor(`assets/examples/${item.name}.mp4`),
       sourceUrl: item.sourceUrl,
+      reusePrompt: `Create a HyperFrames project from the “${item.title}” starter for [SUBJECT]. Keep its ${item.description.toLowerCase()} direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.`,
     })),
     ...data.sfx.map((item) => ({
       id: `media:sfx:${item.name}`,
@@ -116,6 +138,44 @@ function buildIngestionCatalog(data) {
       description: "Live effect identifier in the YUV.AI HyperFrames-compatible catalog.",
       tags: ["effect", name.split(".")[0]],
       sourceUrl: "https://effects.yuv.ai",
+      reusePrompt: `Apply the YUV.AI effect ID “${name}” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.`,
+    })),
+    ...data.launchProjects.map((name) => ({
+      id: `community:production-reference:launches:${name}`,
+      name,
+      title: humanize(name),
+      kind: "production-reference",
+      collection: "production-references",
+      category: "Official launches",
+      description: "Finished HyperFrames production composition from the HeyGen launches repository.",
+      tags: ["launch", "production", "reference"],
+      sourceUrl: `https://github.com/heygen-com/hyperframes-launches/tree/main/${name}`,
+      reusePrompt: `Study the “${humanize(name)}” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.`,
+    })),
+    ...data.studentProjects.map((name) => ({
+      id: `community:production-reference:student-kit:${name}`,
+      name,
+      title: humanize(name),
+      kind: "production-reference",
+      collection: "production-references",
+      category: "Student kit",
+      description: "Finished learning composition from the HyperFrames Student Kit.",
+      tags: ["student", "production", "reference"],
+      sourceUrl: `https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/${name}`,
+      reusePrompt: `Use the “${humanize(name)}” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.`,
+    })),
+    ...ecosystem.sources.map((source) => ({
+      id: `ecosystem:${source.repo.toLowerCase().replaceAll("/", ":")}`,
+      name: source.repo,
+      title: source.name,
+      kind: "ecosystem-source",
+      collection: "ecosystem-sources",
+      category: source.countLabel,
+      description: source.description,
+      tags: ["ecosystem", "github", source.countLabel],
+      sourceUrl: source.url,
+      installCommand: source.reuseCommand,
+      reusePrompt: source.reusePrompt,
     })),
   ];
 
@@ -148,6 +208,8 @@ function buildIngestionCatalog(data) {
       educationalTemplates: data.education.length,
       promptRecipes: data.promptBank.length,
       effectIds: data.effects.ids.length,
+      productionProjects: data.launchProjects.length + data.studentProjects.length,
+      ecosystemSources: ecosystem.sources.length,
     },
     collections,
     items: standaloneItems,
@@ -209,6 +271,7 @@ function markdownFor(catalog) {
       if (item.audioUrl) lines.push(`- Audio: [play sound](${item.audioUrl})`);
       if (item.docsUrl) lines.push(`- Documentation: [catalog page](${item.docsUrl})`);
       if (item.sourceUrl) lines.push(`- Source: [repository or live catalog](${item.sourceUrl})`);
+      if (item.reusePrompt) lines.push(`- Reuse prompt: ${item.reusePrompt}`);
       lines.push("");
     }
   }
@@ -251,6 +314,9 @@ function validateMedia(catalog) {
 
 const data = loadCatalog();
 const catalog = buildIngestionCatalog(data);
+const ecosystemData = {
+  hyperframes: JSON.parse(fs.readFileSync(path.join(root, "research", "hyperframes-ecosystem.json"), "utf8")).sources,
+};
 const remotionBrowser = buildRemotionBrowserData(loadRemotionResearch(root));
 const remotionCatalog = buildRemotionIngestionCatalog(remotionBrowser);
 validateMedia(catalog);
@@ -285,6 +351,7 @@ const frameworkIndex = {
 const generated = {
   "catalog.json": `${JSON.stringify(catalog, null, 2)}\n`,
   "catalog.md": markdownFor(catalog),
+  "ecosystem-data.js": `window.VIDEO_ECOSYSTEM = ${JSON.stringify(ecosystemData, null, 2)};\n`,
   "remotion-data.js": `window.REMOTION_CATALOG = ${JSON.stringify(remotionBrowser, null, 2)};\n`,
   "remotion-catalog.json": `${JSON.stringify(remotionCatalog, null, 2)}\n`,
   "remotion-catalog.md": remotionMarkdown(remotionCatalog),

@@ -11,10 +11,33 @@
   const toast = $("#remotion-toast");
   let toastTimer;
 
-  function copy(value) {
-    navigator.clipboard?.writeText(value).catch(() => {});
-    toast.textContent = `Copied · ${value}`;
+  async function writeClipboard(value) {
+    if (navigator.clipboard?.writeText && window.isSecureContext) {
+      try { await navigator.clipboard.writeText(value); return true; } catch {}
+    }
+    const textarea = document.createElement("textarea");
+    textarea.value = value;
+    textarea.setAttribute("readonly", "");
+    textarea.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0";
+    document.body.appendChild(textarea);
+    textarea.select();
+    textarea.setSelectionRange(0, value.length);
+    let copied = false;
+    try { copied = document.execCommand("copy"); } catch {}
+    textarea.remove();
+    return copied;
+  }
+
+  async function copy(value, button) {
+    const copied = await writeClipboard(value);
+    toast.textContent = copied ? `Copied · ${value}` : "Copy failed · select the text and try again";
     toast.classList.add("show");
+    if (button) {
+      const original = button.textContent;
+      button.textContent = copied ? "Copied ✓" : "Copy failed";
+      button.classList.toggle("copy-failed", !copied);
+      setTimeout(() => { button.textContent = original; button.classList.remove("copy-failed"); }, 1800);
+    }
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
   }
@@ -112,12 +135,32 @@
   }
 
   function renderTemplates() {
-    $("#remotion-template-grid").innerHTML = data.templates.map((item) => `<article class="rm-template-card">
-      <a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer" aria-label="Open ${esc(item.title)} source">
-        <img src="${esc(item.previewUrl)}" alt="Official ${esc(item.title)} template card" loading="lazy" />
-      </a>
-      <div><span>Official starter</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><button type="button" data-copy="${esc(item.installCommand)}">Copy scaffold command</button></div>
-    </article>`).join("");
+    const flowFor = (name) => {
+      if (["next", "vercel", "next-no-tailwind", "next-pages-dir", "render-server", "react-router"].includes(name)) return ["Request", "Render", "Video URL"];
+      if (name === "recorder") return ["Record", "Edit", "Export"];
+      if (["prompt-to-motion-graphics", "prompt-to-video"].includes(name)) return ["Prompt", "Compose", "Render"];
+      if (["three", "skia"].includes(name)) return ["Scene", "Animate", "Frames"];
+      if (["audiogram", "music-visualization"].includes(name)) return ["Audio", "Visualize", "Video"];
+      if (name === "still") return ["Props", "Canvas", "Image"];
+      if (name === "overlay") return ["Alpha", "Animate", "Composite"];
+      if (name === "code-hike") return ["Code", "Highlight", "Animate"];
+      if (name === "tiktok") return ["Video", "Transcribe", "Captions"];
+      if (name === "stargazer") return ["GitHub data", "Timeline", "Share"];
+      if (name === "electron") return ["Desktop", "Preview", "Export"];
+      return ["React", "Frames", "MP4"];
+    };
+    $("#remotion-template-grid").innerHTML = data.templates.map((item) => {
+      const steps = flowFor(item.name);
+      return `<article class="rm-template-card" data-template-name="${esc(item.name)}">
+      <div class="rm-template-demo" tabindex="0" aria-label="Representative animated workflow for ${esc(item.title)}">
+        <img src="${esc(item.previewUrl)}" alt="Official ${esc(item.title)} template artwork" loading="lazy" />
+        <div class="rm-template-flow" aria-hidden="true">${steps.map((step, index) => `<span style="--step:${index}">${esc(step)}</span>`).join("<i>→</i>")}</div>
+        <span class="rm-demo-label">Representative workflow demo</span>
+        <button type="button" data-template-demo aria-label="Run ${esc(item.title)} workflow demo" aria-pressed="false">▶</button>
+      </div>
+      <div><span>Official starter</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="rm-template-actions"><button type="button" data-copy="${esc(item.installCommand)}">Copy scaffold</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></div>
+    </article>`;
+    }).join("");
   }
 
   function renderSfx() {
@@ -131,10 +174,10 @@
   function renderRepositories() {
     $("#remotion-repositories").innerHTML = data.repositories.map((item, index) => `<article class="rm-repository-card">
       <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} gallery overview" loading="lazy" />` : diagram({...item, visual:index % 2 ? "three" : "lottie"})}</div>
-      <div class="rm-repo-copy"><span class="rm-repo-index">0${index + 1}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
+      <div class="rm-repo-copy"><span class="rm-repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
         <div class="rm-repo-count"><strong>${esc(item.count)}</strong><span>${esc(item.countLabel)}</span></div>
         <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(example)}</span>`).join("")}</div>
-        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Inspect repository ↗</a></div>
+        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><div class="rm-repo-actions"><button type="button" data-copy="${esc(item.installCommand)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
     </article>`).join("");
   }
 
@@ -213,12 +256,26 @@
       renderCatalog();
     });
     document.addEventListener("click", (event) => {
+      const templateDemo = event.target.closest("[data-template-demo]");
+      if (templateDemo) {
+        event.preventDefault();
+        event.stopPropagation();
+        const card = templateDemo.closest(".rm-template-card");
+        const playing = card.classList.toggle("is-playing");
+        templateDemo.textContent = playing ? "Ⅱ" : "▶";
+        templateDemo.setAttribute("aria-pressed", String(playing));
+        return;
+      }
       const motion = event.target.closest("[data-motion-toggle]");
       if (motion) { event.preventDefault(); event.stopPropagation(); toggleMotion(motion); return; }
       const open = event.target.closest("[data-remotion-open]");
       if (open) openDetails(open.dataset.remotionOpen);
       const copyButton = event.target.closest("[data-copy]");
-      if (copyButton) copy(copyButton.dataset.copy);
+      if (copyButton) {
+        event.preventDefault();
+        event.stopPropagation();
+        copy(copyButton.dataset.copy, copyButton);
+      }
     });
     $("#remotion-grid").addEventListener("mouseover", (event) => {
       const card = event.target.closest(".rm-card");

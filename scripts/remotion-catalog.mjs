@@ -217,6 +217,7 @@ function normalizeTemplate(template) {
     motionUrl: null,
     visual: "template",
     deprecated: false,
+    reusePrompt: `Start a Remotion project from the “${template.title}” template for [SUBJECT]. ${template.description} Replace all example content and media, animate only from useCurrentFrame() with interpolate() or spring(), keep the composition deterministic, and preview the result in Remotion Studio.`,
   };
 }
 
@@ -235,7 +236,7 @@ function normalizeRepository(repo) {
     tags: ["community", "github", ...(repo.examples || [])],
     docsUrl: null,
     sourceUrl: repo.url,
-    installCommand: null,
+    installCommand: repo.installCommand || `git clone https://github.com/${repo.repo}.git`,
     importHint: null,
     licenseSignal: repo.license,
     previewUrl: repo.image || null,
@@ -245,6 +246,7 @@ function normalizeRepository(repo) {
     count: repo.count,
     countLabel: repo.countLabel,
     examples: repo.examples || [],
+    reusePrompt: `Use ${repo.name} to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (${(repo.examples || []).slice(0, 3).join(", ") || "select one from the repository"}), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.`,
   };
 }
 
@@ -371,6 +373,7 @@ export function remotionMarkdown(catalog) {
       if (item.motionUrl) lines.push(`- Motion: [play clip](/${item.motionUrl})`);
       if (item.docsUrl) lines.push(`- Documentation: [official docs](${item.docsUrl})`);
       if (item.sourceUrl) lines.push(`- Source: [GitHub](${item.sourceUrl})`);
+      if (item.reusePrompt) lines.push(`- Reuse prompt: ${item.reusePrompt}`);
       lines.push("");
     }
   }

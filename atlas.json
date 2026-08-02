@@ -11,8 +11,8 @@
       "markdown": "/catalog.md",
       "health": "/health.json",
       "stats": {
-        "items": 363,
-        "motionPreviews": 245,
+        "items": 403,
+        "motionPreviews": 253,
         "officialBlocks": 113,
         "officialComponents": 25,
         "starterExamples": 8,
@@ -20,7 +20,9 @@
         "motionTemplates": 20,
         "educationalTemplates": 31,
         "promptRecipes": 57,
-        "effectIds": 90
+        "effectIds": 90,
+        "productionProjects": 28,
+        "ecosystemSources": 12
       }
     },
     {
@@ -31,7 +33,7 @@
       "markdown": "/remotion-catalog.md",
       "health": "/remotion-health.json",
       "stats": {
-        "items": 185,
+        "items": 190,
         "officialComponents": 125,
         "coreAndMedia": 26,
         "effects": 62,
@@ -39,7 +41,7 @@
         "shapesAndAnnotations": 18,
         "templates": 22,
         "soundEffects": 32,
-        "communityLibraries": 6,
+        "communityLibraries": 11,
         "cachedOfficialPreviews": 97,
         "motionClips": 11
       }

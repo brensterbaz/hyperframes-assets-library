@@ -1,19 +1,47 @@
 (() => {
   const data = window.HF_CATALOG;
   if (!data) throw new Error("Catalog data did not load.");
+  const ecosystem = window.VIDEO_ECOSYSTEM?.hyperframes || [];
 
   const state = { query: "", type: "all", category: "all" };
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const esc = (value = "") => String(value).replace(/[&<>'"]/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" })[char]);
   const fmtDimensions = (d) => d ? `${d.width}×${d.height}` : "Host-sized";
+  const humanize = (value = "") => String(value).replace(/^\d+-/, "").replaceAll("-", " ").replace(/\b\w/g, (character) => character.toUpperCase());
   const toast = $("#toast");
   let toastTimer;
 
-  function copy(text) {
-    navigator.clipboard?.writeText(text).catch(() => {});
-    toast.textContent = "Copied · " + text;
+  async function writeClipboard(text) {
+    if (navigator.clipboard?.writeText && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {}
+    }
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.setAttribute("readonly", "");
+    textarea.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0";
+    document.body.appendChild(textarea);
+    textarea.select();
+    textarea.setSelectionRange(0, text.length);
+    let copied = false;
+    try { copied = document.execCommand("copy"); } catch {}
+    textarea.remove();
+    return copied;
+  }
+
+  async function copy(text, button) {
+    const copied = await writeClipboard(text);
+    toast.textContent = copied ? "Copied · " + text : "Copy failed · select the text and try again";
     toast.classList.add("show");
+    if (button) {
+      const original = button.textContent;
+      button.textContent = copied ? "Copied ✓" : "Copy failed";
+      button.classList.toggle("copy-failed", !copied);
+      setTimeout(() => { button.textContent = original; button.classList.remove("copy-failed"); }, 1800);
+    }
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
   }
@@ -167,12 +195,57 @@
     playCommunityMotion(card, true);
   }
 
+  function stopDemoMotion(card, resetPinned = false) {
+    const video = $(".starter-motion", card);
+    if (!video) return;
+    video.pause();
+    if (video.readyState > 0) video.currentTime = 0;
+    card.classList.remove("is-playing");
+    if (resetPinned) {
+      card.classList.remove("is-pinned");
+      const button = $("[data-demo-play]", card);
+      if (button) { button.setAttribute("aria-pressed", "false"); $("span", button).textContent = "▶"; }
+    }
+  }
+
+  function playDemoMotion(card, manual = false) {
+    if (!manual && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const video = $(".starter-motion", card);
+    if (!video) return;
+    ensureVideoSource(video);
+    card.classList.add("is-playing");
+    video.play().catch(() => card.classList.remove("is-playing"));
+  }
+
+  function toggleDemoMotion(card) {
+    if (card.classList.contains("is-pinned")) { stopDemoMotion(card, true); return; }
+    $$(".example-card.is-pinned").forEach((candidate) => stopDemoMotion(candidate, true));
+    card.classList.add("is-pinned");
+    const button = $("[data-demo-play]", card);
+    if (button) { button.setAttribute("aria-pressed", "true"); $("span", button).textContent = "Ⅱ"; }
+    playDemoMotion(card, true);
+  }
+
+  function starterPrompt(item) {
+    const format = item.dimensions?.height > item.dimensions?.width ? "portrait" : "landscape";
+    return `Create a ${item.duration}-second ${format} HyperFrames video for [SUBJECT] using the “${item.title}” official starter. Keep the ${item.description.toLowerCase()} direction, replace all example copy and media, adapt the visual hierarchy to [AUDIENCE], use deterministic seek-safe animation, and run npm run check before previewing.`;
+  }
+
   function renderExamples() {
-    $("#examples-grid").innerHTML = data.examples.map((item) => `<article class="example-card">
-      <img src="${esc(item.preview)}" alt="Contact sheet for ${esc(item.title)} starter example" loading="lazy" />
+    $("#examples-grid").innerHTML = data.examples.map((item) => `<article class="example-card demo-card has-motion">
+      <div class="example-visual">
+        <img src="${esc(item.preview)}" alt="Contact sheet for ${esc(item.title)} starter example" loading="lazy" />
+        <video class="starter-motion" muted loop playsinline preload="none" poster="${esc(item.preview)}" data-src="assets/examples/${esc(item.name)}.mp4" aria-label="Official ${esc(item.title)} starter render"></video>
+        <span class="motion-badge"><i></i> Official rendered demo</span>
+        <button class="community-play demo-play" type="button" data-demo-play aria-label="Play ${esc(item.title)} demo" aria-pressed="false"><span>▶</span></button>
+      </div>
       <div class="example-copy">
         <div><h3>${esc(item.title)}</h3><p>${esc(item.description)} · ${esc(fmtDimensions(item.dimensions))} · ${esc(item.duration)}s</p></div>
-        <button class="copy-command" type="button" data-copy="${esc(item.command)}">Copy init command</button>
+        <div class="reuse-actions">
+          <button class="copy-command" type="button" data-copy="${esc(item.command)}">Copy init command</button>
+          <button class="copy-prompt" type="button" data-copy="${esc(starterPrompt(item))}">Copy creation prompt</button>
+          <a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a>
+        </div>
       </div>
     </article>`).join("");
   }
@@ -204,35 +277,53 @@
     return `<div class="visual"><img src="${esc(item.preview)}" alt="Preview of ${esc(item.title)}" loading="lazy" />${motion}<a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Open ${esc(item.title)} source</a></div>`;
   }
 
+  function communityPrompt(item, label) {
+    const behavior = item.description ? ` The reference behavior is: ${item.description}` : "";
+    return `Create an original HyperFrames ${label.toLowerCase()} inspired by “${item.title}” for [SUBJECT].${behavior} Replace all example content and branding, preserve the central motion idea, keep every animation deterministic and seek-safe, and run npm run check before previewing.`;
+  }
+
+  function promptAction(item, label) {
+    return `<button class="copy-prompt" type="button" data-copy="${esc(communityPrompt(item, label))}">Copy reuse prompt</button>`;
+  }
+
   function motionCard(item) {
     return `<article class="community-card${item.video ? " has-motion" : ""}">
       ${communityVisual(item)}
-      <div class="copy"><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p><div class="card-footer"><span>${esc(item.nativeTitle)}</span><span>${esc(item.duration)}s</span></div></div>
+      <div class="copy"><h4>${esc(item.title)}</h4><p>${esc(item.description)}</p>${promptAction(item, "motion template")}<div class="card-footer"><span>${esc(item.nativeTitle)}</span><span>${esc(item.duration)}s</span></div></div>
     </article>`;
   }
 
   function simpleCommunityCard(item, label) {
     return `<article class="community-card${item.video ? " has-motion" : ""}">
       ${communityVisual(item)}
-      <div class="copy"><h4>${esc(item.title)}</h4><p>${esc(item.description || label)}</p><div class="card-footer"><span>${esc(item.type || item.category || label)}</span><span>GitHub ↗</span></div></div>
+      <div class="copy"><h4>${esc(item.title)}</h4><p>${esc(item.description || label)}</p>${promptAction(item, label)}<div class="card-footer"><span>${esc(item.type || item.category || label)}</span><span>GitHub ↗</span></div></div>
     </article>`;
   }
 
   function renderCommunity() {
-    const repos = [
-      ["Official launches", `${data.launchProjects.length} production projects`, "No license detected", "https://github.com/heygen-com/hyperframes-launches"],
-      ["Student Kit", `${data.studentProjects.length} finished projects`, "MIT code / brand caveat", "https://github.com/nateherkai/hyperframes-student-kit"],
-      ["Motion Library", `${data.motionLibrary.length} reusable templates`, "No license detected", "https://github.com/nutllwhy/hyperframes-motion-library"],
-      ["Educational Catalog", `${data.education.length} V4 templates`, "MIT", "https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog"],
-      ["Motion Prompt Bank", `${data.promptBank.length} visual recipes`, "CC BY-NC-SA 4.0", "https://github.com/cindyxu1030/xiaolan-prompt-bank"],
-      ["YUV.AI Effects", `${data.effects.ids.length} live effect IDs`, "MIT stated on page", "https://github.com/hoodini/effects-yuv-ai"],
-    ];
-    $("#repo-ledger").innerHTML = repos.map((repo, index) => `<article class="repo-card"><span class="repo-index">0${index + 1}</span><h3>${esc(repo[0])}</h3><p>${esc(repo[1])}</p><span class="license-chip">${esc(repo[2])}</span><a href="${esc(repo[3])}" target="_blank" rel="noreferrer">Inspect repository ↗</a></article>`).join("");
+    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p><span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></article>`).join("");
+    const projectCard = (name, type) => {
+      const title = humanize(name);
+      const launch = type === "launch";
+      const sourceUrl = launch
+        ? `https://github.com/heygen-com/hyperframes-launches/tree/main/${name}`
+        : `https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/${name}`;
+      const prompt = launch
+        ? `Study the “${title}” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, use deterministic seek-safe animation, and run npm run check.`
+        : `Use the “${title}” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.`;
+      return `<article class="project-reference-card"><span>${launch ? "Launch reference" : "Learning reference"}</span><h5>${esc(title)}</h5><div><button type="button" data-copy="${esc(prompt)}">Copy prompt</button><a href="${esc(sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></article>`;
+    };
+    $("#launch-project-grid").innerHTML = data.launchProjects.map((name) => projectCard(name, "launch")).join("");
+    $("#student-project-grid").innerHTML = data.studentProjects.map((name) => projectCard(name, "student")).join("");
     $("#motion-grid").innerHTML = data.motionLibrary.map(motionCard).join("");
     $("#education-grid").innerHTML = data.education.map((item) => simpleCommunityCard(item, "Educational template")).join("");
     $("#prompt-grid").innerHTML = data.promptBank.map((item) => simpleCommunityCard(item, "Prompt recipe")).join("");
     $("#effects-count").textContent = data.effects.ids.length;
     $("#effects-groups").innerHTML = Object.entries(data.effects.grouped).map(([group, ids]) => `<span>${esc(group)} · ${ids.length}</span>`).join("");
+    $("#effects-prompt-grid").innerHTML = data.effects.ids.map((id) => {
+      const prompt = `Apply the YUV.AI effect ID “${id}” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.`;
+      return `<button type="button" data-copy="${esc(prompt)}"><code>${esc(id)}</code><span>Copy prompt</span></button>`;
+    }).join("");
   }
 
   function bindEvents() {
@@ -257,6 +348,13 @@
       renderOfficial();
     });
     document.addEventListener("click", (event) => {
+      const demoPlay = event.target.closest("[data-demo-play]");
+      if (demoPlay) {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleDemoMotion(demoPlay.closest(".example-card"));
+        return;
+      }
       const communityPlay = event.target.closest("[data-community-play]");
       if (communityPlay) {
         event.preventDefault();
@@ -267,7 +365,11 @@
       const openButton = event.target.closest("[data-open]");
       if (openButton) openDetails(openButton.dataset.open);
       const copyButton = event.target.closest("[data-copy]");
-      if (copyButton) copy(copyButton.dataset.copy);
+      if (copyButton) {
+        event.preventDefault();
+        event.stopPropagation();
+        copy(copyButton.dataset.copy, copyButton);
+      }
     });
     $(".dialog-close").addEventListener("click", () => $("#detail-dialog").close());
     $("#detail-dialog").addEventListener("click", (event) => {
@@ -318,6 +420,22 @@
     $("#official-grid").addEventListener("focusout", (event) => {
       const card = event.target.closest(".asset-card.has-motion");
       if (card && !card.contains(event.relatedTarget)) stopOfficialMotion(card);
+    });
+    $("#examples-grid").addEventListener("mouseover", (event) => {
+      const card = event.target.closest(".example-card.has-motion");
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) playDemoMotion(card);
+    });
+    $("#examples-grid").addEventListener("mouseout", (event) => {
+      const card = event.target.closest(".example-card.has-motion");
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) stopDemoMotion(card);
+    });
+    $("#examples-grid").addEventListener("focusin", (event) => {
+      const card = event.target.closest(".example-card.has-motion");
+      if (card && !card.classList.contains("is-pinned")) playDemoMotion(card);
+    });
+    $("#examples-grid").addEventListener("focusout", (event) => {
+      const card = event.target.closest(".example-card.has-motion");
+      if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) stopDemoMotion(card);
     });
   }
 

@@ -27,8 +27,8 @@ Visual and machine-readable catalog of official HyperFrames registry assets, bun
 
 | Metric | Count |
 | --- | ---: |
-| Items | 363 |
-| Motion Previews | 245 |
+| Items | 403 |
+| Motion Previews | 253 |
 | Official Blocks | 113 |
 | Official Components | 25 |
 | Starter Examples | 8 |
@@ -37,6 +37,8 @@ Visual and machine-readable catalog of official HyperFrames registry assets, bun
 | Educational Templates | 31 |
 | Prompt Recipes | 57 |
 | Effect Ids | 90 |
+| Production Projects | 28 |
+| Ecosystem Sources | 12 |
 
 > Reuse rights vary by collection. Review the source repository and license field before copying an asset into production.
 
@@ -2216,7 +2218,9 @@ Cream aesthetic with grain texture
 - Duration: 10s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/warm-grain.jpg)
+- Motion: [play preview](/assets/examples/warm-grain.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/warm-grain)
+- Reuse prompt: Create a HyperFrames project from the “Warm Grain” starter for [SUBJECT]. Keep its cream aesthetic with grain texture direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### Play Mode
 
@@ -2229,7 +2233,9 @@ Playful elastic animations
 - Duration: 10s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/play-mode.jpg)
+- Motion: [play preview](/assets/examples/play-mode.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/play-mode)
+- Reuse prompt: Create a HyperFrames project from the “Play Mode” starter for [SUBJECT]. Keep its playful elastic animations direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### Swiss Grid
 
@@ -2242,7 +2248,9 @@ Structured grid layout
 - Duration: 10s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/swiss-grid.jpg)
+- Motion: [play preview](/assets/examples/swiss-grid.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/swiss-grid)
+- Reuse prompt: Create a HyperFrames project from the “Swiss Grid” starter for [SUBJECT]. Keep its structured grid layout direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### Vignelli
 
@@ -2255,7 +2263,9 @@ Bold typography with red accents
 - Duration: 10s
 - Canvas: 1080×1920
 - Poster: [preview](/assets/examples/vignelli.jpg)
+- Motion: [play preview](/assets/examples/vignelli.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/vignelli)
+- Reuse prompt: Create a HyperFrames project from the “Vignelli” starter for [SUBJECT]. Keep its bold typography with red accents direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### Decision Tree
 
@@ -2268,7 +2278,9 @@ Animated flowchart with branching paths
 - Duration: 15s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/decision-tree.jpg)
+- Motion: [play preview](/assets/examples/decision-tree.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/decision-tree)
+- Reuse prompt: Create a HyperFrames project from the “Decision Tree” starter for [SUBJECT]. Keep its animated flowchart with branching paths direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### Kinetic Type
 
@@ -2281,7 +2293,9 @@ Bold kinetic typography promo
 - Duration: 15s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/kinetic-type.jpg)
+- Motion: [play preview](/assets/examples/kinetic-type.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/kinetic-type)
+- Reuse prompt: Create a HyperFrames project from the “Kinetic Type” starter for [SUBJECT]. Keep its bold kinetic typography promo direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### Product Promo
 
@@ -2294,7 +2308,9 @@ Multi-scene product showcase with SVG assets
 - Duration: 20s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/product-promo.jpg)
+- Motion: [play preview](/assets/examples/product-promo.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/product-promo)
+- Reuse prompt: Create a HyperFrames project from the “Product Promo” starter for [SUBJECT]. Keep its multi-scene product showcase with svg assets direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ### NYT Graph
 
@@ -2307,7 +2323,9 @@ Animated data chart in print editorial style
 - Duration: 15s
 - Canvas: 1920×1080
 - Poster: [preview](/assets/examples/nyt-graph.jpg)
+- Motion: [play preview](/assets/examples/nyt-graph.mp4)
 - Source: [repository or live catalog](https://github.com/heygen-com/hyperframes/tree/main/registry/examples/nyt-graph)
+- Reuse prompt: Create a HyperFrames project from the “NYT Graph” starter for [SUBJECT]. Keep its animated data chart in print editorial style direction, replace all example copy and media, tailor the pacing to [DURATION], and run npm run check before previewing.
 
 ## Bundled Sound Effects
 
@@ -2557,6 +2575,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/bar-chart-grow.jpg)
 - Motion: [play preview](/assets/community/motion-library/bar-chart-grow.mp4)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/bar-chart-grow)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Bar Chart Grow” for [SUBJECT]. The reference behavior is: 3–7 根垂直柱形从底部弹性增长，带数值标签与网格线，适合业绩对比、多维度数据分布。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Number Counter
 
@@ -2570,6 +2589,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/number-counter.jpg)
 - Motion: [play preview](/assets/community/motion-library/number-counter.mp4)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/number-counter)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Number Counter” for [SUBJECT]. The reference behavior is: 巨型数字从 0 滚动到目标值，可选环形进度条，适合里程碑、KPI、累计数据展示。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Line Chart Draw
 
@@ -2583,6 +2603,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/line-chart-draw.jpg)
 - Motion: [play preview](/assets/community/motion-library/line-chart-draw.mp4)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/line-chart-draw)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Line Chart Draw” for [SUBJECT]. The reference behavior is: 折线从左侧逐段绘制到右侧，数据点依次弹出，下方填充区域晕染展开，适合时间序列趋势。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Metric Pulse
 
@@ -2596,6 +2617,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/metric-pulse.jpg)
 - Motion: [play preview](/assets/community/motion-library/metric-pulse.mp4)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/metric-pulse)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Metric Pulse” for [SUBJECT]. The reference behavior is: 适合增长数据、里程碑、成绩与单项 KPI 的横屏数据动效。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Big Number Card
 
@@ -2609,6 +2631,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/big-number-card.jpg)
 - Motion: [play preview](/assets/community/motion-library/big-number-card.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/big-number-card)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Big Number Card” for [SUBJECT]. The reference behavior is: 用一个巨型数字和一句解释承接核心结论，适合知识视频里的效率、成本、提升幅度表达。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Before After Stat
 
@@ -2622,6 +2645,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/before-after-stat.jpg)
 - Motion: [play preview](/assets/community/motion-library/before-after-stat.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/before-after-stat)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Before After Stat” for [SUBJECT]. The reference behavior is: 把过去与现在、旧方法与新方法的关键数字做成强对比，适合讲工具提效和流程改造。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Horizontal Bar Compare
 
@@ -2635,6 +2659,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/horizontal-bar-compare.jpg)
 - Motion: [play preview](/assets/community/motion-library/horizontal-bar-compare.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/horizontal-bar-compare)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Horizontal Bar Compare” for [SUBJECT]. The reference behavior is: 两组指标横向条形展开，适合传统方法 vs 新方法、两个工具或两个对象的快速比较。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Top Rank List
 
@@ -2648,6 +2673,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/top-rank-list.jpg)
 - Motion: [play preview](/assets/community/motion-library/top-rank-list.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/top-rank-list)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Top Rank List” for [SUBJECT]. The reference behavior is: 三条排名逐条弹出，适合工具推荐、影响因素排序、原因权重和 Top 3/Top 5 类内容。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Turning Point Line
 
@@ -2661,6 +2687,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/turning-point-line.jpg)
 - Motion: [play preview](/assets/community/motion-library/turning-point-line.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/turning-point-line)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Turning Point Line” for [SUBJECT]. The reference behavior is: 趋势线绘制后点亮关键拐点，适合讲增长变化、版本演进、方法生效的关键时刻。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Source Citation Card
 
@@ -2674,6 +2701,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/source-citation-card.jpg)
 - Motion: [play preview](/assets/community/motion-library/source-citation-card.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/source-citation-card)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Source Citation Card” for [SUBJECT]. The reference behavior is: 下三分之一引用卡展示来源、日期、核心数字和统计口径，适合给知识视频增加可信度。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Stat Duel
 
@@ -2687,6 +2715,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/stat-duel.jpg)
 - Motion: [play preview](/assets/community/motion-library/stat-duel.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/stat-duel)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Stat Duel” for [SUBJECT]. The reference behavior is: 两组明确数据的横向对比，可透明叠加在实拍画面底部。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Status Split
 
@@ -2700,6 +2729,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/status-split.jpg)
 - Motion: [play preview](/assets/community/motion-library/status-split.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/status-split)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Status Split” for [SUBJECT]. The reference behavior is: 把常规与异常、过去与现在等两种状态做成章节式对照。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Number Impact
 
@@ -2713,6 +2743,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/number-impact.jpg)
 - Motion: [play preview](/assets/community/motion-library/number-impact.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/number-impact)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Number Impact” for [SUBJECT]. The reference behavior is: 巨型关键词、单项百分比与同值刻度组成的冲击型叠加动效。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Concept Spotlight
 
@@ -2726,6 +2757,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/concept-spotlight.jpg)
 - Motion: [play preview](/assets/community/motion-library/concept-spotlight.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/concept-spotlight)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Concept Spotlight” for [SUBJECT]. The reference behavior is: 透明玻璃卡片聚焦一个概念名、解释句和补充提示，适合知识视频里的术语解释、方法论定义。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Three Step Flow
 
@@ -2739,6 +2771,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/three-step-flow.jpg)
 - Motion: [play preview](/assets/community/motion-library/three-step-flow.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/three-step-flow)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Three Step Flow” for [SUBJECT]. The reference behavior is: 三个步骤卡片与连接线依次生长，适合 SOP、教程步骤、知识框架的口播叠加。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Myth Fact Swap
 
@@ -2752,6 +2785,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/myth-fact-swap.jpg)
 - Motion: [play preview](/assets/community/motion-library/myth-fact-swap.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/myth-fact-swap)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Myth Fact Swap” for [SUBJECT]. The reference behavior is: 把“常见误区”划掉并切换到“真实情况”，适合观点纠偏、认知反转、知识澄清。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Key Point Marker
 
@@ -2765,6 +2799,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/key-point-marker.jpg)
 - Motion: [play preview](/assets/community/motion-library/key-point-marker.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/key-point-marker)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Key Point Marker” for [SUBJECT]. The reference behavior is: 下三分之一的重点句标注动效，带角标和扫描下划线，适合金句、结论和操作提醒。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Checklist Pop
 
@@ -2778,6 +2813,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/checklist-pop.jpg)
 - Motion: [play preview](/assets/community/motion-library/checklist-pop.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/checklist-pop)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Checklist Pop” for [SUBJECT]. The reference behavior is: 三条检查项逐条弹出并完成勾选，适合总结步骤、注意事项、行动清单。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Timeline Scan
 
@@ -2791,6 +2827,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/timeline-scan.jpg)
 - Motion: [play preview](/assets/community/motion-library/timeline-scan.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/timeline-scan)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Timeline Scan” for [SUBJECT]. The reference behavior is: 三个时间节点沿路径依次点亮，适合讲版本变化、阶段推进、历史演变。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Cause Chain
 
@@ -2804,6 +2841,7 @@ License signal: **No license detected** · 20 entries
 - Poster: [preview](/assets/community/motion-library/cause-chain.jpg)
 - Motion: [play preview](/assets/community/motion-library/cause-chain.webm)
 - Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library/tree/main/templates/cause-chain)
+- Reuse prompt: Create a reusable motion-graphics scene inspired by “Cause Chain” for [SUBJECT]. The reference behavior is: 原因、机制、结果三段式链路，适合解释为什么、怎么发生、带来什么结果。 Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ## Hyperslides Educational Catalog
 
@@ -2820,6 +2858,7 @@ Cycling two-column layout. Each cycle reveals a paired achievement (left, green)
 - Poster: [preview](/assets/community/education/01-achievements-challenges.jpg)
 - Motion: [play preview](/assets/community/education/01-achievements-challenges.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/01-achievements-challenges)
+- Reuse prompt: Create an educational scene inspired by “Achievements Challenges” for [SUBJECT]. The reference behavior is: Cycling two-column layout. Each cycle reveals a paired achievement (left, green) and challenge (right, red). Progress dots indicate current position. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Circle Lift
 
@@ -2832,6 +2871,7 @@ Central letter circle that swaps letters as content cycles through steps. Text p
 - Poster: [preview](/assets/community/education/03-circle-lift.jpg)
 - Motion: [play preview](/assets/community/education/03-circle-lift.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/03-circle-lift)
+- Reuse prompt: Create an educational scene inspired by “Circle Lift” for [SUBJECT]. The reference behavior is: Central letter circle that swaps letters as content cycles through steps. Text panels alternate left/right. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Code Of Ethics
 
@@ -2844,6 +2884,7 @@ Central letter circle that swaps letters as content cycles through steps. Text p
 - Poster: [preview](/assets/community/education/04-code-of-ethics.jpg)
 - Motion: [play preview](/assets/community/education/04-code-of-ethics.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/04-code-of-ethics)
+- Reuse prompt: Create an educational scene inspired by “Code Of Ethics” for [SUBJECT]. The reference behavior is: **Pattern:** Horizontal tab bar with sliding highlight — sequential topic reveal Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Contingency Plan
 
@@ -2856,6 +2897,7 @@ Central letter circle that swaps letters as content cycles through steps. Text p
 - Poster: [preview](/assets/community/education/05-contingency-plan.jpg)
 - Motion: [play preview](/assets/community/education/05-contingency-plan.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/05-contingency-plan)
+- Reuse prompt: Create an educational scene inspired by “Contingency Plan” for [SUBJECT]. The reference behavior is: **Pattern:** Vertical node flow (left) + detail panel (right) Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Contrasting Grid
 
@@ -2868,6 +2910,7 @@ Responsive grid of cells. Each cell animates from showing a large number to reve
 - Poster: [preview](/assets/community/education/06-contrasting-grid.jpg)
 - Motion: [play preview](/assets/community/education/06-contrasting-grid.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/06-contrasting-grid)
+- Reuse prompt: Create an educational scene inspired by “Contrasting Grid” for [SUBJECT]. The reference behavior is: Responsive grid of cells. Each cell animates from showing a large number to revealing its heading and body text. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Curved Timeline
 
@@ -2880,6 +2923,7 @@ Horizontal timeline with milestone dots. Each milestone highlights in turn, cycl
 - Poster: [preview](/assets/community/education/07-curved-timeline.jpg)
 - Motion: [play preview](/assets/community/education/07-curved-timeline.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/07-curved-timeline)
+- Reuse prompt: Create an educational scene inspired by “Curved Timeline” for [SUBJECT]. The reference behavior is: Horizontal timeline with milestone dots. Each milestone highlights in turn, cycling detail panels on the right. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Executive Summary
 
@@ -2892,6 +2936,7 @@ Cards layout. Each card expands in turn to show detail text. Non-active cards sh
 - Poster: [preview](/assets/community/education/08-executive-summary.jpg)
 - Motion: [play preview](/assets/community/education/08-executive-summary.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/08-executive-summary)
+- Reuse prompt: Create an educational scene inspired by “Executive Summary” for [SUBJECT]. The reference behavior is: Cards layout. Each card expands in turn to show detail text. Non-active cards show icon + label only. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Faqs
 
@@ -2904,6 +2949,7 @@ Left sidebar lists questions cycling through active states. Right panel shows th
 - Poster: [preview](/assets/community/education/09-faqs.jpg)
 - Motion: [play preview](/assets/community/education/09-faqs.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/09-faqs)
+- Reuse prompt: Create an educational scene inspired by “Faqs” for [SUBJECT]. The reference behavior is: Left sidebar lists questions cycling through active states. Right panel shows the corresponding answer. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Four Ways Skills
 
@@ -2916,6 +2962,7 @@ Left sidebar shows numbered item badges cycling through active states. Right pan
 - Poster: [preview](/assets/community/education/10-four-ways-skills.jpg)
 - Motion: [play preview](/assets/community/education/10-four-ways-skills.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/10-four-ways-skills)
+- Reuse prompt: Create an educational scene inspired by “Four Ways Skills” for [SUBJECT]. The reference behavior is: Left sidebar shows numbered item badges cycling through active states. Right panel shows corresponding detail content. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Freelancer Tips
 
@@ -2928,6 +2975,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 - Poster: [preview](/assets/community/education/11-freelancer-tips.jpg)
 - Motion: [play preview](/assets/community/education/11-freelancer-tips.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/11-freelancer-tips)
+- Reuse prompt: Create an educational scene inspired by “Freelancer Tips” for [SUBJECT]. The reference behavior is: Card with cycling tips. Sidebar dots indicate progress through the tip list. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Gap Analysis
 
@@ -2940,6 +2988,7 @@ Animated bar chart showing current vs target scores across multiple performance 
 - Poster: [preview](/assets/community/education/12-gap-analysis.jpg)
 - Motion: [play preview](/assets/community/education/12-gap-analysis.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/12-gap-analysis)
+- Reuse prompt: Create an educational scene inspired by “Gap Analysis” for [SUBJECT]. The reference behavior is: Animated bar chart showing current vs target scores across multiple performance dimensions. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Johari Window
 
@@ -2952,6 +3001,7 @@ Animated bar chart showing current vs target scores across multiple performance 
 - Poster: [preview](/assets/community/education/13-johari-window.jpg)
 - Motion: [play preview](/assets/community/education/13-johari-window.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/13-johari-window)
+- Reuse prompt: Create an educational scene inspired by “Johari Window” for [SUBJECT]. The reference behavior is: 2×2 grid of the four Johari Window quadrants. Each quadrant highlights in sequence with its detail panel. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Medical Tabs
 
@@ -2964,6 +3014,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 - Poster: [preview](/assets/community/education/14-medical-tabs.jpg)
 - Motion: [play preview](/assets/community/education/14-medical-tabs.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/14-medical-tabs)
+- Reuse prompt: Create an educational scene inspired by “Medical Tabs” for [SUBJECT]. The reference behavior is: Tabbed layout. Tab buttons cycle through active states; content area shows matching panel. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Process Flow
 
@@ -2976,6 +3027,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 - Poster: [preview](/assets/community/education/15-process-flow.jpg)
 - Motion: [play preview](/assets/community/education/15-process-flow.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/15-process-flow)
+- Reuse prompt: Create an educational scene inspired by “Process Flow” for [SUBJECT]. The reference behavior is: **Pattern:** Numbered step track with sequential panel reveal Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Terms Definitions
 
@@ -2988,6 +3040,7 @@ Icon sidebar with cycling definitions. Active icon pulses with accent colour; de
 - Poster: [preview](/assets/community/education/16-terms-definitions.jpg)
 - Motion: [play preview](/assets/community/education/16-terms-definitions.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/16-terms-definitions)
+- Reuse prompt: Create an educational scene inspired by “Terms Definitions” for [SUBJECT]. The reference behavior is: Icon sidebar with cycling definitions. Active icon pulses with accent colour; definition panel swaps on right. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Transformation Map
 
@@ -3000,6 +3053,7 @@ Road SVG with milestone markers. Active milestone highlights in accent colour wi
 - Poster: [preview](/assets/community/education/17-transformation-map.jpg)
 - Motion: [play preview](/assets/community/education/17-transformation-map.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/17-transformation-map)
+- Reuse prompt: Create an educational scene inspired by “Transformation Map” for [SUBJECT]. The reference behavior is: Road SVG with milestone markers. Active milestone highlights in accent colour with a detail panel. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Trial Flow
 
@@ -3012,6 +3066,7 @@ Step list on left with numbered badges; detail card on right cycles through step
 - Poster: [preview](/assets/community/education/18-trial-flow.jpg)
 - Motion: [play preview](/assets/community/education/18-trial-flow.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/18-trial-flow)
+- Reuse prompt: Create an educational scene inspired by “Trial Flow” for [SUBJECT]. The reference behavior is: Step list on left with numbered badges; detail card on right cycles through step content. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Tuckman Model
 
@@ -3024,6 +3079,7 @@ Animated chart with stage dots that highlight as content cycles through Tuckman'
 - Poster: [preview](/assets/community/education/19-tuckman-model.jpg)
 - Motion: [play preview](/assets/community/education/19-tuckman-model.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/19-tuckman-model)
+- Reuse prompt: Create an educational scene inspired by “Tuckman Model” for [SUBJECT]. The reference behavior is: Animated chart with stage dots that highlight as content cycles through Tuckman's four team development stages. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Value Innovation
 
@@ -3036,6 +3092,7 @@ Two-column layout presenting Blue Ocean Strategy's eliminate/reduce vs raise/cre
 - Poster: [preview](/assets/community/education/20-value-innovation.jpg)
 - Motion: [play preview](/assets/community/education/20-value-innovation.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/20-value-innovation)
+- Reuse prompt: Create an educational scene inspired by “Value Innovation” for [SUBJECT]. The reference behavior is: Two-column layout presenting Blue Ocean Strategy's eliminate/reduce vs raise/create value curve actions. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Contrasting Grid Ripple
 
@@ -3048,6 +3105,7 @@ Responsive grid of cells. Each cell animates from showing a large number to reve
 - Poster: [preview](/assets/community/education/contrasting-grid-ripple.jpg)
 - Motion: [play preview](/assets/community/education/contrasting-grid-ripple.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/contrasting-grid-ripple)
+- Reuse prompt: Create an educational scene inspired by “Contrasting Grid Ripple” for [SUBJECT]. The reference behavior is: Responsive grid of cells. Each cell animates from showing a large number to revealing its heading and body text. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Executive Summary Signal Board Launchfix
 
@@ -3060,6 +3118,7 @@ Cards layout. Each card expands in turn to show detail text. Non-active cards sh
 - Poster: [preview](/assets/community/education/executive-summary-signal-board-launchfix.jpg)
 - Motion: [play preview](/assets/community/education/executive-summary-signal-board-launchfix.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/executive-summary-signal-board-launchfix)
+- Reuse prompt: Create an educational scene inspired by “Executive Summary Signal Board Launchfix” for [SUBJECT]. The reference behavior is: Cards layout. Each card expands in turn to show detail text. Non-active cards show icon + label only. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Faqs Light Leak
 
@@ -3072,6 +3131,7 @@ Left sidebar lists questions cycling through active states. Right panel shows th
 - Poster: [preview](/assets/community/education/faqs-light-leak.jpg)
 - Motion: [play preview](/assets/community/education/faqs-light-leak.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/faqs-light-leak)
+- Reuse prompt: Create an educational scene inspired by “Faqs Light Leak” for [SUBJECT]. The reference behavior is: Left sidebar lists questions cycling through active states. Right panel shows the corresponding answer. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Four Ways Skills Contingency Style
 
@@ -3084,6 +3144,7 @@ Left sidebar shows numbered item badges cycling through active states. Right pan
 - Poster: [preview](/assets/community/education/four-ways-skills-contingency-style.jpg)
 - Motion: [play preview](/assets/community/education/four-ways-skills-contingency-style.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/four-ways-skills-contingency-style)
+- Reuse prompt: Create an educational scene inspired by “Four Ways Skills Contingency Style” for [SUBJECT]. The reference behavior is: Left sidebar shows numbered item badges cycling through active states. Right panel shows corresponding detail content. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Freelancer Tips Chromatic Radial
 
@@ -3096,6 +3157,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 - Poster: [preview](/assets/community/education/freelancer-tips-chromatic-radial.jpg)
 - Motion: [play preview](/assets/community/education/freelancer-tips-chromatic-radial.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/freelancer-tips-chromatic-radial)
+- Reuse prompt: Create an educational scene inspired by “Freelancer Tips Chromatic Radial” for [SUBJECT]. The reference behavior is: Card with cycling tips. Sidebar dots indicate progress through the tip list. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Freelancer Tips Claude Editorial
 
@@ -3108,6 +3170,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 - Poster: [preview](/assets/community/education/freelancer-tips-claude-editorial.jpg)
 - Motion: [play preview](/assets/community/education/freelancer-tips-claude-editorial.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/freelancer-tips-claude-editorial)
+- Reuse prompt: Create an educational scene inspired by “Freelancer Tips Claude Editorial” for [SUBJECT]. The reference behavior is: Card with cycling tips. Sidebar dots indicate progress through the tip list. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Johari Window Safex Cockpit
 
@@ -3120,6 +3183,7 @@ Card with cycling tips. Sidebar dots indicate progress through the tip list.
 - Poster: [preview](/assets/community/education/johari-window-safex-cockpit.jpg)
 - Motion: [play preview](/assets/community/education/johari-window-safex-cockpit.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/johari-window-safex-cockpit)
+- Reuse prompt: Create an educational scene inspired by “Johari Window Safex Cockpit” for [SUBJECT]. The reference behavior is: 2×2 grid of the four Johari Window quadrants. Each quadrant highlights in sequence with its detail panel. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Medical Tabs Sdf Iris
 
@@ -3132,6 +3196,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 - Poster: [preview](/assets/community/education/medical-tabs-sdf-iris.jpg)
 - Motion: [play preview](/assets/community/education/medical-tabs-sdf-iris.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/medical-tabs-sdf-iris)
+- Reuse prompt: Create an educational scene inspired by “Medical Tabs Sdf Iris” for [SUBJECT]. The reference behavior is: Tabbed layout. Tab buttons cycle through active states; content area shows matching panel. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Process Flow Bounce Wow
 
@@ -3144,6 +3209,7 @@ Tabbed layout. Tab buttons cycle through active states; content area shows match
 - Poster: [preview](/assets/community/education/process-flow-bounce-wow.jpg)
 - Motion: [play preview](/assets/community/education/process-flow-bounce-wow.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/process-flow-bounce-wow)
+- Reuse prompt: Create an educational scene inspired by “Process Flow Bounce Wow” for [SUBJECT]. The reference behavior is: **Pattern:** Numbered step track with sequential panel reveal Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Terms Definitions Edu Whip
 
@@ -3156,6 +3222,7 @@ Icon sidebar with cycling definitions. Active icon pulses with accent colour; de
 - Poster: [preview](/assets/community/education/terms-definitions-edu-whip.jpg)
 - Motion: [play preview](/assets/community/education/terms-definitions-edu-whip.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/terms-definitions-edu-whip)
+- Reuse prompt: Create an educational scene inspired by “Terms Definitions Edu Whip” for [SUBJECT]. The reference behavior is: Icon sidebar with cycling definitions. Active icon pulses with accent colour; definition panel swaps on right. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Transformation Map Flight Mode
 
@@ -3168,6 +3235,7 @@ Road SVG with milestone markers. Active milestone highlights in accent colour wi
 - Poster: [preview](/assets/community/education/transformation-map-flight-mode.jpg)
 - Motion: [play preview](/assets/community/education/transformation-map-flight-mode.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/transformation-map-flight-mode)
+- Reuse prompt: Create an educational scene inspired by “Transformation Map Flight Mode” for [SUBJECT]. The reference behavior is: Road SVG with milestone markers. Active milestone highlights in accent colour with a detail panel. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Trial Flow Three D Reveal
 
@@ -3180,6 +3248,7 @@ Step list on left with numbered badges; detail card on right cycles through step
 - Poster: [preview](/assets/community/education/trial-flow-three-d-reveal.jpg)
 - Motion: [play preview](/assets/community/education/trial-flow-three-d-reveal.mp4)
 - Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog/tree/main/templates_10_26/trial-flow-three-d-reveal)
+- Reuse prompt: Create an educational scene inspired by “Trial Flow Three D Reveal” for [SUBJECT]. The reference behavior is: Step list on left with numbered badges; detail card on right cycles through step content. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ## Xiaolan Motion Prompt Bank
 
@@ -3196,6 +3265,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/3d-extrude-spin.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/3d-extrude-spin.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/07-3d-extrude-spin.md)
+- Reuse prompt: Create an original motion study inspired by “3d Extrude Spin” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Afterimage Echo Trail
 
@@ -3208,6 +3278,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/afterimage-echo-trail.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/afterimage-echo-trail.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/vfx/02-afterimage-echo-trail.md)
+- Reuse prompt: Create an original motion study inspired by “Afterimage Echo Trail” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Agent Task Stream
 
@@ -3220,6 +3291,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/agent-task-stream.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/agent-task-stream.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/04-agent-task-stream.md)
+- Reuse prompt: Create an original motion study inspired by “Agent Task Stream” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Ai Scorecard Panel
 
@@ -3232,6 +3304,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/ai-scorecard-panel.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/ai-scorecard-panel.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/03-ai-scorecard-panel.md)
+- Reuse prompt: Create an original motion study inspired by “Ai Scorecard Panel” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Audio Reactive Ripple
 
@@ -3244,6 +3317,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/audio-reactive-ripple.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/audio-reactive-ripple.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/14-audio-reactive-ripple.md)
+- Reuse prompt: Create an original motion study inspired by “Audio Reactive Ripple” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Aurora Glass Panels
 
@@ -3256,6 +3330,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/aurora-glass-panels.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/aurora-glass-panels.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/08-aurora-glass-panels.md)
+- Reuse prompt: Create an original motion study inspired by “Aurora Glass Panels” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Bar Chart Grow
 
@@ -3268,6 +3343,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/bar-chart-grow.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/bar-chart-grow.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/02-bar-chart-grow.md)
+- Reuse prompt: Create an original motion study inspired by “Bar Chart Grow” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Bar Chart Race
 
@@ -3280,6 +3356,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/bar-chart-race.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/bar-chart-race.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/06-bar-chart-race.md)
+- Reuse prompt: Create an original motion study inspired by “Bar Chart Race” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Before After Wipe
 
@@ -3292,6 +3369,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/before-after-wipe.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/before-after-wipe.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/03-before-after-wipe.md)
+- Reuse prompt: Create an original motion study inspired by “Before After Wipe” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Behind Subject Ghost
 
@@ -3304,6 +3382,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/behind-subject-ghost.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/behind-subject-ghost.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/03-behind-subject-ghost.md)
+- Reuse prompt: Create an original motion study inspired by “Behind Subject Ghost” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Cascade Path Text
 
@@ -3316,6 +3395,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/cascade-path-text.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/cascade-path-text.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/13-cascade-path-text.md)
+- Reuse prompt: Create an original motion study inspired by “Cascade Path Text” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Circle Swallow Takeover
 
@@ -3328,6 +3408,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/circle-swallow-takeover.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/circle-swallow-takeover.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/transitions/01-circle-swallow-takeover.md)
+- Reuse prompt: Create an original motion study inspired by “Circle Swallow Takeover” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Claw Grab Miss
 
@@ -3340,6 +3421,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/claw-grab-miss.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/claw-grab-miss.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/15-claw-grab-miss.md)
+- Reuse prompt: Create an original motion study inspired by “Claw Grab Miss” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Conveyor Stages
 
@@ -3352,6 +3434,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/conveyor-stages.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/conveyor-stages.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/14-conveyor-stages.md)
+- Reuse prompt: Create an original motion study inspired by “Conveyor Stages” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Countup Dashboard
 
@@ -3364,6 +3447,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/countup-dashboard.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/countup-dashboard.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/01-countup-dashboard.md)
+- Reuse prompt: Create an original motion study inspired by “Countup Dashboard” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Cta End Card
 
@@ -3376,6 +3460,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/cta-end-card.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/cta-end-card.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/04-cta-end-card.md)
+- Reuse prompt: Create an original motion study inspired by “Cta End Card” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Cursor Ui Performance
 
@@ -3388,6 +3473,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/cursor-ui-performance.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/cursor-ui-performance.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/13-cursor-ui-performance.md)
+- Reuse prompt: Create an original motion study inspired by “Cursor Ui Performance” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Donut Sweep
 
@@ -3400,6 +3486,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/donut-sweep.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/donut-sweep.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/04-donut-sweep.md)
+- Reuse prompt: Create an original motion study inspired by “Donut Sweep” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Drop Anything Stack
 
@@ -3412,6 +3499,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/drop-anything-stack.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/drop-anything-stack.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/07-drop-anything-stack.md)
+- Reuse prompt: Create an original motion study inspired by “Drop Anything Stack” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Exploded View
 
@@ -3424,6 +3512,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/exploded-view.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/exploded-view.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/05-exploded-view.md)
+- Reuse prompt: Create an original motion study inspired by “Exploded View” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Feature Callout Ad
 
@@ -3436,6 +3525,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/feature-callout-ad.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/feature-callout-ad.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/02-feature-callout-ad.md)
+- Reuse prompt: Create an original motion study inspired by “Feature Callout Ad” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Feature Orbit Logo
 
@@ -3448,6 +3538,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/feature-orbit-logo.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/feature-orbit-logo.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/06-feature-orbit-logo.md)
+- Reuse prompt: Create an original motion study inspired by “Feature Orbit Logo” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Frame Breakout
 
@@ -3460,6 +3551,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/frame-breakout.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/frame-breakout.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/12-frame-breakout.md)
+- Reuse prompt: Create an original motion study inspired by “Frame Breakout” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Hero Slam
 
@@ -3472,6 +3564,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/hero-slam.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/hero-slam.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/01-hero-slam.md)
+- Reuse prompt: Create an original motion study inspired by “Hero Slam” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Highlighter Pills
 
@@ -3484,6 +3577,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/highlighter-pills.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/highlighter-pills.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/07-highlighter-pills.md)
+- Reuse prompt: Create an original motion study inspired by “Highlighter Pills” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Impact Shockwave
 
@@ -3496,6 +3590,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/impact-shockwave.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/impact-shockwave.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/vfx/01-impact-shockwave.md)
+- Reuse prompt: Create an original motion study inspired by “Impact Shockwave” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Interlock Stack
 
@@ -3508,6 +3603,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/interlock-stack.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/interlock-stack.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/06-interlock-stack.md)
+- Reuse prompt: Create an original motion study inspired by “Interlock Stack” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Iris Porthole Reveal
 
@@ -3520,6 +3616,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/iris-porthole-reveal.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/iris-porthole-reveal.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/transitions/02-iris-porthole-reveal.md)
+- Reuse prompt: Create an original motion study inspired by “Iris Porthole Reveal” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Keyword Path Sting
 
@@ -3532,6 +3629,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/keyword-path-sting.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/keyword-path-sting.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/05-keyword-path-sting.md)
+- Reuse prompt: Create an original motion study inspired by “Keyword Path Sting” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Kinetic Wordmark Slam
 
@@ -3544,6 +3642,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/kinetic-wordmark-slam.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/kinetic-wordmark-slam.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/02-kinetic-wordmark-slam.md)
+- Reuse prompt: Create an original motion study inspired by “Kinetic Wordmark Slam” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Line Chart Draw
 
@@ -3556,6 +3655,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/line-chart-draw.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/line-chart-draw.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/03-line-chart-draw.md)
+- Reuse prompt: Create an original motion study inspired by “Line Chart Draw” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Liquid Fill Reveal
 
@@ -3568,6 +3668,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/liquid-fill-reveal.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/liquid-fill-reveal.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/06-liquid-fill-reveal.md)
+- Reuse prompt: Create an original motion study inspired by “Liquid Fill Reveal” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Liquid Metaball Morph
 
@@ -3580,6 +3681,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/liquid-metaball-morph.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/liquid-metaball-morph.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/04-liquid-metaball-morph.md)
+- Reuse prompt: Create an original motion study inspired by “Liquid Metaball Morph” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Morph Match Cut
 
@@ -3592,6 +3694,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/morph-match-cut.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/morph-match-cut.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/transitions/03-morph-match-cut.md)
+- Reuse prompt: Create an original motion study inspired by “Morph Match Cut” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Neon Flicker On
 
@@ -3604,6 +3707,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/neon-flicker-on.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/neon-flicker-on.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/08-neon-flicker-on.md)
+- Reuse prompt: Create an original motion study inspired by “Neon Flicker On” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Orb Equation Card
 
@@ -3616,6 +3720,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/orb-equation-card.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/orb-equation-card.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/09-orb-equation-card.md)
+- Reuse prompt: Create an original motion study inspired by “Orb Equation Card” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Particle Assembly
 
@@ -3628,6 +3733,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/particle-assembly.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/particle-assembly.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/05-particle-assembly.md)
+- Reuse prompt: Create an original motion study inspired by “Particle Assembly” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Phone Mockup Ad
 
@@ -3640,6 +3746,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/phone-mockup-ad.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/phone-mockup-ad.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/01-phone-mockup-ad.md)
+- Reuse prompt: Create an original motion study inspired by “Phone Mockup Ad” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Pictograph Isotype
 
@@ -3652,6 +3759,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/pictograph-isotype.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/pictograph-isotype.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/05-pictograph-isotype.md)
+- Reuse prompt: Create an original motion study inspired by “Pictograph Isotype” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Price Drop Stamp
 
@@ -3664,6 +3772,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/price-drop-stamp.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/price-drop-stamp.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/07-price-drop-stamp.md)
+- Reuse prompt: Create an original motion study inspired by “Price Drop Stamp” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Prompt Bar Hero
 
@@ -3676,6 +3785,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/prompt-bar-hero.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/prompt-bar-hero.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/01-prompt-bar-hero.md)
+- Reuse prompt: Create an original motion study inspired by “Prompt Bar Hero” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Rackfocus Blur
 
@@ -3688,6 +3798,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/rackfocus-blur.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/rackfocus-blur.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/12-rackfocus-blur.md)
+- Reuse prompt: Create an original motion study inspired by “Rackfocus Blur” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Review Social Proof
 
@@ -3700,6 +3811,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/review-social-proof.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/review-social-proof.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/product-ads/06-review-social-proof.md)
+- Reuse prompt: Create an original motion study inspired by “Review Social Proof” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Rgb Glitch Caption
 
@@ -3712,6 +3824,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/rgb-glitch-caption.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/rgb-glitch-caption.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/04-rgb-glitch-caption.md)
+- Reuse prompt: Create an original motion study inspired by “Rgb Glitch Caption” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Rgb Split Sting
 
@@ -3724,6 +3837,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/rgb-split-sting.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/rgb-split-sting.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/03-rgb-split-sting.md)
+- Reuse prompt: Create an original motion study inspired by “Rgb Split Sting” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Rune Sigil Circle
 
@@ -3736,6 +3850,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/rune-sigil-circle.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/rune-sigil-circle.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/vfx/03-rune-sigil-circle.md)
+- Reuse prompt: Create an original motion study inspired by “Rune Sigil Circle” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Scatter Fullbleed
 
@@ -3748,6 +3863,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/scatter-fullbleed.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/scatter-fullbleed.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/11-scatter-fullbleed.md)
+- Reuse prompt: Create an original motion study inspired by “Scatter Fullbleed” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Script Poster Stack
 
@@ -3760,6 +3876,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/script-poster-stack.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/script-poster-stack.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/05-script-poster-stack.md)
+- Reuse prompt: Create an original motion study inspired by “Script Poster Stack” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Split Edge Captions
 
@@ -3772,6 +3889,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/split-edge-captions.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/split-edge-captions.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/10-split-edge-captions.md)
+- Reuse prompt: Create an original motion study inspired by “Split Edge Captions” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Stroke Glow Reveal
 
@@ -3784,6 +3902,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/stroke-glow-reveal.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/stroke-glow-reveal.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/logo/01-stroke-glow-reveal.md)
+- Reuse prompt: Create an original motion study inspired by “Stroke Glow Reveal” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Text Behind Text
 
@@ -3796,6 +3915,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/text-behind-text.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/text-behind-text.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/09-text-behind-text.md)
+- Reuse prompt: Create an original motion study inspired by “Text Behind Text” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Timeline Milestones
 
@@ -3808,6 +3928,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/timeline-milestones.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/timeline-milestones.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/data/07-timeline-milestones.md)
+- Reuse prompt: Create an original motion study inspired by “Timeline Milestones” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Video Wall Mosaic
 
@@ -3820,6 +3941,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/video-wall-mosaic.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/video-wall-mosaic.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/02-video-wall-mosaic.md)
+- Reuse prompt: Create an original motion study inspired by “Video Wall Mosaic” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Word Halo
 
@@ -3832,6 +3954,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/word-halo.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/word-halo.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/10-word-halo.md)
+- Reuse prompt: Create an original motion study inspired by “Word Halo” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Word Pop Karaoke
 
@@ -3844,6 +3967,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/word-pop-karaoke.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/word-pop-karaoke.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/02-word-pop-karaoke.md)
+- Reuse prompt: Create an original motion study inspired by “Word Pop Karaoke” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Wordmark Morph
 
@@ -3856,6 +3980,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/wordmark-morph.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/wordmark-morph.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/trailer/11-wordmark-morph.md)
+- Reuse prompt: Create an original motion study inspired by “Wordmark Morph” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ### Zpunch Camera Fly
 
@@ -3868,6 +3993,7 @@ No description supplied.
 - Poster: [preview](/assets/community/prompt-bank/zpunch-camera-fly.jpg)
 - Motion: [play preview](/assets/community/prompt-bank/zpunch-camera-fly.mp4)
 - Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank/blob/main/captions/08-zpunch-camera-fly.md)
+- Reuse prompt: Create an original motion study inspired by “Zpunch Camera Fly” for [SUBJECT]. Replace all example content and branding, preserve the core motion idea, use deterministic seek-safe animation, and run npm run check before previewing.
 
 ## YUV.AI Effects Catalog
 
@@ -3882,6 +4008,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.karaoke.scale-pop” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### captions.karaoke.color-pop
 
@@ -3892,6 +4019,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.karaoke.color-pop” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### captions.karaoke.hebrew-rtl
 
@@ -3902,6 +4030,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.karaoke.hebrew-rtl” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### captions.karaoke.subtle
 
@@ -3912,6 +4041,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.karaoke.subtle” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### captions.entrance.scatter
 
@@ -3922,6 +4052,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.entrance.scatter” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### captions.exit.collapse
 
@@ -3932,6 +4063,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.exit.collapse” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### captions.karaoke.audio-reactive
 
@@ -3942,6 +4074,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: captions
 - Tags: `effect`, `captions`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “captions.karaoke.audio-reactive” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### marker.highlight
 
@@ -3952,6 +4085,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “marker.highlight” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### marker.circle
 
@@ -3962,6 +4096,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “marker.circle” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### marker.burst
 
@@ -3972,6 +4107,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “marker.burst” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### marker.scribble
 
@@ -3982,6 +4118,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “marker.scribble” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### marker.sketchout
 
@@ -3992,6 +4129,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: marker
 - Tags: `effect`, `marker`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “marker.sketchout” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### card.glass-light
 
@@ -4002,6 +4140,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “card.glass-light” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### card.glass-dark
 
@@ -4012,6 +4151,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “card.glass-dark” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### card.entrance.tilt-pop
 
@@ -4022,6 +4162,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “card.entrance.tilt-pop” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### card.inner-stagger
 
@@ -4032,6 +4173,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “card.inner-stagger” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### card.idle-float
 
@@ -4042,6 +4184,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: card
 - Tags: `effect`, `card`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “card.idle-float” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.swiss-pulse
 
@@ -4052,6 +4195,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.swiss-pulse” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.velvet-standard
 
@@ -4062,6 +4206,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.velvet-standard” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.deconstructed
 
@@ -4072,6 +4217,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.deconstructed” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.maximalist-type
 
@@ -4082,6 +4228,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.maximalist-type” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.data-drift
 
@@ -4092,6 +4239,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.data-drift” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.soft-signal
 
@@ -4102,6 +4250,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.soft-signal” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.folk-frequency
 
@@ -4112,6 +4261,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.folk-frequency” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.shadow-cut
 
@@ -4122,6 +4272,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.shadow-cut” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.brutalist
 
@@ -4132,6 +4283,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.brutalist” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.vaporwave
 
@@ -4142,6 +4294,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.vaporwave” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.cyberpunk
 
@@ -4152,6 +4305,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.cyberpunk” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.glassmorphism
 
@@ -4162,6 +4316,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.glassmorphism” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.editorial
 
@@ -4172,6 +4327,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.editorial” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### style.neon-sign
 
@@ -4182,6 +4338,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: style
 - Tags: `effect`, `style`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “style.neon-sign” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.blur-crossfade
 
@@ -4192,6 +4349,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.blur-crossfade” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.push-slide
 
@@ -4202,6 +4360,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.push-slide” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.zoom-through
 
@@ -4212,6 +4371,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.zoom-through” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.glitch
 
@@ -4222,6 +4382,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.glitch” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.circle-iris
 
@@ -4232,6 +4393,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.circle-iris” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.whip-pan
 
@@ -4242,6 +4404,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.whip-pan” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.light-leak
 
@@ -4252,6 +4415,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.light-leak” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.staggered-blocks
 
@@ -4262,6 +4426,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.staggered-blocks” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.shutter
 
@@ -4272,6 +4437,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.shutter” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### transition.color-dip
 
@@ -4282,6 +4448,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: transition
 - Tags: `effect`, `transition`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “transition.color-dip” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### text.split-reveal
 
@@ -4292,6 +4459,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “text.split-reveal” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### text.typewriter
 
@@ -4302,6 +4470,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “text.typewriter” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### text.slam
 
@@ -4312,6 +4481,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “text.slam” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### text.counter
 
@@ -4322,6 +4492,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: text
 - Tags: `effect`, `text`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “text.counter” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### data.fill-bar
 
@@ -4332,6 +4503,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “data.fill-bar” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### data.progress-ring
 
@@ -4342,6 +4514,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “data.progress-ring” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### data.audio-bars
 
@@ -4352,6 +4525,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “data.audio-bars” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### data.big-stat
 
@@ -4362,6 +4536,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: data
 - Tags: `effect`, `data`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “data.big-stat” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.impact
 
@@ -4372,6 +4547,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.impact” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.bass-drop
 
@@ -4382,6 +4558,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.bass-drop” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.whoosh
 
@@ -4392,6 +4569,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.whoosh” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.riser
 
@@ -4402,6 +4580,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.riser” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.ding
 
@@ -4412,6 +4591,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.ding” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.glitch
 
@@ -4422,6 +4602,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.glitch” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### sfx.typing
 
@@ -4432,6 +4613,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: sfx
 - Tags: `effect`, `sfx`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “sfx.typing” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### archetype.screen-share
 
@@ -4442,6 +4624,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: archetype
 - Tags: `effect`, `archetype`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “archetype.screen-share” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### archetype.selfie
 
@@ -4452,6 +4635,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: archetype
 - Tags: `effect`, `archetype`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “archetype.selfie” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.easing.back-out
 
@@ -4462,6 +4646,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.easing.back-out” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.stagger.center
 
@@ -4472,6 +4657,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.stagger.center” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.split.chars
 
@@ -4482,6 +4668,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.split.chars” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.split.words
 
@@ -4492,6 +4679,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.split.words” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.split.lines
 
@@ -4502,6 +4690,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.split.lines” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.timeline.labels
 
@@ -4512,6 +4701,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.timeline.labels” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.motion-path
 
@@ -4522,6 +4712,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.motion-path” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### gsap.audio-reactive
 
@@ -4532,6 +4723,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: gsap
 - Tags: `effect`, `gsap`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “gsap.audio-reactive” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### device.iphone.scroll
 
@@ -4542,6 +4734,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “device.iphone.scroll” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### device.iphone.notif
 
@@ -4552,6 +4745,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “device.iphone.notif” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### device.macbook.walkthrough
 
@@ -4562,6 +4756,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “device.macbook.walkthrough” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### device.watch.ring
 
@@ -4572,6 +4767,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: device
 - Tags: `effect`, `device`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “device.watch.ring” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.glitch-text
 
@@ -4582,6 +4778,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.glitch-text” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.morph-blob
 
@@ -4592,6 +4789,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.morph-blob” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.odometer
 
@@ -4602,6 +4800,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.odometer” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.particles
 
@@ -4612,6 +4811,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.particles” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.code-typing
 
@@ -4622,6 +4822,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.code-typing” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.svg-draw
 
@@ -4632,6 +4833,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.svg-draw” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.beam-sweep
 
@@ -4642,6 +4844,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.beam-sweep” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.kinetic-marquee
 
@@ -4652,6 +4855,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.kinetic-marquee” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.aurora-text
 
@@ -4662,6 +4866,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.aurora-text” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### magic.spotlight
 
@@ -4672,6 +4877,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: magic
 - Tags: `effect`, `magic`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “magic.spotlight” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### three.torus-knot
 
@@ -4682,6 +4888,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “three.torus-knot” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### three.particle-cloud
 
@@ -4692,6 +4899,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “three.particle-cloud” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### three.extruded-text
 
@@ -4702,6 +4910,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “three.extruded-text” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### three.css-cards
 
@@ -4712,6 +4921,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: three
 - Tags: `effect`, `three`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “three.css-cards” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### charts.bar-race
 
@@ -4722,6 +4932,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “charts.bar-race” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### charts.line
 
@@ -4732,6 +4943,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “charts.line” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### charts.donut
 
@@ -4742,6 +4954,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “charts.donut” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### charts.radar
 
@@ -4752,6 +4965,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “charts.radar” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### charts.world-map
 
@@ -4762,6 +4976,7 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “charts.world-map” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
 
 ### charts.sparklines
 
@@ -4772,4 +4987,465 @@ Live effect identifier in the YUV.AI HyperFrames-compatible catalog.
 - Category: charts
 - Tags: `effect`, `charts`
 - Source: [repository or live catalog](https://effects.yuv.ai)
+- Reuse prompt: Apply the YUV.AI effect ID “charts.sparklines” to a HyperFrames scene for [SUBJECT]. Keep the effect subordinate to legibility, make its intensity and timing deterministic, and verify the source license before copying implementation code.
+
+## Production Project References
+
+License signal: **Varies by source; verify before reuse** · 28 entries
+
+### HF Heygen Stripe
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:HF-heygen-stripe`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/HF-heygen-stripe)
+- Reuse prompt: Study the “HF Heygen Stripe” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Claude Paper Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:claude-paper-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/claude-paper-launch)
+- Reuse prompt: Study the “Claude Paper Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Cloud Render Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:cloud-render-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/cloud-render-launch)
+- Reuse prompt: Study the “Cloud Render Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Figma Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:figma-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/figma-launch)
+- Reuse prompt: Study the “Figma Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Frame Md Launch Storyboard
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:frame-md-launch-storyboard`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/frame-md-launch-storyboard)
+- Reuse prompt: Study the “Frame Md Launch Storyboard” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Hyperframes Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:hyperframes-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/hyperframes-launch)
+- Reuse prompt: Study the “Hyperframes Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Inspector Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:inspector-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/inspector-launch)
+- Reuse prompt: Study the “Inspector Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### K3 Promo
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:k3-promo`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/k3-promo)
+- Reuse prompt: Study the “K3 Promo” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Pr To Video Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:pr-to-video-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/pr-to-video-launch)
+- Reuse prompt: Study the “Pr To Video Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Sfx Music Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:sfx-music-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/sfx-music-launch)
+- Reuse prompt: Study the “Sfx Music Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Spacex Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:spacex-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/spacex-launch)
+- Reuse prompt: Study the “Spacex Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Texture Launch Video
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:texture-launch-video`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/texture-launch-video)
+- Reuse prompt: Study the “Texture Launch Video” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Timeline Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:timeline-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/timeline-launch)
+- Reuse prompt: Study the “Timeline Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Variables Launch
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:variables-launch`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/variables-launch)
+- Reuse prompt: Study the “Variables Launch” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Vfx Heygen Combined
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:vfx-heygen-combined`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/vfx-heygen-combined)
+- Reuse prompt: Study the “Vfx Heygen Combined” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Website To Hyperframes
+
+Finished HyperFrames production composition from the HeyGen launches repository.
+
+- ID: `community:production-reference:launches:website-to-hyperframes`
+- Kind: `production-reference`
+- Category: Official launches
+- Tags: `launch`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches/tree/main/website-to-hyperframes)
+- Reuse prompt: Study the “Website To Hyperframes” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, and run npm run check before previewing.
+
+### Aisoc App Release
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:aisoc-app-release`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-app-release)
+- Reuse prompt: Use the “Aisoc App Release” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Aisoc Hype
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:aisoc-hype`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-hype)
+- Reuse prompt: Use the “Aisoc Hype” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Aisoc Lesson 5 1
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:aisoc-lesson-5-1`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-lesson-5-1)
+- Reuse prompt: Use the “Aisoc Lesson 5 1” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Claude Edit Intro
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:claude-edit-intro`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/claude-edit-intro)
+- Reuse prompt: Use the “Claude Edit Intro” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Clickup Demo
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:clickup-demo`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/clickup-demo)
+- Reuse prompt: Use the “Clickup Demo” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### First Agent Promo
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:first-agent-promo`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/first-agent-promo)
+- Reuse prompt: Use the “First Agent Promo” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Golden Ratio Demo
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:golden-ratio-demo`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/golden-ratio-demo)
+- Reuse prompt: Use the “Golden Ratio Demo” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Hyperframes Sizzle
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:hyperframes-sizzle`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/hyperframes-sizzle)
+- Reuse prompt: Use the “Hyperframes Sizzle” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### Linear Promo 30s
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:linear-promo-30s`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/linear-promo-30s)
+- Reuse prompt: Use the “Linear Promo 30s” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### May Shorts 18
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:may-shorts-18`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-18)
+- Reuse prompt: Use the “May Shorts 18” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### May Shorts 19
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:may-shorts-19`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-19)
+- Reuse prompt: Use the “May Shorts 19” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+### May Shorts 6
+
+Finished learning composition from the HyperFrames Student Kit.
+
+- ID: `community:production-reference:student-kit:may-shorts-6`
+- Kind: `production-reference`
+- Category: Student kit
+- Tags: `student`, `production`, `reference`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-6)
+- Reuse prompt: Use the “May Shorts 6” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.
+
+## Verified Ecosystem Sources
+
+License signal: **Varies by repository** · 12 entries
+
+### Official Launches
+
+The source compositions behind HeyGen product-launch films.
+
+- ID: `ecosystem:heygen-com:hyperframes-launches`
+- Kind: `ecosystem-source`
+- Category: production compositions
+- Tags: `ecosystem`, `github`, `production compositions`
+- Install: `git clone https://github.com/heygen-com/hyperframes-launches.git`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-launches)
+- Reuse prompt: Study the HyperFrames Launches repository as visual reference. Create an original HyperFrames product-launch composition for [PRODUCT] using its production pacing and scene discipline without copying proprietary brand assets. Use deterministic, seek-safe motion and run npm run check before preview.
+
+### Student Kit
+
+Finished learning projects covering SaaS promos, social shorts and motion studies.
+
+- ID: `ecosystem:nateherkai:hyperframes-student-kit`
+- Kind: `ecosystem-source`
+- Category: finished projects
+- Tags: `ecosystem`, `github`, `finished projects`
+- Install: `git clone https://github.com/nateherkai/hyperframes-student-kit.git`
+- Source: [repository or live catalog](https://github.com/nateherkai/hyperframes-student-kit)
+- Reuse prompt: Use the HyperFrames Student Kit as a technical reference and create an original [FORMAT] video for [SUBJECT]. Replace all AIS branding and media, preserve only reusable MIT-licensed code patterns, and validate the final composition with npm run check.
+
+### Motion Library
+
+Parameterized charts, counters, comparisons and knowledge-explainer overlays.
+
+- ID: `ecosystem:nutllwhy:hyperframes-motion-library`
+- Kind: `ecosystem-source`
+- Category: motion templates
+- Tags: `ecosystem`, `github`, `motion templates`
+- Install: `git clone https://github.com/nutllwhy/hyperframes-motion-library.git`
+- Source: [repository or live catalog](https://github.com/nutllwhy/hyperframes-motion-library)
+- Reuse prompt: Use the HyperFrames Motion Library as motion reference for a [TEMPLATE TYPE] scene. Recreate the behavior with original styling and data for [SUBJECT], keep the animation deterministic and seek-safe, and verify reuse permission before distributing copied source.
+
+### Educational Catalog
+
+Variable-native education and training layouts with rendered previews.
+
+- ID: `ecosystem:dgcruzing:hyperslides-hyperframes-educational-catalog`
+- Kind: `ecosystem-source`
+- Category: V4 templates
+- Tags: `ecosystem`, `github`, `V4 templates`
+- Install: `git clone https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog.git`
+- Source: [repository or live catalog](https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog)
+- Reuse prompt: Create a HyperFrames learning scene for [TOPIC] using an appropriate template from the Hyperslides Educational Catalog. Replace the example content, preserve the template's information hierarchy, use readable pacing, and run npm run check.
+
+### Motion Prompt Bank
+
+Named prompts with animated references for captions, data, branding and VFX.
+
+- ID: `ecosystem:cindyxu1030:xiaolan-prompt-bank`
+- Kind: `ecosystem-source`
+- Category: visual recipes
+- Tags: `ecosystem`, `github`, `visual recipes`
+- Install: `git clone https://github.com/cindyxu1030/xiaolan-prompt-bank.git`
+- Source: [repository or live catalog](https://github.com/cindyxu1030/xiaolan-prompt-bank)
+- Reuse prompt: Select a recipe from the Xiaolan Motion Prompt Bank and adapt it into an original HyperFrames scene for [SUBJECT]. Preserve the named motion behavior, change the art direction and content, and follow the repository's non-commercial attribution terms.
+
+### YUV.AI Effects
+
+A live HyperFrames-compatible effect catalog with stable IDs.
+
+- ID: `ecosystem:hoodini:effects-yuv-ai`
+- Kind: `ecosystem-source`
+- Category: live effect IDs
+- Tags: `ecosystem`, `github`, `live effect IDs`
+- Install: `git clone https://github.com/hoodini/effects-yuv-ai.git`
+- Source: [repository or live catalog](https://github.com/hoodini/effects-yuv-ai)
+- Reuse prompt: Open the YUV.AI effect catalog, select one effect ID that supports [VISUAL GOAL], and apply it to a HyperFrames composition for [SUBJECT]. Keep the effect secondary to legibility and verify the repository license before copying source.
+
+### Open Design HyperFrames Prompts
+
+Ready-to-replicate briefs for product reveals, promos, captions, data and branded motion.
+
+- ID: `ecosystem:nexu-io:open-design`
+- Kind: `ecosystem-source`
+- Category: HyperFrames prompt templates
+- Tags: `ecosystem`, `github`, `HyperFrames prompt templates`
+- Install: `git clone https://github.com/nexu-io/open-design.git`
+- Source: [repository or live catalog](https://github.com/nexu-io/open-design/tree/main/prompt-templates/video)
+- Reuse prompt: Choose one of Open Design's 11 HyperFrames prompt templates that matches [GOAL]. Replace all subject, brand and media references with [PROJECT], retain the aspect-ratio and pacing contract, and produce a checked, original composition.
+
+### AI Video Generation Shorts
+
+Classic, Archon and Anthropic-style four-phase narrated short workflows.
+
+- ID: `ecosystem:coleam00:hyperframes-ai-video-generation`
+- Kind: `ecosystem-source`
+- Category: vertical short templates
+- Tags: `ecosystem`, `github`, `vertical short templates`
+- Install: `git clone https://github.com/coleam00/hyperframes-ai-video-generation.git`
+- Source: [repository or live catalog](https://github.com/coleam00/hyperframes-ai-video-generation)
+- Reuse prompt: Use the classic template in hyperframes-ai-video-generation as a structural reference for a 24-second vertical short about [TOPIC]. Redesign the palette, wordmark, CTA and scene layouts for [BRAND], generate narration, then preview before rendering.
+
+### CYXJ HyperFrames Toolkit
+
+A Chinese-first tutorial-video toolkit with reusable HTML and CSS components.
+
+- ID: `ecosystem:chenyuxiaojin:cyxj-hyperframes`
+- Kind: `ecosystem-source`
+- Category: reusable components
+- Tags: `ecosystem`, `github`, `reusable components`
+- Install: `git clone https://github.com/chenyuxiaojin/cyxj-hyperframes.git`
+- Source: [repository or live catalog](https://github.com/chenyuxiaojin/cyxj-hyperframes)
+- Reuse prompt: Create a HyperFrames tutorial video for [TOPIC] using the CYXJ toolkit's reusable component registry as a reference. Keep Chinese typography locally hosted when applicable, replace all example content, and run the current HyperFrames check command.
+
+### HyperFrames on Vercel
+
+Official Next.js preview and MP4 rendering starter using Vercel Sandbox and Blob.
+
+- ID: `ecosystem:heygen-com:hyperframes-vercel-template`
+- Kind: `ecosystem-source`
+- Category: deployment starter
+- Tags: `ecosystem`, `github`, `deployment starter`
+- Install: `git clone https://github.com/heygen-com/hyperframes-vercel-template.git`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-vercel-template)
+- Reuse prompt: Deploy my HyperFrames composition [PROJECT PATH] with the official Vercel template. Replace the bundled composition, preserve the Sandbox render route and Blob output flow, configure the required Vercel resources, and verify preview plus MP4 rendering.
+
+### HyperFrames on Cloudflare
+
+Official Workers, Containers and R2 starter with optional prompt-to-composition generation.
+
+- ID: `ecosystem:heygen-com:hyperframes-cloudflare-template`
+- Kind: `ecosystem-source`
+- Category: deployment starter
+- Tags: `ecosystem`, `github`, `deployment starter`
+- Install: `git clone https://github.com/heygen-com/hyperframes-cloudflare-template.git`
+- Source: [repository or live catalog](https://github.com/heygen-com/hyperframes-cloudflare-template)
+- Reuse prompt: Deploy my HyperFrames composition [PROJECT PATH] with the official Cloudflare template. Replace the bundled composition, configure Workers, the render Container and R2, and keep BYOK prompt generation disabled unless explicitly required.
+
+### Hand-drawn Story Video
+
+A 35–45 second line-reveal and gradual-colouring story-video pipeline.
+
+- ID: `ecosystem:xiejunjie524:handdraw-story-video`
+- Kind: `ecosystem-source`
+- Category: story template
+- Tags: `ecosystem`, `github`, `story template`
+- Install: `git clone https://github.com/xiejunjie524/handdraw-story-video.git`
+- Source: [repository or live catalog](https://github.com/xiejunjie524/handdraw-story-video)
+- Reuse prompt: Create a 35–45 second hand-drawn HyperFrames story about [STORY]. Use original illustrations, stage line reveals before gradual colour fills, keep narration and visual beats aligned, then run HyperFrames check and render an MP4.
 

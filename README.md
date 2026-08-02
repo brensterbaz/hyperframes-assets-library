@@ -8,12 +8,13 @@ The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.
 
 ## HyperFrames scope
 
-- Complete official HyperFrames registry at commit `74fadf69c464c0e0658bd7a6b740986fc3aceba8` (2 August 2026 research snapshot): 113 blocks, 25 components and 8 supported starter examples.
+- Complete official HyperFrames registry at commit `74fadf69c464c0e0658bd7a6b740986fc3aceba8` (2 August 2026 catalog snapshot): 113 blocks, 25 components and 8 supported starter examples. The eight examples also include locally cached official rendered demos.
 - Hover-play motion for all 113 official blocks and all 24 animated official components, using locally cached and compressed official catalog renders. `texture-mask-text` is correctly presented as a static styling component.
 - Motion previews for all 57 prompt-bank recipes and all 31 educational templates, with explicit play controls for touch and keyboard users.
-- 245 interactive motion previews in total, plus the existing 19 playable sound effects.
+- 253 interactive motion previews in total, plus the existing 19 playable sound effects.
 - All 19 sound effects bundled with the official `media-use` skill.
-- Curated community research: 20 HyperFrames Motion Library templates, 31 V4 Hyperslides education templates, 57 Xiaolan prompt recipes, 90 YUV.AI effect IDs, plus production-project sources.
+- Curated community research: 20 HyperFrames Motion Library templates, 31 V4 Hyperslides education templates, 57 Xiaolan prompt recipes, 90 YUV.AI effect IDs, 28 production projects, and 12 verified ecosystem sources.
+- Copyable reuse prompts are supplied for every starter, community entry, production reference, YUV effect ID, and ecosystem source.
 
 The official catalog is complete for the pinned commit. The community section is deliberately curated rather than claiming to enumerate every public GitHub repository.
 
@@ -21,11 +22,12 @@ The official catalog is complete for the pinned commit. The community section is
 
 - Official Remotion snapshot pinned to commit `1201aa5524b30a42d82aebcbf92a682b0522144a` (2 August 2026), package version `4.0.504`.
 - 125 official visual records: 62 canvas effects, 19 transitions, 11 shapes, 7 rough annotations, and 26 core, media, and integration utilities.
-- 22 official starter templates and 32 official `@remotion/sfx` constants.
+- 22 official starter templates with representative animated workflow demos, plus 32 official `@remotion/sfx` constants.
 - 11 cached official transition videos, 62 cached official effect stills with inspection motion, and deterministic animated diagrams for components without an official motion preview.
-- Six researched community libraries, including Remocn, React Video Editor templates, Remotion Bits, Remotion Animated, Video Shotcraft, and Ali Abassi's curated collection.
+- Eleven researched community libraries, including Remocn, Remotion UI, Remotion Scenes, Clippkit, Curvable Motion, and Editor Pro Max.
+- Every starter and community library includes a copyable scaffold/setup command and a tailored reuse prompt.
 
-The browser contains 185 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
+The browser contains 190 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
 
 ## Rebuild
 
