@@ -305,6 +305,7 @@ function validateMedia(catalog) {
   for (const item of catalog.items) {
     for (const key of ["previewUrl", "motionUrl", "audioUrl"]) {
       if (!item[key]) continue;
+      if (/^https?:\/\//.test(item[key])) continue;
       const local = path.join(root, item[key].replace(/^\//, ""));
       if (!fs.existsSync(local)) missing.push(`${item.id}:${key}:${item[key]}`);
     }

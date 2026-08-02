@@ -36,6 +36,11 @@ function camelCase(name) {
   return name.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase());
 }
 
+function remotionSfxUrl(name) {
+  const fileName = name === "ui-switch" ? "switch" : name;
+  return `https://remotion.media/${fileName}.wav`;
+}
+
 function docsUrl(collection, name) {
   const routes = {
     core: `https://www.remotion.dev/docs/${name}`,
@@ -187,6 +192,7 @@ function normalizeNameItem(source, collection, name) {
     kind: "sound-effect",
     description: `Official ${title} sound constant hosted on remotion.media for use with <Audio>.`,
     importHint: `import {${symbol}} from "@remotion/sfx";`,
+    audioUrl: remotionSfxUrl(name),
     previewUrl: null,
     motionUrl: null,
     visual: "audio-waveform",

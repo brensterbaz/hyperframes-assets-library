@@ -14,6 +14,7 @@ The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.
 - 253 interactive motion previews in total, plus the existing 19 playable sound effects.
 - All 19 sound effects bundled with the official `media-use` skill.
 - Curated community research: 20 HyperFrames Motion Library templates, 31 V4 Hyperslides education templates, 57 Xiaolan prompt recipes, 90 YUV.AI effect IDs, 28 production projects, and 12 verified ecosystem sources.
+- Visible community component libraries appear first; the 12-source ecosystem ledger and 28 finished-project references follow them as research material.
 - Copyable reuse prompts are supplied for every starter, community entry, production reference, YUV effect ID, and ecosystem source.
 
 The official catalog is complete for the pinned commit. The community section is deliberately curated rather than claiming to enumerate every public GitHub repository.
@@ -22,10 +23,11 @@ The official catalog is complete for the pinned commit. The community section is
 
 - Official Remotion snapshot pinned to commit `1201aa5524b30a42d82aebcbf92a682b0522144a` (2 August 2026), package version `4.0.504`.
 - 125 official visual records: 62 canvas effects, 19 transitions, 11 shapes, 7 rough annotations, and 26 core, media, and integration utilities.
-- 22 official starter templates with representative animated workflow demos, plus 32 official `@remotion/sfx` constants.
+- 22 official starter templates with distinct representative output demos tailored to each starter, plus 32 playable official `@remotion/sfx` constants.
 - 11 cached official transition videos, 62 cached official effect stills with inspection motion, and deterministic animated diagrams for components without an official motion preview.
 - Eleven researched community libraries, including Remocn, Remotion UI, Remotion Scenes, Clippkit, Curvable Motion, and Editor Pro Max.
 - Every starter and community library includes a copyable scaffold/setup command and a tailored reuse prompt.
+- Sound cards stream the exact URLs exported by `@remotion/sfx`, provide explicit play/stop controls, and stop the previous effect when a new one begins.
 
 The browser contains 190 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
 

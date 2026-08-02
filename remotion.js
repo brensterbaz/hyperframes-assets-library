@@ -134,28 +134,42 @@
     renderFilters();
   }
 
-  function renderTemplates() {
-    const flowFor = (name) => {
-      if (["next", "vercel", "next-no-tailwind", "next-pages-dir", "render-server", "react-router"].includes(name)) return ["Request", "Render", "Video URL"];
-      if (name === "recorder") return ["Record", "Edit", "Export"];
-      if (["prompt-to-motion-graphics", "prompt-to-video"].includes(name)) return ["Prompt", "Compose", "Render"];
-      if (["three", "skia"].includes(name)) return ["Scene", "Animate", "Frames"];
-      if (["audiogram", "music-visualization"].includes(name)) return ["Audio", "Visualize", "Video"];
-      if (name === "still") return ["Props", "Canvas", "Image"];
-      if (name === "overlay") return ["Alpha", "Animate", "Composite"];
-      if (name === "code-hike") return ["Code", "Highlight", "Animate"];
-      if (name === "tiktok") return ["Video", "Transcribe", "Captions"];
-      if (name === "stargazer") return ["GitHub data", "Timeline", "Share"];
-      if (name === "electron") return ["Desktop", "Preview", "Export"];
-      return ["React", "Frames", "MP4"];
+  function templateScene(item) {
+    const scenes = {
+      "blank": ["Empty composition", `<div class="scene-empty-canvas"><i></i><span>1920 × 1080</span><b>+</b></div>`],
+      "hello-world": ["Animated title", `<div class="scene-hello"><i></i><strong>HELLO!</strong><span>frame 42</span><b></b></div>`],
+      "next": ["Video SaaS dashboard", `<div class="scene-browser"><header><i></i><i></i><i></i><span>/render</span></header><main><b>Generate video</b><em></em><button>RENDER</button></main><aside>MP4&nbsp; ✓</aside></div>`],
+      "vercel": ["Sandbox render", `<div class="scene-terminal"><strong>▲ VERCEL SANDBOX</strong><code>$ render video.tsx<br><i>bundling</i> ........ 100%<br><b>READY /video.mp4</b></code><span>12.4s</span></div>`],
+      "next-no-tailwind": ["CSS video app", `<div class="scene-css-app"><nav>VIDEO LAB <i>CSS</i></nav><div><span>Title</span><b>Product launch</b></div><button>GENERATE →</button><em></em></div>`],
+      "next-pages-dir": ["Pages Router app", `<div class="scene-pages"><aside><b>pages/</b><span>index.tsx</span><span>api/render.ts</span></aside><main><i>/api/render</i><strong>200</strong><em>video.mp4</em></main></div>`],
+      "recorder": ["Screen recorder", `<div class="scene-recorder"><div class="record-screen"><i></i><span>SCREEN</span><b>CAM</b></div><footer><strong>● REC</strong><em>00:08</em><i></i><i></i><i></i></footer></div>`],
+      "prompt-to-motion-graphics": ["Prompt-generated graphics", `<div class="scene-prompt-motion"><p>“Kinetic launch title”</p><div><i></i><strong>MOVE</strong><b></b></div><span>GENERATING 03/03</span></div>`],
+      "javascript": ["JavaScript animation", `<div class="scene-js"><header>index.js <b>JS</b></header><code><i>const</i> x = interpolate(<em>frame</em>,<br>&nbsp;[0, 60], [0, 100]);</code><span style="--x:72%"></span></div>`],
+      "render-server": ["Express render server", `<div class="scene-server"><span>POST /renders</span><i>JSON</i><div><b>EXPRESS</b><em></em><em></em><em></em></div><strong>201 · MP4</strong></div>`],
+      "electron": ["Desktop renderer", `<div class="scene-electron"><header>Remotion Desktop <i>— □ ×</i></header><aside><span>Compositions</span><b>LaunchFilm</b><b>SocialCut</b></aside><main><i>PREVIEW</i><strong>▶</strong></main><footer>Render locally · 64%</footer></div>`],
+      "react-router": ["Router + Lambda app", `<div class="scene-router"><span>/create</span><i></i><span>/preview</span><i></i><span>λ render</span><b>MP4</b></div>`],
+      "three": ["React Three Fiber scene", `<div class="scene-three"><i class="orbit-a"></i><i class="orbit-b"></i><div><span></span><span></span><span></span></div><b>R3F · CAMERA</b></div>`],
+      "still": ["Dynamic still image", `<div class="scene-still"><figure><span>OPEN</span><strong>HOUSE</strong><i>08.02</i></figure><aside><b>PNG</b><em>1080 × 1080</em><button>↓</button></aside></div>`],
+      "audiogram": ["Podcast audiogram", `<div class="scene-audiogram"><i class="portrait">P</i><div class="audio-bars">${waveform("audiogram-preview", 16)}</div><strong>“Design is a decision.”</strong><span>00:12 / 00:48</span></div>`],
+      "music-visualization": ["Music visualizer", `<div class="scene-music"><div><i></i><strong>TRACK 07</strong></div><span class="music-bars">${waveform("music-visualization-preview", 22)}</span><b>128 BPM</b></div>`],
+      "prompt-to-video": ["Narrated image story", `<div class="scene-story"><p>“A city wakes at dawn”</p><div><figure>01</figure><figure>02</figure><figure>03</figure></div><span><i></i> NARRATION</span></div>`],
+      "skia": ["Skia graphics canvas", `<div class="scene-skia"><svg viewBox="0 0 240 110" aria-hidden="true"><path d="M10 84 C52 10 96 104 142 28 S215 86 232 18"/><circle cx="72" cy="58" r="25"/><rect x="151" y="42" width="50" height="50" rx="10"/></svg><b>SKIA CANVAS</b></div>`],
+      "overlay": ["Transparent video overlay", `<div class="scene-overlay"><div class="alpha-grid"></div><span>LIVE</span><section><i></i><strong>NEW FEATURE</strong><b>Available now →</b></section><em>ALPHA</em></div>`],
+      "code-hike": ["Animated code walkthrough", `<div class="scene-code-hike"><header>App.tsx</header><code><span>01</span> const frame = useCurrentFrame();<br><b><span>02</span> const opacity = interpolate(</b><br><span>03</span> &nbsp;frame, [0, 30], [0, 1]);</code><i></i></div>`],
+      "stargazer": ["GitHub star celebration", `<div class="scene-stars"><span>★</span><div><b>48,219</b><strong>GITHUB STARS</strong></div><i></i><i></i><i></i><em>+1</em></div>`],
+      "tiktok": ["Vertical caption video", `<div class="scene-tiktok"><div class="phone-video"><i></i><span>@creator</span><strong>BUILD <b>VIDEOS</b><br>WITH CODE</strong><em>▶ 00:14</em></div><aside>9:16<br>WHISPER</aside></div>`],
     };
+    const [label, markup] = scenes[item.name] || ["Remotion starter", `<div class="scene-empty-canvas"><span>${esc(item.title)}</span></div>`];
+    return `<div class="rm-template-scene rm-scene-${esc(item.name)}" aria-hidden="true">${markup}</div><span class="rm-demo-output">${esc(label)}</span>`;
+  }
+
+  function renderTemplates() {
     $("#remotion-template-grid").innerHTML = data.templates.map((item) => {
-      const steps = flowFor(item.name);
       return `<article class="rm-template-card" data-template-name="${esc(item.name)}">
-      <div class="rm-template-demo" tabindex="0" aria-label="Representative animated workflow for ${esc(item.title)}">
-        <img src="${esc(item.previewUrl)}" alt="Official ${esc(item.title)} template artwork" loading="lazy" />
-        <div class="rm-template-flow" aria-hidden="true">${steps.map((step, index) => `<span style="--step:${index}">${esc(step)}</span>`).join("<i>→</i>")}</div>
-        <span class="rm-demo-label">Representative workflow demo</span>
+      <div class="rm-template-demo" tabindex="0" aria-label="Representative ${esc(item.title)} output demonstration">
+        ${templateScene(item)}
+        <img class="rm-template-source-art" src="${esc(item.previewUrl)}" alt="" loading="lazy" />
+        <span class="rm-demo-label">Representative output demo</span>
         <button type="button" data-template-demo aria-label="Run ${esc(item.title)} workflow demo" aria-pressed="false">▶</button>
       </div>
       <div><span>Official starter</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p><div class="rm-template-actions"><button type="button" data-copy="${esc(item.installCommand)}">Copy scaffold</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></div>
@@ -167,8 +181,51 @@
     $("#remotion-sfx-grid").innerHTML = data.soundEffects.map((item) => `<article class="rm-sfx-card">
       <div class="rm-mini-wave" aria-hidden="true">${waveform(item.name, 18)}</div>
       <div><h3>${esc(item.title)}</h3><code>${esc(item.symbol)}</code></div>
-      <a href="${esc(item.docsUrl)}" target="_blank" rel="noreferrer">Docs ↗</a>
+      <div class="rm-sfx-actions"><button type="button" data-sfx-toggle aria-label="Play ${esc(item.title)}" aria-pressed="false"><span>▶</span> Play sound</button><a href="${esc(item.docsUrl)}" target="_blank" rel="noreferrer">Docs ↗</a></div>
+      <audio preload="none" src="${esc(item.audioUrl)}" aria-label="${esc(item.title)} sound preview"></audio>
     </article>`).join("");
+  }
+
+  function resetSfxCard(card) {
+    if (!card) return;
+    card.classList.remove("is-playing", "is-loading", "has-error");
+    const button = $("[data-sfx-toggle]", card);
+    if (button) {
+      button.innerHTML = "<span>▶</span> Play sound";
+      button.setAttribute("aria-pressed", "false");
+      button.removeAttribute("title");
+    }
+  }
+
+  function stopSfx(card) {
+    const audio = $("audio", card);
+    if (audio) {
+      audio.pause();
+      if (audio.readyState) audio.currentTime = 0;
+    }
+    resetSfxCard(card);
+  }
+
+  async function toggleSfx(button) {
+    const card = button.closest(".rm-sfx-card");
+    const audio = $("audio", card);
+    if (!audio) return;
+    if (!audio.paused) {
+      stopSfx(card);
+      return;
+    }
+    $$(".rm-sfx-card").forEach((candidate) => { if (candidate !== card) stopSfx(candidate); });
+    card.classList.remove("has-error");
+    card.classList.add("is-loading");
+    button.innerHTML = "<span>…</span> Loading";
+    try {
+      await audio.play();
+    } catch {
+      resetSfxCard(card);
+      card.classList.add("has-error");
+      button.innerHTML = "<span>!</span> Unavailable";
+      button.title = "The official Remotion audio file could not be played.";
+    }
   }
 
   function renderRepositories() {
@@ -256,6 +313,8 @@
       renderCatalog();
     });
     document.addEventListener("click", (event) => {
+      const sound = event.target.closest("[data-sfx-toggle]");
+      if (sound) { event.preventDefault(); event.stopPropagation(); toggleSfx(sound); return; }
       const templateDemo = event.target.closest("[data-template-demo]");
       if (templateDemo) {
         event.preventDefault();
@@ -277,6 +336,24 @@
         copy(copyButton.dataset.copy, copyButton);
       }
     });
+    $("#remotion-sfx-grid").addEventListener("play", (event) => {
+      const card = event.target.closest(".rm-sfx-card");
+      if (!card) return;
+      card.classList.remove("is-loading", "has-error");
+      card.classList.add("is-playing");
+      const button = $("[data-sfx-toggle]", card);
+      button.innerHTML = "<span>Ⅱ</span> Stop sound";
+      button.setAttribute("aria-pressed", "true");
+    }, true);
+    $("#remotion-sfx-grid").addEventListener("ended", (event) => resetSfxCard(event.target.closest(".rm-sfx-card")), true);
+    $("#remotion-sfx-grid").addEventListener("error", (event) => {
+      const card = event.target.closest(".rm-sfx-card");
+      if (!card) return;
+      resetSfxCard(card);
+      card.classList.add("has-error");
+      const button = $("[data-sfx-toggle]", card);
+      button.innerHTML = "<span>!</span> Unavailable";
+    }, true);
     $("#remotion-grid").addEventListener("mouseover", (event) => {
       const card = event.target.closest(".rm-card");
       if (card && !card.contains(event.relatedTarget) && !card.classList.contains("is-pinned")) playCard(card);

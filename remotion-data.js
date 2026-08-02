@@ -3341,6 +3341,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Whip sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {whip} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/whip.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3367,6 +3368,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Whoosh sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {whoosh} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/whoosh.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3393,6 +3395,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Page Turn sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {pageTurn} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/page-turn.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3419,6 +3422,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official UI Switch sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {uiSwitch} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/switch.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3445,6 +3449,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Mouse Click sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {mouseClick} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/mouse-click.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3471,6 +3476,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Shutter Modern sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {shutterModern} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/shutter-modern.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3497,6 +3503,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Shutter Old sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {shutterOld} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/shutter-old.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3523,6 +3530,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Ding sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {ding} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/ding.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3549,6 +3557,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Bruh sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {bruh} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/bruh.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3575,6 +3584,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Vine Boom sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {vineBoom} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/vine-boom.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3601,6 +3611,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Windows XP Error sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {windowsXpError} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/windows-xp-error.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3627,6 +3638,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Fah sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {fah} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/fah.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3653,6 +3665,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Spongebob Fail sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {spongebobFail} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/spongebob-fail.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3679,6 +3692,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official OMG Hell Nah sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {omgHellNah} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/omg-hell-nah.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3705,6 +3719,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Price Is Right Fail sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {priceIsRightFail} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/price-is-right-fail.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3731,6 +3746,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Romance Meme sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {romanceMeme} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/romance-meme.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3757,6 +3773,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Bone Crack sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {boneCrack} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/bone-crack.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3783,6 +3800,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Anime Wow sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {animeWow} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/anime-wow.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3809,6 +3827,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Yippee sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {yippee} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/yippee.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3835,6 +3854,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Loading Lag sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {loadingLag} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/loading-lag.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3861,6 +3881,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Wilhelm Scream sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {wilhelmScream} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/wilhelm-scream.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3887,6 +3908,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Mac Quack sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {macQuack} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/mac-quack.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3913,6 +3935,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Skedaddle sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {skedaddle} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/skedaddle.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3939,6 +3962,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Snapchat Notification sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {snapchatNotification} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/snapchat-notification.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3965,6 +3989,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Nelly Ahh sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {nellyAhh} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/nelly-ahh.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -3991,6 +4016,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Sanctuary Guardian What sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {sanctuaryGuardianWhat} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/sanctuary-guardian-what.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -4017,6 +4043,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Minecraft Hurt sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {minecraftHurt} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/minecraft-hurt.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -4043,6 +4070,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Oh My God Vine sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {ohMyGodVine} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/oh-my-god-vine.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -4069,6 +4097,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Illuminati Confirmed sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {illuminatiConfirmed} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/illuminati-confirmed.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -4095,6 +4124,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Dramatic Boomer sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {dramaticBoomer} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/dramatic-boomer.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -4121,6 +4151,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Triggered sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {triggered} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/triggered.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -4147,6 +4178,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Record Scratch sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {recordScratch} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/record-scratch.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9059,6 +9091,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Whip sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {whip} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/whip.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9085,6 +9118,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Whoosh sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {whoosh} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/whoosh.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9111,6 +9145,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Page Turn sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {pageTurn} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/page-turn.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9137,6 +9172,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official UI Switch sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {uiSwitch} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/switch.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9163,6 +9199,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Mouse Click sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {mouseClick} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/mouse-click.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9189,6 +9226,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Shutter Modern sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {shutterModern} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/shutter-modern.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9215,6 +9253,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Shutter Old sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {shutterOld} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/shutter-old.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9241,6 +9280,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Ding sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {ding} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/ding.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9267,6 +9307,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Bruh sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {bruh} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/bruh.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9293,6 +9334,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Vine Boom sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {vineBoom} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/vine-boom.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9319,6 +9361,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Windows XP Error sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {windowsXpError} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/windows-xp-error.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9345,6 +9388,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Fah sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {fah} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/fah.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9371,6 +9415,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Spongebob Fail sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {spongebobFail} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/spongebob-fail.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9397,6 +9442,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official OMG Hell Nah sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {omgHellNah} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/omg-hell-nah.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9423,6 +9469,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Price Is Right Fail sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {priceIsRightFail} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/price-is-right-fail.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9449,6 +9496,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Romance Meme sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {romanceMeme} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/romance-meme.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9475,6 +9523,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Bone Crack sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {boneCrack} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/bone-crack.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9501,6 +9550,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Anime Wow sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {animeWow} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/anime-wow.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9527,6 +9577,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Yippee sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {yippee} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/yippee.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9553,6 +9604,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Loading Lag sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {loadingLag} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/loading-lag.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9579,6 +9631,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Wilhelm Scream sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {wilhelmScream} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/wilhelm-scream.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9605,6 +9658,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Mac Quack sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {macQuack} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/mac-quack.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9631,6 +9685,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Skedaddle sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {skedaddle} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/skedaddle.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9657,6 +9712,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Snapchat Notification sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {snapchatNotification} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/snapchat-notification.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9683,6 +9739,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Nelly Ahh sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {nellyAhh} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/nelly-ahh.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9709,6 +9766,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Sanctuary Guardian What sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {sanctuaryGuardianWhat} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/sanctuary-guardian-what.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9735,6 +9793,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Minecraft Hurt sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {minecraftHurt} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/minecraft-hurt.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9761,6 +9820,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Oh My God Vine sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {ohMyGodVine} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/oh-my-god-vine.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9787,6 +9847,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Illuminati Confirmed sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {illuminatiConfirmed} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/illuminati-confirmed.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9813,6 +9874,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Dramatic Boomer sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {dramaticBoomer} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/dramatic-boomer.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9839,6 +9901,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Triggered sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {triggered} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/triggered.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"
@@ -9865,6 +9928,7 @@ window.REMOTION_CATALOG = {
       "kind": "sound-effect",
       "description": "Official Record Scratch sound constant hosted on remotion.media for use with <Audio>.",
       "importHint": "import {recordScratch} from \"@remotion/sfx\";",
+      "audioUrl": "https://remotion.media/record-scratch.wav",
       "previewUrl": null,
       "motionUrl": null,
       "visual": "audio-waveform"

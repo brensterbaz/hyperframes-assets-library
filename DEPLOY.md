@@ -50,4 +50,4 @@ The machine endpoints allow cross-origin reads. Media paths are relative to the 
 Current verified snapshot:
 
 - HyperFrames: 403 catalog records, 253 motion previews, 19 playable sound effects, 28 production references, and 12 verified ecosystem sources at official catalog commit `74fadf69c464c0e0658bd7a6b740986fc3aceba8`.
-- Remotion: 190 browser records, including 125 official visual components, 22 official templates, 32 official sound constants, and 11 community libraries at official commit `1201aa5524b30a42d82aebcbf92a682b0522144a`.
+- Remotion: 190 browser records, including 125 official visual components, 22 starter-specific animated demonstrations, 32 playable official sound constants, and 11 community libraries at official commit `1201aa5524b30a42d82aebcbf92a682b0522144a`.
