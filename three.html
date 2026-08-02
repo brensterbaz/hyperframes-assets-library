@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b0f'/%3E%3Cpath d='m32 10 20 11v22L32 54 12 43V21Z' fill='none' stroke='%2369f5c6' stroke-width='3'/%3E%3Cpath d='m12 21 20 12 20-12M32 33v21' fill='none' stroke='%2369f5c6' stroke-width='3'/%3E%3C/svg%3E" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="An interactive Three.js specimen viewer and researched catalog of free 3D code, model, texture and HDRI libraries." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#070b0f" />
+    <title>Three.js Interactive Asset Atlas</title>
+    <link rel="alternate" type="application/json" href="three-catalog.json" title="Three.js structured catalog" />
+    <link rel="alternate" type="text/markdown" href="three-catalog.md" title="Three.js Obsidian document" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="three.css" />
+    <script type="importmap">{"imports":{"three":"/vendor/three/three.module.min.js","three/addons/":"/vendor/three/addons/"}}</script>
+  </head>
+  <body class="three-page">
+    <a class="skip-link" href="#studio">Skip to 3D studio</a>
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Three.js Interactive Asset Atlas home"><span class="wordmark-mark">3D</span><span>Asset Atlas</span></a>
+      <nav class="framework-tabs" aria-label="Framework catalogs">
+        <a href="/"><span>01</span> HyperFrames</a>
+        <a href="/remotion"><span>02</span> Remotion</a>
+        <a href="/three" aria-current="page"><span>03</span> Three.js</a>
+      </nav>
+      <nav class="section-nav" aria-label="Three.js document sections">
+        <a href="#studio">Studio</a><a href="#libraries">Code</a><a href="#assets">Assets</a><a href="#sources">Sources</a>
+      </nav>
+      <span class="edition">r185 · 02 Aug 2026</span>
+    </header>
+
+    <main id="top">
+      <section class="three-hero" aria-labelledby="three-title">
+        <div class="three-hero-grid" aria-hidden="true"></div>
+        <div class="three-hero-copy">
+          <p class="section-kicker">A live field guide to the 3D web</p>
+          <h1 id="three-title">Three<span>.</span>js<br><em>in motion</em></h1>
+          <p>Twenty-four real WebGL specimens you can orbit, zoom, pan, pause and restyle—followed by a researched map of free libraries, models, textures and HDRIs.</p>
+          <div class="three-actions"><a class="three-button primary" href="#studio">Enter the studio ↓</a><a class="three-button" href="https://threejs.org/docs/" target="_blank" rel="noreferrer">Official docs ↗</a></div>
+        </div>
+        <div class="three-hero-object" aria-hidden="true"><i></i><i></i><i></i><span>WEB<br>GL</span></div>
+        <div class="three-stats" aria-label="Three.js catalog totals">
+          <article><strong id="three-stat-specimens">24</strong><span>live specimens</span></article>
+          <article><strong id="three-stat-code">—</strong><span>code libraries</span></article>
+          <article><strong id="three-stat-assets">—</strong><span>asset sources</span></article>
+          <article><strong>r185</strong><span>runtime pin</span></article>
+        </div>
+      </section>
+
+      <section class="three-primer" aria-labelledby="primer-title">
+        <div><p class="section-kicker">Your controls</p><h2 id="primer-title">Treat the page like a tiny 3D lab.</h2></div>
+        <div class="three-control-legend">
+          <article><kbd>Drag</kbd><strong>Orbit</strong><p>Turn around the selected object.</p></article>
+          <article><kbd>Wheel</kbd><strong>Zoom</strong><p>Move the camera closer or farther.</p></article>
+          <article><kbd>Right drag</kbd><strong>Pan</strong><p>Reframe the object in space.</p></article>
+          <article><kbd>Buttons</kbd><strong>Inspect</strong><p>Pause, reset or expose the mesh.</p></article>
+        </div>
+      </section>
+
+      <section id="studio" class="three-studio" aria-labelledby="studio-title">
+        <div class="three-section-heading">
+          <div><p class="section-kicker">Interactive specimen studio</p><h2 id="studio-title">Move through the building blocks.</h2></div>
+          <p>Every tile loads a different live Three.js construction into the shared viewer. Nothing here is a fake thumbnail: the canvas is rendering the selected object now.</p>
+        </div>
+        <div class="three-workbench">
+          <div class="three-stage-shell">
+            <div class="three-stage-top"><span id="three-stage-index">01 / 24</span><span class="live-signal"><i></i> Live WebGL</span></div>
+            <div id="three-canvas" class="three-canvas" role="img" aria-label="Interactive Three.js scene. Drag to orbit, use the wheel to zoom, and right-drag to pan.">
+              <div class="three-loading"><i></i><span>Initializing renderer</span></div>
+              <div id="three-fallback" hidden>WebGL is unavailable in this browser. The research catalog remains usable below.</div>
+            </div>
+            <div class="three-stage-bottom"><div><span id="three-stage-category">Geometry</span><h3 id="three-stage-title">Box</h3><p id="three-stage-description">A rotating product block with crisp shadows.</p></div><code id="three-stage-api">BoxGeometry</code></div>
+            <div class="three-toolbar" aria-label="3D viewer controls">
+              <button id="three-pause" type="button" aria-pressed="false">Ⅱ Pause</button>
+              <button id="three-wireframe" type="button" aria-pressed="false">◇ Wireframe</button>
+              <button id="three-reset" type="button">↺ Reset view</button>
+              <label>Light <input id="three-light" type="range" min="0" max="2" value="1" step="0.05" /></label>
+            </div>
+            <div class="three-recipe"><pre><code id="three-recipe-code">import * as THREE from "three";</code></pre><button id="three-copy-recipe" type="button">Copy recipe</button><button id="three-copy-prompt" type="button">Copy prompt</button><a id="three-docs-link" href="https://threejs.org/docs/" target="_blank" rel="noreferrer">API docs ↗</a></div>
+          </div>
+          <div id="three-specimen-grid" class="three-specimen-grid" aria-label="Select a 3D specimen"></div>
+        </div>
+      </section>
+
+      <section id="libraries" class="three-ledger-section code-ledger" aria-labelledby="libraries-title">
+        <div class="three-section-heading"><div><p class="section-kicker">Free code ecosystem</p><h2 id="libraries-title">The engine is only the beginning.</h2></div><p>Frameworks, controls, animation, physics, shaders, pipelines, XR and data visualization. Licence signals are deliberately conservative and archived projects are labelled.</p></div>
+        <div class="three-search-row"><label><span>Search code</span><input id="three-library-search" type="search" placeholder="Try “physics”, “React”, “glTF”, “shader”…" /></label><span id="three-library-count">—</span></div>
+        <div id="three-library-filters" class="three-filter-row"></div>
+        <div id="three-library-grid" class="three-library-grid"></div>
+      </section>
+
+      <section id="assets" class="three-ledger-section asset-ledger" aria-labelledby="assets-title">
+        <div class="three-section-heading"><div><p class="section-kicker">Free content sources</p><h2 id="assets-title">Models, materials & worlds.</h2></div><p>These are places to find assets—not a licence shortcut. CC0 sources are the easiest to reuse; repositories marked “varies” require checking the individual model or texture.</p></div>
+        <div id="three-asset-grid" class="three-asset-grid"></div>
+      </section>
+
+      <section id="sources" class="three-ledger-section three-sources" aria-labelledby="sources-title">
+        <div class="three-section-heading"><div><p class="section-kicker">Research method</p><h2 id="sources-title">Free is a licence, not a vibe.</h2></div><p>The audit starts from official repositories and documentation, checks repository licence metadata, and separates code packages from asset-hosting sites. Recheck before production use: ownership and terms can change.</p></div>
+        <div class="three-source-notes"><article><span>01</span><h3>Runtime</h3><p>This page pins Three.js r185 and vendors the module plus OrbitControls into the deployment.</p></article><article><span>02</span><h3>Interaction</h3><p>OrbitControls maps left-drag to orbit, wheel to zoom and right-drag to pan.</p></article><article><span>03</span><h3>Reuse</h3><p>Each code and asset source has a copyable setup action or research prompt, source link and licence signal.</p></article></div>
+        <aside class="three-machine" aria-labelledby="three-machine-title"><div><p class="section-kicker">Hermes · Obsidian · Mission Control</p><h3 id="three-machine-title">Three.js ingestion ready</h3><p>Stable IDs, API names, source links, licence signals, setup commands and reusable prompts are emitted by the same build as this page.</p></div><div class="three-machine-links"><a href="three-catalog.json"><span>Structured data</span><strong>three-catalog.json ↗</strong></a><a href="three-catalog.md"><span>Obsidian import</span><strong>three-catalog.md ↗</strong></a><a href="llms.txt"><span>Framework router</span><strong>llms.txt ↗</strong></a><a href="three-health.json"><span>Build health</span><strong>three-health.json ↗</strong></a></div></aside>
+      </section>
+    </main>
+    <footer><p>Three.js Interactive Asset Atlas · independent research document · generated 02 Aug 2026</p><a href="#top">Back to top ↑</a></footer>
+    <div id="three-toast" role="status" aria-live="polite">Copied</div>
+    <script src="three-data.js"></script>
+    <script type="module" src="three-atlas.js"></script>
+  </body>
+</html>

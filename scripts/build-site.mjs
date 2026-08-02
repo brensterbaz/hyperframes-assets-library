@@ -9,6 +9,13 @@ import {
   remotionLlmsSection,
   remotionMarkdown,
 } from "./remotion-catalog.mjs";
+import {
+  buildThreeBrowserData,
+  buildThreeIngestionCatalog,
+  loadThreeResearch,
+  threeLlmsSection,
+  threeMarkdown,
+} from "./three-catalog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -320,6 +327,8 @@ const ecosystemData = {
 };
 const remotionBrowser = buildRemotionBrowserData(loadRemotionResearch(root));
 const remotionCatalog = buildRemotionIngestionCatalog(remotionBrowser);
+const threeBrowser = buildThreeBrowserData(loadThreeResearch(root));
+const threeCatalog = buildThreeIngestionCatalog(threeBrowser);
 validateMedia(catalog);
 validateMedia(remotionCatalog);
 
@@ -346,6 +355,15 @@ const frameworkIndex = {
       health: "/remotion-health.json",
       stats: remotionCatalog.stats,
     },
+    {
+      id: "three",
+      title: threeCatalog.title,
+      interactive: "/three",
+      catalog: "/three-catalog.json",
+      markdown: "/three-catalog.md",
+      health: "/three-health.json",
+      stats: threeCatalog.stats,
+    },
   ],
 };
 
@@ -364,8 +382,19 @@ const generated = {
     remotionVersion: remotionCatalog.remotionVersion,
     stats: remotionCatalog.stats,
   }, null, 2)}\n`,
+  "three-data.js": `window.THREE_ATLAS = ${JSON.stringify(threeBrowser, null, 2)};\n`,
+  "three-catalog.json": `${JSON.stringify(threeCatalog, null, 2)}\n`,
+  "three-catalog.md": threeMarkdown(threeCatalog),
+  "three-health.json": `${JSON.stringify({
+    ok: true,
+    schemaVersion: threeCatalog.schemaVersion,
+    generatedAt: threeCatalog.generatedAt,
+    officialCommit: threeCatalog.officialCommit,
+    threeVersion: threeCatalog.threeVersion,
+    stats: threeCatalog.stats,
+  }, null, 2)}\n`,
   "atlas.json": `${JSON.stringify(frameworkIndex, null, 2)}\n`,
-  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}`,
+  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}\n${threeLlmsSection(threeCatalog)}`,
   "health.json": `${JSON.stringify({
     ok: true,
     schemaVersion: catalog.schemaVersion,
@@ -376,7 +405,7 @@ const generated = {
   "manifest.webmanifest": `${JSON.stringify({
     name: "Video Asset Atlas",
     short_name: "Asset Atlas",
-    description: "Visual and machine-readable component catalogs for HyperFrames and Remotion.",
+    description: "Visual and machine-readable component catalogs for HyperFrames, Remotion and Three.js.",
     start_url: "/",
     display: "standalone",
     background_color: "#eeeae0",
@@ -395,18 +424,26 @@ fs.mkdirSync(dist, { recursive: true });
 for (const file of [
   "index.html", "styles.css", "app.js", "data.js", "preview.png",
   "remotion.html", "remotion.css", "remotion.js",
+  "three.html", "three.css", "three-atlas.js",
   ...Object.keys(generated),
 ]) {
   fs.copyFileSync(path.join(root, file), path.join(dist, file));
 }
 fs.cpSync(path.join(root, "assets"), path.join(dist, "assets"), { recursive: true });
+const threeVendor = path.join(dist, "vendor", "three");
+fs.mkdirSync(path.join(threeVendor, "addons", "controls"), { recursive: true });
+fs.copyFileSync(path.join(root, "node_modules", "three", "build", "three.module.min.js"), path.join(threeVendor, "three.module.min.js"));
+fs.copyFileSync(path.join(root, "node_modules", "three", "build", "three.core.min.js"), path.join(threeVendor, "three.core.min.js"));
+fs.copyFileSync(path.join(root, "node_modules", "three", "examples", "jsm", "controls", "OrbitControls.js"), path.join(threeVendor, "addons", "controls", "OrbitControls.js"));
 
 console.log(JSON.stringify({
   output: dist,
-  frameworks: 2,
+  frameworks: 3,
   hyperframesItems: catalog.stats.items,
   hyperframesMotionPreviews: catalog.stats.motionPreviews,
   remotionItems: remotionCatalog.stats.items,
   remotionOfficialComponents: remotionCatalog.stats.officialComponents,
+  threeItems: threeCatalog.stats.items,
+  threeSpecimens: threeCatalog.stats.specimens,
   copiedMediaFiles: fs.readdirSync(path.join(dist, "assets"), { recursive: true }).length,
 }, null, 2));

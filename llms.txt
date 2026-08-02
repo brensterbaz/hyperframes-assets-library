@@ -23,3 +23,11 @@ The official registry is complete at commit 74fadf69c464c0e0658bd7a6b740986fc3ac
 - [Remotion structured catalog](/remotion-catalog.json): Preferred source for Mission Control and programmatic ingestion; 190 stable records.
 - [Remotion Obsidian document](/remotion-catalog.md): Markdown with YAML frontmatter, install hints, license signals and media links.
 - [Remotion health manifest](/remotion-health.json): Snapshot commit, package version and verified counts.
+
+
+# Three.js Interactive Asset Atlas
+
+- [Interactive Three.js atlas](/three): Orbit, zoom, pan and inspect 24 live specimens.
+- [Three.js structured catalog](/three-catalog.json): 76 records for agents and databases.
+- [Three.js Obsidian document](/three-catalog.md): Markdown with source links, setup commands, prompts and licence signals.
+- [Three.js health](/three-health.json): Version and count manifest.

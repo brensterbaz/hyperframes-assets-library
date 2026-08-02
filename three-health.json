@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-08-02",
+  "officialCommit": "npm:three@0.185.1",
+  "threeVersion": "0.185.1",
+  "stats": {
+    "items": 76,
+    "specimens": 24,
+    "codeLibraries": 42,
+    "assetLibraries": 10
+  }
+}

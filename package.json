@@ -3,9 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Deployable visual and machine-readable atlas of HyperFrames assets.",
+  "description": "Deployable visual and machine-readable atlas of HyperFrames, Remotion and Three.js assets.",
   "scripts": {
     "build": "node scripts/build-site.mjs",
     "preview": "npx --yes serve dist -l 4177"
+  },
+  "dependencies": {
+    "three": "0.185.1"
   }
 }

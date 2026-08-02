@@ -45,6 +45,20 @@
         "cachedOfficialPreviews": 97,
         "motionClips": 11
       }
+    },
+    {
+      "id": "three",
+      "title": "Three.js Interactive Asset Atlas",
+      "interactive": "/three",
+      "catalog": "/three-catalog.json",
+      "markdown": "/three-catalog.md",
+      "health": "/three-health.json",
+      "stats": {
+        "items": 76,
+        "specimens": 24,
+        "codeLibraries": 42,
+        "assetLibraries": 10
+      }
     }
   ]
 }

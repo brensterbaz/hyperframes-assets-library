@@ -3,3 +3,5 @@ dist/
 .DS_Store
 .vercel
 output/
+node_modules/
+.playwright-cli/

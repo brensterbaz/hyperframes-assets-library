@@ -1,8 +1,8 @@
 # Video Asset Atlas
 
-**Live atlas:** [HyperFrames](https://hyperframes-assets-library.vercel.app) · [Remotion](https://hyperframes-assets-library.vercel.app/remotion)
+**Live atlas:** [HyperFrames](https://hyperframes-assets-library.vercel.app) · [Remotion](https://hyperframes-assets-library.vercel.app/remotion) · [Three.js](https://hyperframes-assets-library.vercel.app/three)
 
-This project is a visual, searchable reference for reusable video components. The HyperFrames and Remotion catalogs share one deployable site and switch through the framework tabs in the header. Preview imagery, motion clips, and sample audio are cached locally.
+This project is a visual, searchable reference for reusable video and 3D components. The HyperFrames, Remotion and Three.js catalogs share one deployable site and switch through the framework tabs in the header. Preview imagery, motion clips, sample audio and the Three.js runtime are cached locally.
 
 The directory is also a production-ready Vercel project. See [DEPLOY.md](DEPLOY.md) for deployment settings and the Hermes, Obsidian and Mission Control ingestion endpoints.
 
@@ -30,6 +30,17 @@ The official catalog is complete for the pinned commit. The community section is
 - Sound cards stream the exact URLs exported by `@remotion/sfx`, provide explicit play/stop controls, and stop the previous effect when a new one begins.
 
 The browser contains 190 Remotion records in total. Research methodology, license signals, and source pins are documented in [`research/remotion-method.md`](research/remotion-method.md).
+
+## Three.js scope
+
+- Three.js `0.185.1` is pinned and vendored into the static build with the official `OrbitControls` addon.
+- 24 live procedural WebGL specimens cover geometry, materials, particles, lines, instancing, groups and vertex animation.
+- Every specimen supports drag-to-orbit, wheel zoom, right-drag pan, camera reset, pause, wireframe and light-level controls.
+- 42 researched free code libraries cover React, Vue, Svelte, XR, animation, physics, shaders, geometry, glTF pipelines, avatars and data visualization.
+- 10 model, material, texture and HDRI sources are cataloged separately, with CC0 and per-asset licence signals kept explicit.
+- All 76 records include stable ingestion IDs and reusable prompts; code libraries also include copyable setup commands.
+
+The specimens use generated geometry instead of redistributing third-party model files. See [`research/three-sources.json`](research/three-sources.json) for the source and licence ledger.
 
 ## Rebuild
 
@@ -63,5 +74,10 @@ npm run build
 - [Remotion Bits](https://github.com/av/remotion-bits)
 - [Remotion Animated](https://github.com/stefanwittwer/remotion-animated)
 - [Video Shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+- [Official Three.js repository](https://github.com/mrdoob/three.js)
+- [Three.js documentation](https://threejs.org/docs/)
+- [React Three Fiber](https://github.com/pmndrs/react-three-fiber)
+- [Poly Haven](https://polyhaven.com/)
+- [ambientCG](https://ambientcg.com/)
 
 License guidance in the document is a research note, not legal advice. Recheck the source repository before reuse.

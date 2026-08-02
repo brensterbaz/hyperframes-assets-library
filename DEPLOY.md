@@ -39,7 +39,10 @@ Production URL: [hyperframes-assets-library.vercel.app](https://hyperframes-asse
 | Remotion / Mission Control | `https://hyperframes-assets-library.vercel.app/api/remotion/catalog` | Structured JSON catalog |
 | Remotion / Obsidian | `https://hyperframes-assets-library.vercel.app/remotion/obsidian` | Markdown with YAML frontmatter |
 | Remotion / monitoring | `https://hyperframes-assets-library.vercel.app/api/remotion/health` | JSON status and counts |
-| Human review | `https://hyperframes-assets-library.vercel.app/` and `/remotion` | Interactive visual atlases |
+| Three.js / Mission Control | `https://hyperframes-assets-library.vercel.app/api/three/catalog` | Structured JSON catalog |
+| Three.js / Obsidian | `https://hyperframes-assets-library.vercel.app/three/obsidian` | Markdown with YAML frontmatter |
+| Three.js / monitoring | `https://hyperframes-assets-library.vercel.app/api/three/health` | JSON status and counts |
+| Human review | `https://hyperframes-assets-library.vercel.app/`, `/remotion` and `/three` | Interactive visual atlases |
 
 The machine endpoints allow cross-origin reads. Media paths are relative to the deployment origin. Every record has a stable `id`, `collection`, `kind`, `licenseSignal`, source URL, and any available poster, motion, or audio URL.
 
