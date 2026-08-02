@@ -338,6 +338,44 @@
     </div>`;
   }
 
+  function projectVisualFamily(name) {
+    const value = name.toLowerCase();
+    if (/cloud-render/.test(value)) return "cloud";
+    if (/frame-md|storyboard/.test(value)) return "storyboard";
+    if (/timeline/.test(value)) return "timeline";
+    if (/sfx|music/.test(value)) return "audio";
+    if (/spacex/.test(value)) return "space";
+    if (/texture|vfx/.test(value)) return "vfx";
+    if (/website/.test(value)) return "website";
+    if (/paper|pr-to-video|claude-edit/.test(value)) return "document";
+    if (/lesson/.test(value)) return "learning";
+    if (/shorts/.test(value)) return "short";
+    if (/golden-ratio|sizzle|variables/.test(value)) return "motion";
+    return "product";
+  }
+
+  function projectVisual(name, type, index) {
+    const title = humanize(name);
+    const family = projectVisualFamily(name);
+    const mark = title.split(/\s+/).slice(0, 2).map((word) => word[0]).join("").toUpperCase();
+    const familyLabel = ({product:"product proof",document:"document story",cloud:"cloud render",storyboard:"storyboard",timeline:"timeline system",audio:"music + sound",space:"space launch",vfx:"visual effects",website:"website capture",learning:"learning module",short:"vertical short",motion:"motion study"})[family];
+    const scenes = {
+      product: `<div class="project-browser"><span></span><div><strong>${esc(mark)}</strong><i></i><i></i><b>LAUNCH</b></div></div><i class="project-cursor"></i>`,
+      document: `<div class="project-paper"><span>README.MD</span><strong>${esc(mark)}</strong><i></i><i></i><i></i></div><div class="project-diff"><b>+ 28</b><b>− 04</b></div>`,
+      cloud: `<div class="project-cloud-shape">CLOUD</div><div class="project-cloud-node">HTML</div><div class="project-cloud-node">MP4</div><i class="project-cloud-route"></i>`,
+      storyboard: `<div class="project-board"><i><b>01</b></i><i><b>02</b></i><i><b>03</b></i><span></span></div><strong class="project-board-mark">${esc(mark)}</strong>`,
+      timeline: `<div class="project-timeline"><i></i><i></i><i></i><i></i><b></b></div><div class="project-timecode">00:12:18</div>`,
+      audio: `<div class="project-wave">${Array.from({length:24},(_,bar)=>`<i style="--wave:${18+((bar*17+index*11)%72)}%"></i>`).join("")}</div><div class="project-disc"><strong>${esc(mark)}</strong></div>`,
+      space: `<div class="project-planet"></div><div class="project-rocket"><i></i></div><div class="project-stars"><i></i><i></i><i></i><i></i></div>`,
+      vfx: `<div class="project-vfx-orb"></div><div class="project-vfx-grid"></div><strong class="project-vfx-mark">${esc(mark)} / FX</strong>`,
+      website: `<div class="project-site"><span></span><div class="project-site-hero"><strong>${esc(mark)}</strong><i></i></div><div class="project-site-cards"><i></i><i></i><i></i></div></div>`,
+      learning: `<div class="project-lesson"><span>LESSON 05</span><strong>${esc(mark)}</strong><i></i><i></i><i></i></div><div class="project-progress">72%</div>`,
+      short: `<div class="project-phone"><strong>${esc(mark)}</strong><span>WATCH THIS</span><i></i><i></i></div><div class="project-short-ui"><i>♥</i><i>↗</i></div>`,
+      motion: `<div class="project-motion-shapes"><i></i><i></i><i></i></div><strong class="project-motion-ratio">1.618</strong><div class="project-motion-line"></div>`
+    };
+    return `<div class="project-visual project-visual-${family} project-visual-${esc(type)}" style="--project-order:${index}" role="img" aria-label="Representative animated ${esc(familyLabel)} scene for ${esc(title)}"><div class="project-visual-stage" aria-hidden="true">${scenes[family]}</div><span class="project-visual-label">Representative project scene · ${esc(familyLabel)}</span><span class="project-visual-frame">F${String(index * 23 + (type === "launch" ? 24 : 312)).padStart(3,"0")}</span></div>`;
+  }
+
   function motionCard(item) {
     return `<article class="community-card${item.video ? " has-motion" : ""}">
       ${communityVisual(item)}
@@ -354,7 +392,7 @@
 
   function renderCommunity() {
     $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card">${ecosystemVisual(repo, index)}<div class="repo-card-copy"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p>${repo.stars || repo.popularitySignal ? `<div class="repo-popularity"><strong>${repo.stars ? `★ ${fmtStars(repo.stars)}` : "Curated"}</strong><span>${esc(repo.popularitySignal || `Researched ${repo.lastPush || "2026"}`)}</span></div>` : ""}<span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div></article>`).join("");
-    const projectCard = (name, type) => {
+    const projectCard = (name, type, index) => {
       const title = humanize(name);
       const launch = type === "launch";
       const sourceUrl = launch
@@ -363,10 +401,10 @@
       const prompt = launch
         ? `Study the “${title}” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, use deterministic seek-safe animation, and run npm run check.`
         : `Use the “${title}” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.`;
-      return `<article class="project-reference-card"><span>${launch ? "Launch reference" : "Learning reference"}</span><h5>${esc(title)}</h5><div><button type="button" data-copy="${esc(prompt)}">Copy prompt</button><a href="${esc(sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></article>`;
+      return `<article class="project-reference-card">${projectVisual(name, type, index)}<div class="project-reference-copy"><span>${String(index + 1).padStart(2,"0")} · ${launch ? "Launch reference" : "Learning reference"}</span><h5>${esc(title)}</h5><div><button type="button" data-copy="${esc(prompt)}">Copy prompt</button><a href="${esc(sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></div></article>`;
     };
-    $("#launch-project-grid").innerHTML = data.launchProjects.map((name) => projectCard(name, "launch")).join("");
-    $("#student-project-grid").innerHTML = data.studentProjects.map((name) => projectCard(name, "student")).join("");
+    $("#launch-project-grid").innerHTML = data.launchProjects.map((name, index) => projectCard(name, "launch", index)).join("");
+    $("#student-project-grid").innerHTML = data.studentProjects.map((name, index) => projectCard(name, "student", index)).join("");
     $("#motion-grid").innerHTML = data.motionLibrary.map(motionCard).join("");
     $("#education-grid").innerHTML = data.education.map((item) => simpleCommunityCard(item, "Educational template")).join("");
     $("#prompt-grid").innerHTML = data.promptBank.map((item) => simpleCommunityCard(item, "Prompt recipe")).join("");
