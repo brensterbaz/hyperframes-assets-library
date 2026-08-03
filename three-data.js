@@ -1746,7 +1746,7 @@ window.THREE_ATLAS = {
       "visual": "model",
       "license": "CC0",
       "description": "Downloadable, web-ready CC0 assets curated for React Three Fiber and Three.js projects.",
-      "url": "https://market.pmnd.rs/",
+      "url": "https://github.com/pmndrs/market",
       "stars": 281,
       "lastPush": "2024-02-21",
       "popularitySignal": "281 GitHub stars · purpose-built for R3F",

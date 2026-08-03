@@ -88,6 +88,13 @@ for (const repo of loadBrowserData("ecosystem-data.js", "VIDEO_ECOSYSTEM").hyper
 for (const repo of remotion.repositories) {
   auditPreview("remotion-library", repo.title, repo.previewUrl, repo.motionUrl);
 }
+// Effect-name accuracy (offline guard; full URL validation is `npm run check:links`).
+const effectNames = new Set(remotion.items.filter((i) => i.collection === "effects").map((i) => i.name));
+expect(!effectNames.has("translate"), "Non-existent 'translate' effect is back — Remotion ships uv-translate and xy-translate, not translate");
+for (const name of ["uv-translate", "xy-translate"]) {
+  expect(effectNames.has(name), `Missing real Remotion effect: ${name}`);
+}
+
 const coverageLine = Object.entries(coverage).map(([k, v]) => `${k} ${v.real}/${v.total}`).join(" · ");
 console.log(`Community preview coverage: ${coverageLine}`);
 

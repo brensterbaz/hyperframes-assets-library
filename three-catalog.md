@@ -1663,7 +1663,7 @@ Downloadable, web-ready CC0 assets curated for React Three Fiber and Three.js pr
 - GitHub stars at research date: 281
 - Last push observed: 2024-02-21
 - Adoption signal: 281 GitHub stars · purpose-built for R3F
-- Source: [open source](https://market.pmnd.rs/)
+- Source: [open source](https://github.com/pmndrs/market)
 - Reuse prompt: Find a models · hdris · textures asset on pmndrs Market for [SCENE]. Confirm the individual asset’s current licence (CC0), download the smallest suitable format, optimize it for web delivery, preserve attribution metadata when required, and load it with the appropriate Three.js loader.
 
 ## Open Source 3D Assets
