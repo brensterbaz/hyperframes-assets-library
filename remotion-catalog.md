@@ -2586,6 +2586,7 @@ Reusable intros, text effects, transitions and complete video scenes with docume
 - Kind: `community-library`
 - Install: `git clone https://github.com/reactvideoeditor/clippkit.git`
 - License signal: MIT
+- Preview: [open still](/assets/remotion/community/clippkit.png)
 - Source: [GitHub](https://github.com/reactvideoeditor/clippkit)
 - Reuse prompt: Use Clippkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Hero Intros, Split-screen Layouts, Text Effects), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2597,6 +2598,7 @@ Deterministic, prop-driven text, background and composite launch scenes distribu
 - Kind: `community-library`
 - Install: `npm install @curvable/motion remotion react`
 - License signal: MIT
+- Preview: [open still](/assets/remotion/community/curvable-motion.gif)
 - Source: [GitHub](https://github.com/Curvable/motion)
 - Reuse prompt: Use Curvable Motion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Typewriter, Cascading Text, Grainient), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2608,6 +2610,7 @@ Agent-driven video editor kit with 25 reusable components and 10 ready-made comp
 - Kind: `community-library`
 - Install: `git clone https://github.com/Hainrixz/editor-pro-max.git`
 - License signal: MIT; Remotion and dependencies retain their own terms
+- Preview: [open still](/assets/remotion/community/editor-pro-max.png)
 - Source: [GitHub](https://github.com/Hainrixz/editor-pro-max)
 - Reuse prompt: Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2622,6 +2625,7 @@ Highly adopted AI-native Remotion workspace with reusable components, branded th
 - Adoption signal: 1.9K GitHub stars · active Jul 2026
 - Install: `git clone https://github.com/digitalsamba/claude-code-video-toolkit.git`
 - License signal: MIT; Remotion retains its own terms
+- Preview: [open still](/assets/remotion/community/claude-code-video-toolkit.gif)
 - Source: [GitHub](https://github.com/digitalsamba/claude-code-video-toolkit)
 - Reuse prompt: Use Claude Code Video Toolkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Product Demo, Sprint Review, Glitch Transition), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2636,6 +2640,7 @@ Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube
 - Adoption signal: 1.3K GitHub stars · established short-form workflow
 - Install: `git clone https://github.com/gyoridavid/short-video-maker.git`
 - License signal: MIT; generated media terms vary
+- Preview: [open still](/assets/remotion/community/short-video-maker.jpg)
 - Source: [GitHub](https://github.com/gyoridavid/short-video-maker)
 - Reuse prompt: Use Short Video Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok Short, Instagram Reel, YouTube Short), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2664,6 +2669,7 @@ Installable motion-design knowledge covering kinetic typography, data visualizat
 - Adoption signal: 327 GitHub stars · active Jun 2026
 - Install: `npx skills add iart-ai/motion-skills`
 - License signal: MIT
+- Preview: [open still](/assets/remotion/community/motion-skills.gif)
 - Source: [GitHub](https://github.com/iart-ai/motion-skills)
 - Reuse prompt: Use Motion Skills to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Kinetic Type, Data Viz, Explainer), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2678,6 +2684,7 @@ Agent-driven launch suite producing logo reveals, product demos, launch films, s
 - Adoption signal: 203 GitHub stars · active Jul 2026
 - Install: `git clone https://github.com/ucsandman/marketing-studio.git`
 - License signal: MIT; Blender and Remotion dependencies retain their own terms
+- Preview: [open still](/assets/remotion/community/marketing-studio.gif)
 - Source: [GitHub](https://github.com/ucsandman/marketing-studio)
 - Reuse prompt: Use Marketing Studio to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Logo Reveal, Product Demo, Launch Video), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2720,6 +2727,7 @@ Fast-growing set of production-oriented Remotion 4 templates for SaaS, text anim
 - Adoption signal: 67 templates · active Apr 2026
 - Install: `git clone https://github.com/locomotion-pro/locomotion.git`
 - License signal: No license detected; verify every template before reuse
+- Preview: [open still](/assets/remotion/community/locomotion.gif)
 - Source: [GitHub](https://github.com/locomotion-pro/locomotion)
 - Reuse prompt: Use Locomotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Hero, Product Tour, Data Viz), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2748,5 +2756,6 @@ Current 4K narrated-video system with a manifest asset engine, word-level subtit
 - Adoption signal: 1.5K GitHub stars · active Aug 2026
 - Install: `git clone https://github.com/Agents365-ai/video-podcast-maker.git`
 - License signal: No detected SPDX licence; verify before reuse
+- Preview: [open still](/assets/remotion/community/video-podcast-maker.gif)
 - Source: [GitHub](https://github.com/Agents365-ai/video-podcast-maker)
 - Reuse prompt: Use Video Podcast Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Video Podcast, 4K Narration, Word Captions), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.

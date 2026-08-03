@@ -13,21 +13,111 @@
       "title": "Core renderables",
       "package": "remotion",
       "items": [
-        {"name":"absolute-fill","symbol":"AbsoluteFill","title":"<AbsoluteFill>","description":"A full-canvas absolute layer for stacking backgrounds, media and overlays.","visual":"layers"},
-        {"name":"composition","symbol":"Composition","title":"<Composition>","description":"Registers a renderable video with dimensions, frame rate, duration and default props.","visual":"composition"},
-        {"name":"folder","symbol":"Folder","title":"<Folder>","description":"Groups compositions in the Remotion Studio sidebar.","visual":"folder"},
-        {"name":"freeze","symbol":"Freeze","title":"<Freeze>","description":"Holds child content on one selected frame while the parent timeline continues.","visual":"freeze"},
-        {"name":"html-in-canvas","symbol":"HtmlInCanvas","title":"<HtmlInCanvas>","description":"Draws DOM content into a canvas so shader and canvas effects can be applied.","visual":"canvas"},
-        {"name":"iframe","symbol":"IFrame","title":"<IFrame>","description":"Renders an iframe while integrating its load lifecycle with deterministic rendering.","visual":"iframe"},
-        {"name":"img","symbol":"Img","title":"<Img>","description":"Render-aware image component that waits for the source before capturing a frame.","visual":"image"},
-        {"name":"canvas-image","symbol":"CanvasImage","title":"<CanvasImage>","description":"Renders an image into a canvas and accepts the official canvas effect pipeline.","visual":"canvas-image"},
-        {"name":"loop","symbol":"Loop","title":"<Loop>","description":"Repeats child content for a fixed duration or across the remaining composition.","visual":"loop"},
-        {"name":"offthread-video","symbol":"OffthreadVideo","title":"<OffthreadVideo>","description":"Decodes video outside the browser tab for frame-accurate rendering.","visual":"video"},
-        {"name":"animated-image","symbol":"AnimatedImage","title":"<AnimatedImage>","description":"Displays animated GIF, AVIF or WebP media synchronized to the composition timeline.","visual":"animated-image"},
-        {"name":"sequence","symbol":"Sequence","title":"<Sequence>","description":"Offsets and limits child content on the parent timeline.","visual":"sequence"},
-        {"name":"series","symbol":"Series","title":"<Series>","description":"Places multiple scenes one after another with optional overlaps.","visual":"series"},
-        {"name":"still","symbol":"Still","title":"<Still>","description":"Registers a renderable single-frame image composition.","visual":"still"},
-        {"name":"interactive","symbol":"Interactive","title":"Interactive.*","description":"Adds timeline-aware DOM primitives with Studio-editable timing and schemas.","visual":"interactive"}
+        {
+          "name": "absolute-fill",
+          "symbol": "AbsoluteFill",
+          "title": "<AbsoluteFill>",
+          "description": "A full-canvas absolute layer for stacking backgrounds, media and overlays.",
+          "visual": "layers"
+        },
+        {
+          "name": "composition",
+          "symbol": "Composition",
+          "title": "<Composition>",
+          "description": "Registers a renderable video with dimensions, frame rate, duration and default props.",
+          "visual": "composition"
+        },
+        {
+          "name": "folder",
+          "symbol": "Folder",
+          "title": "<Folder>",
+          "description": "Groups compositions in the Remotion Studio sidebar.",
+          "visual": "folder"
+        },
+        {
+          "name": "freeze",
+          "symbol": "Freeze",
+          "title": "<Freeze>",
+          "description": "Holds child content on one selected frame while the parent timeline continues.",
+          "visual": "freeze"
+        },
+        {
+          "name": "html-in-canvas",
+          "symbol": "HtmlInCanvas",
+          "title": "<HtmlInCanvas>",
+          "description": "Draws DOM content into a canvas so shader and canvas effects can be applied.",
+          "visual": "canvas"
+        },
+        {
+          "name": "iframe",
+          "symbol": "IFrame",
+          "title": "<IFrame>",
+          "description": "Renders an iframe while integrating its load lifecycle with deterministic rendering.",
+          "visual": "iframe"
+        },
+        {
+          "name": "img",
+          "symbol": "Img",
+          "title": "<Img>",
+          "description": "Render-aware image component that waits for the source before capturing a frame.",
+          "visual": "image"
+        },
+        {
+          "name": "canvas-image",
+          "symbol": "CanvasImage",
+          "title": "<CanvasImage>",
+          "description": "Renders an image into a canvas and accepts the official canvas effect pipeline.",
+          "visual": "canvas-image"
+        },
+        {
+          "name": "loop",
+          "symbol": "Loop",
+          "title": "<Loop>",
+          "description": "Repeats child content for a fixed duration or across the remaining composition.",
+          "visual": "loop"
+        },
+        {
+          "name": "offthread-video",
+          "symbol": "OffthreadVideo",
+          "title": "<OffthreadVideo>",
+          "description": "Decodes video outside the browser tab for frame-accurate rendering.",
+          "visual": "video"
+        },
+        {
+          "name": "animated-image",
+          "symbol": "AnimatedImage",
+          "title": "<AnimatedImage>",
+          "description": "Displays animated GIF, AVIF or WebP media synchronized to the composition timeline.",
+          "visual": "animated-image"
+        },
+        {
+          "name": "sequence",
+          "symbol": "Sequence",
+          "title": "<Sequence>",
+          "description": "Offsets and limits child content on the parent timeline.",
+          "visual": "sequence"
+        },
+        {
+          "name": "series",
+          "symbol": "Series",
+          "title": "<Series>",
+          "description": "Places multiple scenes one after another with optional overlaps.",
+          "visual": "series"
+        },
+        {
+          "name": "still",
+          "symbol": "Still",
+          "title": "<Still>",
+          "description": "Registers a renderable single-frame image composition.",
+          "visual": "still"
+        },
+        {
+          "name": "interactive",
+          "symbol": "Interactive",
+          "title": "Interactive.*",
+          "description": "Adds timeline-aware DOM primitives with Studio-editable timing and schemas.",
+          "visual": "interactive"
+        }
       ]
     },
     {
@@ -35,101 +125,796 @@
       "title": "Media components",
       "package": "@remotion/media",
       "items": [
-        {"name":"video","symbol":"Video","title":"<Video>","description":"WebCodecs-based video playback with trimming, timing, playback-rate and volume controls.","visual":"video"},
-        {"name":"audio","symbol":"Audio","title":"<Audio>","description":"WebCodecs-based audio playback synchronized to frames with trim and volume controls.","visual":"audio"}
+        {
+          "name": "video",
+          "symbol": "Video",
+          "title": "<Video>",
+          "description": "WebCodecs-based video playback with trimming, timing, playback-rate and volume controls.",
+          "visual": "video"
+        },
+        {
+          "name": "audio",
+          "symbol": "Audio",
+          "title": "<Audio>",
+          "description": "WebCodecs-based audio playback synchronized to frames with trim and volume controls.",
+          "visual": "audio"
+        }
       ]
     },
     {
       "id": "integrations",
       "title": "Visual integrations",
       "items": [
-        {"name":"animated-emoji","symbol":"AnimatedEmoji","title":"<AnimatedEmoji>","package":"@remotion/animated-emoji","description":"Renders Google Fonts animated emoji as frame-synchronized Remotion content.","visual":"emoji"},
-        {"name":"gif","symbol":"Gif","title":"<Gif>","package":"@remotion/gif","description":"Decodes GIF animations in sync with the video timeline.","visual":"gif"},
-        {"name":"lottie","symbol":"Lottie","title":"<Lottie>","package":"@remotion/lottie","description":"Embeds Lottie JSON animations and maps them to Remotion frames.","visual":"lottie"},
-        {"name":"rive-canvas","symbol":"RemotionRiveCanvas","title":"<RemotionRiveCanvas>","package":"@remotion/rive","description":"Renders Rive state-machine animation synchronized with the current frame.","visual":"rive"},
-        {"name":"three-canvas","symbol":"ThreeCanvas","title":"<ThreeCanvas>","package":"@remotion/three","description":"Hosts React Three Fiber scenes using Remotion dimensions, timing and rendering.","visual":"three"},
-        {"name":"camera-motion-blur","symbol":"CameraMotionBlur","title":"<CameraMotionBlur>","package":"@remotion/motion-blur","description":"Samples adjacent frames to simulate camera motion blur.","visual":"motion-blur"},
-        {"name":"trail","symbol":"Trail","title":"<Trail>","package":"@remotion/motion-blur","description":"Creates repeated temporal copies behind animated content.","visual":"trail"},
-        {"name":"light-leak","symbol":"LightLeak","title":"<LightLeak>","package":"@remotion/light-leaks","description":"Adds a photographic light-leak overlay; the package is deprecated in favor of the effects API.","visual":"light-leak","deprecated":true},
-        {"name":"rounded-text-box","symbol":"createRoundedTextBox","title":"createRoundedTextBox()","package":"@remotion/rounded-text-box","description":"Computes a smoothly rounded multi-line box path behind text.","visual":"rounded-text"}
+        {
+          "name": "animated-emoji",
+          "symbol": "AnimatedEmoji",
+          "title": "<AnimatedEmoji>",
+          "package": "@remotion/animated-emoji",
+          "description": "Renders Google Fonts animated emoji as frame-synchronized Remotion content.",
+          "visual": "emoji"
+        },
+        {
+          "name": "gif",
+          "symbol": "Gif",
+          "title": "<Gif>",
+          "package": "@remotion/gif",
+          "description": "Decodes GIF animations in sync with the video timeline.",
+          "visual": "gif"
+        },
+        {
+          "name": "lottie",
+          "symbol": "Lottie",
+          "title": "<Lottie>",
+          "package": "@remotion/lottie",
+          "description": "Embeds Lottie JSON animations and maps them to Remotion frames.",
+          "visual": "lottie"
+        },
+        {
+          "name": "rive-canvas",
+          "symbol": "RemotionRiveCanvas",
+          "title": "<RemotionRiveCanvas>",
+          "package": "@remotion/rive",
+          "description": "Renders Rive state-machine animation synchronized with the current frame.",
+          "visual": "rive"
+        },
+        {
+          "name": "three-canvas",
+          "symbol": "ThreeCanvas",
+          "title": "<ThreeCanvas>",
+          "package": "@remotion/three",
+          "description": "Hosts React Three Fiber scenes using Remotion dimensions, timing and rendering.",
+          "visual": "three"
+        },
+        {
+          "name": "camera-motion-blur",
+          "symbol": "CameraMotionBlur",
+          "title": "<CameraMotionBlur>",
+          "package": "@remotion/motion-blur",
+          "description": "Samples adjacent frames to simulate camera motion blur.",
+          "visual": "motion-blur"
+        },
+        {
+          "name": "trail",
+          "symbol": "Trail",
+          "title": "<Trail>",
+          "package": "@remotion/motion-blur",
+          "description": "Creates repeated temporal copies behind animated content.",
+          "visual": "trail"
+        },
+        {
+          "name": "light-leak",
+          "symbol": "LightLeak",
+          "title": "<LightLeak>",
+          "package": "@remotion/light-leaks",
+          "description": "Adds a photographic light-leak overlay; the package is deprecated in favor of the effects API.",
+          "visual": "light-leak",
+          "deprecated": true
+        },
+        {
+          "name": "rounded-text-box",
+          "symbol": "createRoundedTextBox",
+          "title": "createRoundedTextBox()",
+          "package": "@remotion/rounded-text-box",
+          "description": "Computes a smoothly rounded multi-line box path behind text.",
+          "visual": "rounded-text"
+        }
       ]
     },
     {
       "id": "effects",
       "title": "Canvas effects",
       "package": "@remotion/effects",
-      "items": ["barrel-distortion","blur","burlap","flannel","checkerboard","chromatic-aberration","color-key","brightness","contrast","contour-lines","drop-shadow","duotone","emboss","evolve","fisheye","corner-pin","glow","gridlines","halftone","halftone-linear-gradient","pixel-dissolve","pixelate","grayscale","hue","invert","lines","linear-gradient","linear-gradient-tint","liquid-contours","linear-progressive-blur","linear-progressive-pixelate","light-leak","light-trail","dot-grid","mirror","noise","noise-displacement","paper","roughen-edges","pattern","radial-progressive-blur","radial-progressive-pixelate","rings","saturation","scanlines","scale","shine","shrinkwrap","skew","speckle","starburst","thermal-vision","tint","translate","tv-signal-off","venetian-blinds","vignette","wave","waves","white-noise","zoom-blur","zigzag"]
+      "items": [
+        "barrel-distortion",
+        "blur",
+        "burlap",
+        "flannel",
+        "checkerboard",
+        "chromatic-aberration",
+        "color-key",
+        "brightness",
+        "contrast",
+        "contour-lines",
+        "drop-shadow",
+        "duotone",
+        "emboss",
+        "evolve",
+        "fisheye",
+        "corner-pin",
+        "glow",
+        "gridlines",
+        "halftone",
+        "halftone-linear-gradient",
+        "pixel-dissolve",
+        "pixelate",
+        "grayscale",
+        "hue",
+        "invert",
+        "lines",
+        "linear-gradient",
+        "linear-gradient-tint",
+        "liquid-contours",
+        "linear-progressive-blur",
+        "linear-progressive-pixelate",
+        "light-leak",
+        "light-trail",
+        "dot-grid",
+        "mirror",
+        "noise",
+        "noise-displacement",
+        "paper",
+        "roughen-edges",
+        "pattern",
+        "radial-progressive-blur",
+        "radial-progressive-pixelate",
+        "rings",
+        "saturation",
+        "scanlines",
+        "scale",
+        "shine",
+        "shrinkwrap",
+        "skew",
+        "speckle",
+        "starburst",
+        "thermal-vision",
+        "tint",
+        "translate",
+        "tv-signal-off",
+        "venetian-blinds",
+        "vignette",
+        "wave",
+        "waves",
+        "white-noise",
+        "zoom-blur",
+        "zigzag"
+      ]
     },
     {
       "id": "transitions",
       "title": "Transition presentations",
       "package": "@remotion/transitions",
-      "items": ["fade","slide","wipe","flip","clock-wipe","book-flip","zoom-blur","dreamy-zoom","film-burn","linear-blur","zoom-in-out","none","iris","dissolve","ripple","crosswarp","cross-zoom","swap","push-cut"]
+      "items": [
+        "fade",
+        "slide",
+        "wipe",
+        "flip",
+        "clock-wipe",
+        "book-flip",
+        "zoom-blur",
+        "dreamy-zoom",
+        "film-burn",
+        "linear-blur",
+        "zoom-in-out",
+        "none",
+        "iris",
+        "dissolve",
+        "ripple",
+        "crosswarp",
+        "cross-zoom",
+        "swap",
+        "push-cut"
+      ]
     },
     {
       "id": "shapes",
       "title": "SVG shapes",
       "package": "@remotion/shapes",
-      "items": ["arrow","callout","circle","ellipse","heart","pie","polygon","rect","spark","star","triangle"]
+      "items": [
+        "arrow",
+        "callout",
+        "circle",
+        "ellipse",
+        "heart",
+        "pie",
+        "polygon",
+        "rect",
+        "spark",
+        "star",
+        "triangle"
+      ]
     },
     {
       "id": "annotations",
       "title": "Rough annotations",
       "package": "@remotion/rough-notation",
-      "items": ["box","bracket","circle","crossed-off","highlight","strike-through","underline"]
+      "items": [
+        "box",
+        "bracket",
+        "circle",
+        "crossed-off",
+        "highlight",
+        "strike-through",
+        "underline"
+      ]
     },
     {
       "id": "sound-effects",
       "title": "Official sound constants",
       "package": "@remotion/sfx",
-      "items": ["whip","whoosh","page-turn","ui-switch","mouse-click","shutter-modern","shutter-old","ding","bruh","vine-boom","windows-xp-error","fah","spongebob-fail","omg-hell-nah","price-is-right-fail","romance-meme","bone-crack","anime-wow","yippee","loading-lag","wilhelm-scream","mac-quack","skedaddle","snapchat-notification","nelly-ahh","sanctuary-guardian-what","minecraft-hurt","oh-my-god-vine","illuminati-confirmed","dramatic-boomer","triggered","record-scratch"]
+      "items": [
+        "whip",
+        "whoosh",
+        "page-turn",
+        "ui-switch",
+        "mouse-click",
+        "shutter-modern",
+        "shutter-old",
+        "ding",
+        "bruh",
+        "vine-boom",
+        "windows-xp-error",
+        "fah",
+        "spongebob-fail",
+        "omg-hell-nah",
+        "price-is-right-fail",
+        "romance-meme",
+        "bone-crack",
+        "anime-wow",
+        "yippee",
+        "loading-lag",
+        "wilhelm-scream",
+        "mac-quack",
+        "skedaddle",
+        "snapchat-notification",
+        "nelly-ahh",
+        "sanctuary-guardian-what",
+        "minecraft-hurt",
+        "oh-my-god-vine",
+        "illuminati-confirmed",
+        "dramatic-boomer",
+        "triggered",
+        "record-scratch"
+      ]
     }
   ],
   "templates": [
-    {"name":"blank","title":"Blank","description":"Nothing except an empty canvas.","source":"https://github.com/remotion-dev/template-empty"},
-    {"name":"hello-world","title":"Hello World","description":"A beginner playground with a simple animation.","source":"https://github.com/remotion-dev/template-helloworld"},
-    {"name":"next","title":"Next.js SaaS","description":"A Next.js application for programmatic video generation.","source":"https://github.com/remotion-dev/template-next-app-dir-tailwind"},
-    {"name":"vercel","title":"Next.js · Vercel Sandbox","description":"Render videos on demand through Vercel Sandbox.","source":"https://github.com/remotion-dev/template-vercel"},
-    {"name":"next-no-tailwind","title":"Next.js · No Tailwind","description":"Next.js App Router video SaaS without Tailwind CSS.","source":"https://github.com/remotion-dev/template-next-app-dir"},
-    {"name":"next-pages-dir","title":"Next.js · Pages Router","description":"Programmatic video app using the legacy Pages Router.","source":"https://github.com/remotion-dev/template-next-pages-dir"},
-    {"name":"recorder","title":"Recorder","description":"A browser-based video production and screen recording tool.","source":"https://github.com/remotion-dev/recorder"},
-    {"name":"prompt-to-motion-graphics","title":"Prompt to Motion Graphics","description":"SaaS starter for AI-generated motion graphics.","source":"https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas"},
-    {"name":"javascript","title":"JavaScript","description":"The default starter animation written in plain JavaScript.","source":"https://github.com/remotion-dev/template-helloworld-javascript"},
-    {"name":"render-server","title":"Render Server","description":"Express.js server for rendering Remotion media.","source":"https://github.com/remotion-dev/template-render-server"},
-    {"name":"electron","title":"Electron","description":"Desktop app for locally rendering Remotion videos.","source":"https://github.com/remotion-dev/template-electron"},
-    {"name":"react-router","title":"React Router 7","description":"Video SaaS template with React Router and Lambda.","source":"https://github.com/remotion-dev/template-react-router"},
-    {"name":"three","title":"3D","description":"React Three Fiber starter for Remotion 3D scenes.","source":"https://github.com/remotion-dev/template-three","license":"MIT"},
-    {"name":"still","title":"Stills","description":"Dynamic PNG and JPEG generation with a built-in server.","source":"https://github.com/remotion-dev/template-still"},
-    {"name":"audiogram","title":"Audiogram","description":"Podcast captions and waveform visualization.","source":"https://github.com/remotion-dev/template-audiogram"},
-    {"name":"music-visualization","title":"Music Visualization","description":"Text, spectrum and waveform visuals for music clips.","source":"https://github.com/remotion-dev/template-music-visualization"},
-    {"name":"prompt-to-video","title":"Prompt to Video","description":"Generate a narrated image story from a prompt.","source":"https://github.com/remotion-dev/template-prompt-to-video"},
-    {"name":"skia","title":"Skia","description":"React Native Skia starter for advanced graphics.","source":"https://github.com/remotion-dev/template-skia"},
-    {"name":"overlay","title":"Overlay","description":"Transparent overlays for editing software.","source":"https://github.com/remotion-dev/template-overlay"},
-    {"name":"code-hike","title":"Code Hike","description":"Beautiful syntax-aware code snippet animations.","source":"https://github.com/remotion-dev/template-code-hike"},
-    {"name":"stargazer","title":"Stargazer","description":"Celebrate repository stars with an animated video.","source":"https://github.com/remotion-dev/remotion/tree/main/packages/template-stargazer"},
-    {"name":"tiktok","title":"TikTok Captions","description":"Generate word-by-word captions using Whisper.cpp.","source":"https://github.com/remotion-dev/template-tiktok"}
+    {
+      "name": "blank",
+      "title": "Blank",
+      "description": "Nothing except an empty canvas.",
+      "source": "https://github.com/remotion-dev/template-empty"
+    },
+    {
+      "name": "hello-world",
+      "title": "Hello World",
+      "description": "A beginner playground with a simple animation.",
+      "source": "https://github.com/remotion-dev/template-helloworld"
+    },
+    {
+      "name": "next",
+      "title": "Next.js SaaS",
+      "description": "A Next.js application for programmatic video generation.",
+      "source": "https://github.com/remotion-dev/template-next-app-dir-tailwind"
+    },
+    {
+      "name": "vercel",
+      "title": "Next.js · Vercel Sandbox",
+      "description": "Render videos on demand through Vercel Sandbox.",
+      "source": "https://github.com/remotion-dev/template-vercel"
+    },
+    {
+      "name": "next-no-tailwind",
+      "title": "Next.js · No Tailwind",
+      "description": "Next.js App Router video SaaS without Tailwind CSS.",
+      "source": "https://github.com/remotion-dev/template-next-app-dir"
+    },
+    {
+      "name": "next-pages-dir",
+      "title": "Next.js · Pages Router",
+      "description": "Programmatic video app using the legacy Pages Router.",
+      "source": "https://github.com/remotion-dev/template-next-pages-dir"
+    },
+    {
+      "name": "recorder",
+      "title": "Recorder",
+      "description": "A browser-based video production and screen recording tool.",
+      "source": "https://github.com/remotion-dev/recorder"
+    },
+    {
+      "name": "prompt-to-motion-graphics",
+      "title": "Prompt to Motion Graphics",
+      "description": "SaaS starter for AI-generated motion graphics.",
+      "source": "https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas"
+    },
+    {
+      "name": "javascript",
+      "title": "JavaScript",
+      "description": "The default starter animation written in plain JavaScript.",
+      "source": "https://github.com/remotion-dev/template-helloworld-javascript"
+    },
+    {
+      "name": "render-server",
+      "title": "Render Server",
+      "description": "Express.js server for rendering Remotion media.",
+      "source": "https://github.com/remotion-dev/template-render-server"
+    },
+    {
+      "name": "electron",
+      "title": "Electron",
+      "description": "Desktop app for locally rendering Remotion videos.",
+      "source": "https://github.com/remotion-dev/template-electron"
+    },
+    {
+      "name": "react-router",
+      "title": "React Router 7",
+      "description": "Video SaaS template with React Router and Lambda.",
+      "source": "https://github.com/remotion-dev/template-react-router"
+    },
+    {
+      "name": "three",
+      "title": "3D",
+      "description": "React Three Fiber starter for Remotion 3D scenes.",
+      "source": "https://github.com/remotion-dev/template-three",
+      "license": "MIT"
+    },
+    {
+      "name": "still",
+      "title": "Stills",
+      "description": "Dynamic PNG and JPEG generation with a built-in server.",
+      "source": "https://github.com/remotion-dev/template-still"
+    },
+    {
+      "name": "audiogram",
+      "title": "Audiogram",
+      "description": "Podcast captions and waveform visualization.",
+      "source": "https://github.com/remotion-dev/template-audiogram"
+    },
+    {
+      "name": "music-visualization",
+      "title": "Music Visualization",
+      "description": "Text, spectrum and waveform visuals for music clips.",
+      "source": "https://github.com/remotion-dev/template-music-visualization"
+    },
+    {
+      "name": "prompt-to-video",
+      "title": "Prompt to Video",
+      "description": "Generate a narrated image story from a prompt.",
+      "source": "https://github.com/remotion-dev/template-prompt-to-video"
+    },
+    {
+      "name": "skia",
+      "title": "Skia",
+      "description": "React Native Skia starter for advanced graphics.",
+      "source": "https://github.com/remotion-dev/template-skia"
+    },
+    {
+      "name": "overlay",
+      "title": "Overlay",
+      "description": "Transparent overlays for editing software.",
+      "source": "https://github.com/remotion-dev/template-overlay"
+    },
+    {
+      "name": "code-hike",
+      "title": "Code Hike",
+      "description": "Beautiful syntax-aware code snippet animations.",
+      "source": "https://github.com/remotion-dev/template-code-hike"
+    },
+    {
+      "name": "stargazer",
+      "title": "Stargazer",
+      "description": "Celebrate repository stars with an animated video.",
+      "source": "https://github.com/remotion-dev/remotion/tree/main/packages/template-stargazer"
+    },
+    {
+      "name": "tiktok",
+      "title": "TikTok Captions",
+      "description": "Generate word-by-word captions using Whisper.cpp.",
+      "source": "https://github.com/remotion-dev/template-tiktok"
+    }
   ],
   "repositories": [
-    {"name":"Remocn","repo":"Remocn/remocn","url":"https://github.com/Remocn/remocn","count":256,"countLabel":"registry components","license":"MIT","description":"Copy-paste Remotion registry covering typography, shaders, transitions, UI blocks, charts and social cards.","image":"assets/remotion/community/remocn.png","examples":["Soft Blur In","Shader Mesh Gradient","Swirl Dissolve","Animated Bar Chart","Terminal Simulator"]},
-    {"name":"RVE Remotion Templates","repo":"reactvideoeditor/remotion-templates","url":"https://github.com/reactvideoeditor/remotion-templates","count":81,"countLabel":"standalone templates","license":"MIT stated in README; no detected license file","description":"Nine-category collection of data, text, backgrounds, transitions, branding, intros and media layouts.","examples":["Bar Chart","Glitch Text","Matrix Rain","Film Burn","Lower Third"]},
-    {"name":"Remotion Bits","repo":"av/remotion-bits","url":"https://github.com/av/remotion-bits","count":62,"countLabel":"registry entries","license":"MIT stated in README; no detected license file","description":"Package, CLI, jsrepo and MCP-discoverable components for text, counters, particles, gradients and 3D scenes.","image":"assets/remotion/community/remotion-bits.png","examples":["Animated Text","Particle System","Scene 3D","Code Block","Staggered Motion"]},
-    {"name":"Remotion Animated","repo":"stefanwittwer/remotion-animated","url":"https://github.com/stefanwittwer/remotion-animated","count":6,"countLabel":"declarative primitives","license":"MIT","description":"An Animated wrapper plus Fade, Move, Rotate, Scale and Size animation primitives.","examples":["Animated","Fade","Move","Rotate","Scale","Size"]},
-    {"name":"Video Shotcraft","repo":"Vincentwei1021/video-shotcraft","url":"https://github.com/Vincentwei1021/video-shotcraft","count":104,"countLabel":"shot recipe cards","license":"Apache-2.0; bundled media has separate attribution terms","description":"Agent-oriented cinematic shot system with 161 motion previews and a production-ready Remotion template.","examples":["Deck Deal Fly-in","Row Embed","Spotlight Hero Card","2.5D Page Camera","Digit Roll"]},
-    {"name":"Remotion Templates Collection","repo":"ali-abassi/remotion-templates","url":"https://github.com/ali-abassi/remotion-templates","count":20,"countLabel":"curated source families","license":"No license detected; linked projects vary","description":"A research index spanning captions, audio visualizers, effects, 3D, deployment and social video sources.","examples":["Remotion Subtitles","Audio Visualizers","GLTF Example","TikTok Template","GitHub Stats"]},
-    {"name":"Remotion UI","repo":"riaz37/remotion-ui","url":"https://github.com/riaz37/remotion-ui","count":120,"countLabel":"source-owned components","license":"MIT","description":"Registry-first primitives, scenes and compositions with a CLI and machine-readable agent indexes.","installCommand":"npx remotion-ui@latest init my-video","examples":["Social Clip","Captions","Charts","AI Composers","Creator Reels"]},
-    {"name":"Remotion Scenes","repo":"lifeprompt-team/remotion-scenes","url":"https://github.com/lifeprompt-team/remotion-scenes","count":201,"countLabel":"professional scenes","license":"MIT","description":"Large scene library covering text, shapes, transitions, effects, UI, themes, particles and cinematic motion.","installCommand":"npx degit lifeprompt-team/remotion-scenes my-video","examples":["Text Kinetic","Liquid Morph","VHS Effect","Aurora Background","Stats Cards"]},
-    {"name":"Clippkit","repo":"reactvideoeditor/clippkit","url":"https://github.com/reactvideoeditor/clippkit","count":"Growing","countLabel":"component registry","license":"MIT","description":"Reusable intros, text effects, transitions and complete video scenes with documentation previews.","installCommand":"git clone https://github.com/reactvideoeditor/clippkit.git","examples":["Hero Intros","Split-screen Layouts","Text Effects","Transitions","Full Scenes"]},
-    {"name":"Curvable Motion","repo":"Curvable/motion","url":"https://github.com/Curvable/motion","count":14,"countLabel":"launch-video scenes","license":"MIT","description":"Deterministic, prop-driven text, background and composite launch scenes distributed as a package.","installCommand":"npm install @curvable/motion remotion react","examples":["Typewriter","Cascading Text","Grainient","Floating Stack","Prompt Input"]},
-    {"name":"Editor Pro Max","repo":"Hainrixz/editor-pro-max","url":"https://github.com/Hainrixz/editor-pro-max","count":35,"countLabel":"components + templates","license":"MIT; Remotion and dependencies retain their own terms","description":"Agent-driven video editor kit with 25 reusable components and 10 ready-made compositions.","installCommand":"git clone https://github.com/Hainrixz/editor-pro-max.git","examples":["TikTok","Presentation","Testimonial","Talking Head","Podcast Clip"]},
-    {"name":"Claude Code Video Toolkit","repo":"digitalsamba/claude-code-video-toolkit","url":"https://github.com/digitalsamba/claude-code-video-toolkit","count":18,"countLabel":"components + custom transitions","license":"MIT; Remotion retains its own terms","description":"Highly adopted AI-native Remotion workspace with reusable components, branded themes, product-demo templates, browser capture and scene review.","installCommand":"git clone https://github.com/digitalsamba/claude-code-video-toolkit.git","examples":["Product Demo","Sprint Review","Glitch Transition","Light Leak","Browser Chrome"],"stars":1885,"lastPush":"2026-07-06","popularitySignal":"1.9K GitHub stars · active Jul 2026"},
-    {"name":"Short Video Maker","repo":"gyoridavid/short-video-maker","url":"https://github.com/gyoridavid/short-video-maker","count":1,"countLabel":"short-form MCP pipeline","license":"MIT; generated media terms vary","description":"Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube Shorts with Remotion.","installCommand":"git clone https://github.com/gyoridavid/short-video-maker.git","examples":["TikTok Short","Instagram Reel","YouTube Short","Captions","Voiceover"],"stars":1258,"lastPush":"2025-06-21","popularitySignal":"1.3K GitHub stars · established short-form workflow"},
-    {"name":"Brainrot.js","repo":"noahgsolomon/brainrot.js","url":"https://github.com/noahgsolomon/brainrot.js","count":1,"countLabel":"viral-video generator","license":"MIT; source media and voices require separate review","description":"Modern text-to-video generator for fast-paced character explainers, mobile layouts and meme-native educational clips.","installCommand":"git clone https://github.com/noahgsolomon/brainrot.js.git","examples":["Character Explainer","Mobile Captions","Gameplay Background","Narrated Short","Meme Layout"],"stars":956,"lastPush":"2026-04-25","popularitySignal":"956 GitHub stars · active Apr 2026"},
-    {"name":"Motion Skills","repo":"iart-ai/motion-skills","url":"https://github.com/iart-ai/motion-skills","count":50,"countLabel":"open motion skills","license":"MIT","description":"Installable motion-design knowledge covering kinetic typography, data visualization, explainers, WebGL, social video and Remotion craft.","installCommand":"npx skills add iart-ai/motion-skills","examples":["Kinetic Type","Data Viz","Explainer","TikTok/Reels","WebGL Motion"],"stars":327,"lastPush":"2026-06-30","popularitySignal":"327 GitHub stars · active Jun 2026"},
-    {"name":"Marketing Studio","repo":"ucsandman/marketing-studio","url":"https://github.com/ucsandman/marketing-studio","count":5,"countLabel":"branded launch assets","license":"MIT; Blender and Remotion dependencies retain their own terms","description":"Agent-driven launch suite producing logo reveals, product demos, launch films, social clips and animated Open Graph assets.","installCommand":"git clone https://github.com/ucsandman/marketing-studio.git","examples":["Logo Reveal","Product Demo","Launch Video","Social Clip","Animated OG"],"stars":203,"lastPush":"2026-07-13","popularitySignal":"203 GitHub stars · active Jul 2026"},
-    {"name":"Paper Collage Video","repo":"cyberlesterr/paper-collage-video","url":"https://github.com/cyberlesterr/paper-collage-video","count":1,"countLabel":"editorial collage pipeline","license":"MIT; provider and generated-media terms vary","description":"Configuration-driven layered-paper Remotion workflow with parallax, registered paper transitions, human checkpoints and technical acceptance.","installCommand":"git clone https://github.com/cyberlesterr/paper-collage-video.git","examples":["Paper Cutout","Layered Parallax","Editorial Title","Paper Transition","Story Collage"],"stars":152,"lastPush":"2026-07-27","popularitySignal":"152 GitHub stars · active Jul 2026"},
-    {"name":"30x Video","repo":"norahe0304-art/30x-video","url":"https://github.com/norahe0304-art/30x-video","count":12,"countLabel":"tested visual worlds","license":"MIT; captured website assets retain their owners' terms","description":"Taste-led website-to-launch-video skill tested across twelve brands, with a deterministic Remotion scaffold, shaders, captions and review gates.","installCommand":"npx skills add norahe0304-art/30x-video","examples":["SaaS Launch","Editorial World","Shader Scene","Website Proof","Kinetic Captions"],"stars":61,"lastPush":"2026-07-09","popularitySignal":"61 GitHub stars · active Jul 2026"},
-    {"name":"Locomotion","repo":"locomotion-pro/locomotion","url":"https://github.com/locomotion-pro/locomotion","count":67,"countLabel":"copy-paste templates","license":"No license detected; verify every template before reuse","description":"Fast-growing set of production-oriented Remotion 4 templates for SaaS, text animation, data visualization and product tours.","installCommand":"git clone https://github.com/locomotion-pro/locomotion.git","examples":["SaaS Hero","Product Tour","Data Viz","Text Animation","Feature Grid"],"stars":7,"lastPush":"2026-04-01","popularitySignal":"67 templates · active Apr 2026"},
-    {"name":"JSON Render · Remotion","repo":"vercel-labs/json-render","url":"https://github.com/vercel-labs/json-render","count":25,"countLabel":"standard video components","license":"Apache-2.0","description":"Widely adopted generative-UI framework with a Remotion renderer, typed timeline schema, tracks, clips, audio and a standard component catalog.","installCommand":"npm install @json-render/core @json-render/remotion @remotion/player","examples":["Title Card","Timeline Tracks","Typed Clips","Audio Tracks","Generated Video UI"],"stars":15809,"lastPush":"2026-07-08","popularitySignal":"15.8K GitHub stars · active Jul 2026"},
-    {"name":"Video Podcast Maker","repo":"Agents365-ai/video-podcast-maker","url":"https://github.com/Agents365-ai/video-podcast-maker","count":11,"countLabel":"voice + subtitle platforms","license":"No detected SPDX licence; verify before reuse","description":"Current 4K narrated-video system with a manifest asset engine, word-level subtitles and Remotion composition for long-form and podcast formats.","installCommand":"git clone https://github.com/Agents365-ai/video-podcast-maker.git","examples":["Video Podcast","4K Narration","Word Captions","Asset Manifest","Talking Segment"],"stars":1512,"lastPush":"2026-08-01","popularitySignal":"1.5K GitHub stars · active Aug 2026"}
+    {
+      "name": "Remocn",
+      "repo": "Remocn/remocn",
+      "url": "https://github.com/Remocn/remocn",
+      "count": 256,
+      "countLabel": "registry components",
+      "license": "MIT",
+      "description": "Copy-paste Remotion registry covering typography, shaders, transitions, UI blocks, charts and social cards.",
+      "image": "assets/remotion/community/remocn.png",
+      "examples": [
+        "Soft Blur In",
+        "Shader Mesh Gradient",
+        "Swirl Dissolve",
+        "Animated Bar Chart",
+        "Terminal Simulator"
+      ]
+    },
+    {
+      "name": "RVE Remotion Templates",
+      "repo": "reactvideoeditor/remotion-templates",
+      "url": "https://github.com/reactvideoeditor/remotion-templates",
+      "count": 81,
+      "countLabel": "standalone templates",
+      "license": "MIT stated in README; no detected license file",
+      "description": "Nine-category collection of data, text, backgrounds, transitions, branding, intros and media layouts.",
+      "examples": [
+        "Bar Chart",
+        "Glitch Text",
+        "Matrix Rain",
+        "Film Burn",
+        "Lower Third"
+      ]
+    },
+    {
+      "name": "Remotion Bits",
+      "repo": "av/remotion-bits",
+      "url": "https://github.com/av/remotion-bits",
+      "count": 62,
+      "countLabel": "registry entries",
+      "license": "MIT stated in README; no detected license file",
+      "description": "Package, CLI, jsrepo and MCP-discoverable components for text, counters, particles, gradients and 3D scenes.",
+      "image": "assets/remotion/community/remotion-bits.png",
+      "examples": [
+        "Animated Text",
+        "Particle System",
+        "Scene 3D",
+        "Code Block",
+        "Staggered Motion"
+      ]
+    },
+    {
+      "name": "Remotion Animated",
+      "repo": "stefanwittwer/remotion-animated",
+      "url": "https://github.com/stefanwittwer/remotion-animated",
+      "count": 6,
+      "countLabel": "declarative primitives",
+      "license": "MIT",
+      "description": "An Animated wrapper plus Fade, Move, Rotate, Scale and Size animation primitives.",
+      "examples": [
+        "Animated",
+        "Fade",
+        "Move",
+        "Rotate",
+        "Scale",
+        "Size"
+      ]
+    },
+    {
+      "name": "Video Shotcraft",
+      "repo": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "count": 104,
+      "countLabel": "shot recipe cards",
+      "license": "Apache-2.0; bundled media has separate attribution terms",
+      "description": "Agent-oriented cinematic shot system with 161 motion previews and a production-ready Remotion template.",
+      "examples": [
+        "Deck Deal Fly-in",
+        "Row Embed",
+        "Spotlight Hero Card",
+        "2.5D Page Camera",
+        "Digit Roll"
+      ]
+    },
+    {
+      "name": "Remotion Templates Collection",
+      "repo": "ali-abassi/remotion-templates",
+      "url": "https://github.com/ali-abassi/remotion-templates",
+      "count": 20,
+      "countLabel": "curated source families",
+      "license": "No license detected; linked projects vary",
+      "description": "A research index spanning captions, audio visualizers, effects, 3D, deployment and social video sources.",
+      "examples": [
+        "Remotion Subtitles",
+        "Audio Visualizers",
+        "GLTF Example",
+        "TikTok Template",
+        "GitHub Stats"
+      ]
+    },
+    {
+      "name": "Remotion UI",
+      "repo": "riaz37/remotion-ui",
+      "url": "https://github.com/riaz37/remotion-ui",
+      "count": 120,
+      "countLabel": "source-owned components",
+      "license": "MIT",
+      "description": "Registry-first primitives, scenes and compositions with a CLI and machine-readable agent indexes.",
+      "installCommand": "npx remotion-ui@latest init my-video",
+      "examples": [
+        "Social Clip",
+        "Captions",
+        "Charts",
+        "AI Composers",
+        "Creator Reels"
+      ]
+    },
+    {
+      "name": "Remotion Scenes",
+      "repo": "lifeprompt-team/remotion-scenes",
+      "url": "https://github.com/lifeprompt-team/remotion-scenes",
+      "count": 201,
+      "countLabel": "professional scenes",
+      "license": "MIT",
+      "description": "Large scene library covering text, shapes, transitions, effects, UI, themes, particles and cinematic motion.",
+      "installCommand": "npx degit lifeprompt-team/remotion-scenes my-video",
+      "examples": [
+        "Text Kinetic",
+        "Liquid Morph",
+        "VHS Effect",
+        "Aurora Background",
+        "Stats Cards"
+      ]
+    },
+    {
+      "name": "Clippkit",
+      "repo": "reactvideoeditor/clippkit",
+      "url": "https://github.com/reactvideoeditor/clippkit",
+      "count": "Growing",
+      "countLabel": "component registry",
+      "license": "MIT",
+      "description": "Reusable intros, text effects, transitions and complete video scenes with documentation previews.",
+      "installCommand": "git clone https://github.com/reactvideoeditor/clippkit.git",
+      "examples": [
+        "Hero Intros",
+        "Split-screen Layouts",
+        "Text Effects",
+        "Transitions",
+        "Full Scenes"
+      ],
+      "image": "assets/remotion/community/clippkit.png"
+    },
+    {
+      "name": "Curvable Motion",
+      "repo": "Curvable/motion",
+      "url": "https://github.com/Curvable/motion",
+      "count": 14,
+      "countLabel": "launch-video scenes",
+      "license": "MIT",
+      "description": "Deterministic, prop-driven text, background and composite launch scenes distributed as a package.",
+      "installCommand": "npm install @curvable/motion remotion react",
+      "examples": [
+        "Typewriter",
+        "Cascading Text",
+        "Grainient",
+        "Floating Stack",
+        "Prompt Input"
+      ],
+      "image": "assets/remotion/community/curvable-motion.gif"
+    },
+    {
+      "name": "Editor Pro Max",
+      "repo": "Hainrixz/editor-pro-max",
+      "url": "https://github.com/Hainrixz/editor-pro-max",
+      "count": 35,
+      "countLabel": "components + templates",
+      "license": "MIT; Remotion and dependencies retain their own terms",
+      "description": "Agent-driven video editor kit with 25 reusable components and 10 ready-made compositions.",
+      "installCommand": "git clone https://github.com/Hainrixz/editor-pro-max.git",
+      "examples": [
+        "TikTok",
+        "Presentation",
+        "Testimonial",
+        "Talking Head",
+        "Podcast Clip"
+      ],
+      "image": "assets/remotion/community/editor-pro-max.png"
+    },
+    {
+      "name": "Claude Code Video Toolkit",
+      "repo": "digitalsamba/claude-code-video-toolkit",
+      "url": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "count": 18,
+      "countLabel": "components + custom transitions",
+      "license": "MIT; Remotion retains its own terms",
+      "description": "Highly adopted AI-native Remotion workspace with reusable components, branded themes, product-demo templates, browser capture and scene review.",
+      "installCommand": "git clone https://github.com/digitalsamba/claude-code-video-toolkit.git",
+      "examples": [
+        "Product Demo",
+        "Sprint Review",
+        "Glitch Transition",
+        "Light Leak",
+        "Browser Chrome"
+      ],
+      "stars": 1885,
+      "lastPush": "2026-07-06",
+      "popularitySignal": "1.9K GitHub stars · active Jul 2026",
+      "image": "assets/remotion/community/claude-code-video-toolkit.gif"
+    },
+    {
+      "name": "Short Video Maker",
+      "repo": "gyoridavid/short-video-maker",
+      "url": "https://github.com/gyoridavid/short-video-maker",
+      "count": 1,
+      "countLabel": "short-form MCP pipeline",
+      "license": "MIT; generated media terms vary",
+      "description": "Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube Shorts with Remotion.",
+      "installCommand": "git clone https://github.com/gyoridavid/short-video-maker.git",
+      "examples": [
+        "TikTok Short",
+        "Instagram Reel",
+        "YouTube Short",
+        "Captions",
+        "Voiceover"
+      ],
+      "stars": 1258,
+      "lastPush": "2025-06-21",
+      "popularitySignal": "1.3K GitHub stars · established short-form workflow",
+      "image": "assets/remotion/community/short-video-maker.jpg"
+    },
+    {
+      "name": "Brainrot.js",
+      "repo": "noahgsolomon/brainrot.js",
+      "url": "https://github.com/noahgsolomon/brainrot.js",
+      "count": 1,
+      "countLabel": "viral-video generator",
+      "license": "MIT; source media and voices require separate review",
+      "description": "Modern text-to-video generator for fast-paced character explainers, mobile layouts and meme-native educational clips.",
+      "installCommand": "git clone https://github.com/noahgsolomon/brainrot.js.git",
+      "examples": [
+        "Character Explainer",
+        "Mobile Captions",
+        "Gameplay Background",
+        "Narrated Short",
+        "Meme Layout"
+      ],
+      "stars": 956,
+      "lastPush": "2026-04-25",
+      "popularitySignal": "956 GitHub stars · active Apr 2026"
+    },
+    {
+      "name": "Motion Skills",
+      "repo": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "count": 50,
+      "countLabel": "open motion skills",
+      "license": "MIT",
+      "description": "Installable motion-design knowledge covering kinetic typography, data visualization, explainers, WebGL, social video and Remotion craft.",
+      "installCommand": "npx skills add iart-ai/motion-skills",
+      "examples": [
+        "Kinetic Type",
+        "Data Viz",
+        "Explainer",
+        "TikTok/Reels",
+        "WebGL Motion"
+      ],
+      "stars": 327,
+      "lastPush": "2026-06-30",
+      "popularitySignal": "327 GitHub stars · active Jun 2026",
+      "image": "assets/remotion/community/motion-skills.gif"
+    },
+    {
+      "name": "Marketing Studio",
+      "repo": "ucsandman/marketing-studio",
+      "url": "https://github.com/ucsandman/marketing-studio",
+      "count": 5,
+      "countLabel": "branded launch assets",
+      "license": "MIT; Blender and Remotion dependencies retain their own terms",
+      "description": "Agent-driven launch suite producing logo reveals, product demos, launch films, social clips and animated Open Graph assets.",
+      "installCommand": "git clone https://github.com/ucsandman/marketing-studio.git",
+      "examples": [
+        "Logo Reveal",
+        "Product Demo",
+        "Launch Video",
+        "Social Clip",
+        "Animated OG"
+      ],
+      "stars": 203,
+      "lastPush": "2026-07-13",
+      "popularitySignal": "203 GitHub stars · active Jul 2026",
+      "image": "assets/remotion/community/marketing-studio.gif"
+    },
+    {
+      "name": "Paper Collage Video",
+      "repo": "cyberlesterr/paper-collage-video",
+      "url": "https://github.com/cyberlesterr/paper-collage-video",
+      "count": 1,
+      "countLabel": "editorial collage pipeline",
+      "license": "MIT; provider and generated-media terms vary",
+      "description": "Configuration-driven layered-paper Remotion workflow with parallax, registered paper transitions, human checkpoints and technical acceptance.",
+      "installCommand": "git clone https://github.com/cyberlesterr/paper-collage-video.git",
+      "examples": [
+        "Paper Cutout",
+        "Layered Parallax",
+        "Editorial Title",
+        "Paper Transition",
+        "Story Collage"
+      ],
+      "stars": 152,
+      "lastPush": "2026-07-27",
+      "popularitySignal": "152 GitHub stars · active Jul 2026"
+    },
+    {
+      "name": "30x Video",
+      "repo": "norahe0304-art/30x-video",
+      "url": "https://github.com/norahe0304-art/30x-video",
+      "count": 12,
+      "countLabel": "tested visual worlds",
+      "license": "MIT; captured website assets retain their owners' terms",
+      "description": "Taste-led website-to-launch-video skill tested across twelve brands, with a deterministic Remotion scaffold, shaders, captions and review gates.",
+      "installCommand": "npx skills add norahe0304-art/30x-video",
+      "examples": [
+        "SaaS Launch",
+        "Editorial World",
+        "Shader Scene",
+        "Website Proof",
+        "Kinetic Captions"
+      ],
+      "stars": 61,
+      "lastPush": "2026-07-09",
+      "popularitySignal": "61 GitHub stars · active Jul 2026"
+    },
+    {
+      "name": "Locomotion",
+      "repo": "locomotion-pro/locomotion",
+      "url": "https://github.com/locomotion-pro/locomotion",
+      "count": 67,
+      "countLabel": "copy-paste templates",
+      "license": "No license detected; verify every template before reuse",
+      "description": "Fast-growing set of production-oriented Remotion 4 templates for SaaS, text animation, data visualization and product tours.",
+      "installCommand": "git clone https://github.com/locomotion-pro/locomotion.git",
+      "examples": [
+        "SaaS Hero",
+        "Product Tour",
+        "Data Viz",
+        "Text Animation",
+        "Feature Grid"
+      ],
+      "stars": 7,
+      "lastPush": "2026-04-01",
+      "popularitySignal": "67 templates · active Apr 2026",
+      "image": "assets/remotion/community/locomotion.gif"
+    },
+    {
+      "name": "JSON Render · Remotion",
+      "repo": "vercel-labs/json-render",
+      "url": "https://github.com/vercel-labs/json-render",
+      "count": 25,
+      "countLabel": "standard video components",
+      "license": "Apache-2.0",
+      "description": "Widely adopted generative-UI framework with a Remotion renderer, typed timeline schema, tracks, clips, audio and a standard component catalog.",
+      "installCommand": "npm install @json-render/core @json-render/remotion @remotion/player",
+      "examples": [
+        "Title Card",
+        "Timeline Tracks",
+        "Typed Clips",
+        "Audio Tracks",
+        "Generated Video UI"
+      ],
+      "stars": 15809,
+      "lastPush": "2026-07-08",
+      "popularitySignal": "15.8K GitHub stars · active Jul 2026"
+    },
+    {
+      "name": "Video Podcast Maker",
+      "repo": "Agents365-ai/video-podcast-maker",
+      "url": "https://github.com/Agents365-ai/video-podcast-maker",
+      "count": 11,
+      "countLabel": "voice + subtitle platforms",
+      "license": "No detected SPDX licence; verify before reuse",
+      "description": "Current 4K narrated-video system with a manifest asset engine, word-level subtitles and Remotion composition for long-form and podcast formats.",
+      "installCommand": "git clone https://github.com/Agents365-ai/video-podcast-maker.git",
+      "examples": [
+        "Video Podcast",
+        "4K Narration",
+        "Word Captions",
+        "Asset Manifest",
+        "Talking Segment"
+      ],
+      "stars": 1512,
+      "lastPush": "2026-08-01",
+      "popularitySignal": "1.5K GitHub stars · active Aug 2026",
+      "image": "assets/remotion/community/video-podcast-maker.gif"
+    }
   ]
 }
