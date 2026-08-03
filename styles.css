@@ -426,3 +426,21 @@ dialog::backdrop { background: rgba(8,9,7,.72); backdrop-filter: blur(7px); }
   .asset-card.has-sampled-frame .asset-motion { opacity: 0; }
   .asset-card.has-sampled-frame .asset-visual img { opacity: 1; }
 }
+
+/* ── Real source previews + "full library" detail view (Phase 1) ── */
+.repo-open, .project-open, .rm-repo-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; text-align: left; }
+.repo-open:focus-visible, .project-open:focus-visible, .rm-repo-open:focus-visible { outline: 2px solid var(--acid); outline-offset: 2px; }
+.repo-visual-media, .project-visual-media { position: relative; aspect-ratio: 16/9; overflow: hidden; background: #0d1113; }
+.repo-visual-media img, .project-visual-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.repo-visual-media::before { display: none; }
+.project-visual-media .project-visual-label { position: absolute; left: 8px; bottom: 8px; z-index: 5; padding: 5px 7px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; background: rgba(8,10,12,.72); color: #d9dfdc; font: 7px var(--mono); text-transform: uppercase; }
+
+/* Interior gallery inside the detail dialog */
+.dialog-items { margin: 18px 0; }
+.dialog-items-title { font: 9px var(--mono); text-transform: uppercase; letter-spacing: .08em; opacity: .7; margin-bottom: 10px; }
+.dialog-item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.dialog-item { margin: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #0d1113; }
+.dialog-item img, .dialog-item video { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.dialog-item-placeholder { display: grid; place-items: center; width: 100%; aspect-ratio: 16/9; font: 16px var(--display); color: var(--acid); background: repeating-linear-gradient(135deg, #12171a, #12171a 6px, #0d1113 6px, #0d1113 12px); }
+.dialog-item figcaption { padding: 6px 8px; font: 8px var(--mono); text-transform: uppercase; color: var(--ink); background: #f7f4e9; }
+.dialog-note { margin-top: 12px; font: 10px var(--mono); opacity: .7; }

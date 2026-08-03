@@ -133,6 +133,95 @@
     $("#detail-dialog").showModal();
   }
 
+  // Interior gallery for the "full library" view. Each item may carry its own
+  // preview/video; until media is captured we show a labelled name chip.
+  function libraryItemsGallery(items) {
+    if (!items || !items.length) return "";
+    const cells = items.map((raw) => {
+      const item = typeof raw === "string" ? { title: raw } : raw;
+      const media = item.video
+        ? `<video muted loop playsinline preload="metadata" poster="${esc(item.preview || "")}" src="${esc(item.video)}" aria-hidden="true"></video>`
+        : item.preview
+          ? `<img src="${esc(item.preview)}" alt="Preview of ${esc(item.title)}" loading="lazy" />`
+          : `<span class="dialog-item-placeholder" aria-hidden="true">${esc((item.title || "").slice(0, 2).toUpperCase())}</span>`;
+      return `<figure class="dialog-item${item.preview || item.video ? " has-media" : ""}">${media}<figcaption>${esc(item.title)}</figcaption></figure>`;
+    }).join("");
+    return `<div class="dialog-items"><p class="dialog-items-title">Inside this library · ${items.length}</p><div class="dialog-item-grid">${cells}</div></div>`;
+  }
+
+  function libraryDialog({ kicker, title, description, meta = [], hero, items = [], links = [], commands = [], note }) {
+    const heroMedia = hero && hero.video
+      ? `<div class="dialog-media"><video class="dialog-video" src="${esc(hero.video)}" poster="${esc(hero.preview || "")}" controls autoplay muted loop playsinline></video><span class="dialog-motion-label"><i></i> Source preview</span></div>`
+      : hero && hero.preview
+        ? `<div class="dialog-media"><img class="dialog-visual" src="${esc(hero.preview)}" alt="Preview of ${esc(title)}" /></div>`
+        : "";
+    const metaHtml = meta.length
+      ? `<div class="dialog-facts">${meta.map((m) => `<div><span>${esc(m.label)}</span><strong>${esc(m.value)}</strong></div>`).join("")}</div>`
+      : "";
+    const commandHtml = commands.map((c) => `<div class="command-box"><code>${esc(c)}</code><button type="button" data-copy="${esc(c)}">Copy</button></div>`).join("");
+    const linkHtml = links.length
+      ? `<div class="dialog-links">${links.map((l) => `<a href="${esc(l.href)}" target="_blank" rel="noreferrer">${esc(l.label)} ↗</a>`).join("")}</div>`
+      : "";
+    $("#dialog-content").innerHTML = `
+      ${heroMedia}
+      <div class="dialog-body">
+        <p class="section-kicker">${esc(kicker)}</p>
+        <h2>${esc(title)}</h2>
+        <p>${esc(description)}</p>
+        ${metaHtml}
+        ${libraryItemsGallery(items)}
+        ${note ? `<p class="dialog-note">${esc(note)}</p>` : ""}
+        ${commandHtml}
+        ${linkHtml}
+      </div>`;
+    $("#detail-dialog").showModal();
+  }
+
+  function openLibrary(index) {
+    const repo = ecosystem[Number(index)];
+    if (!repo) return;
+    libraryDialog({
+      kicker: `HyperFrames ecosystem · ${repo.count} ${repo.countLabel}`,
+      title: repo.name,
+      description: repo.description,
+      meta: [
+        { label: "Source", value: repo.repo || repo.url },
+        { label: "License", value: repo.license },
+        repo.stars ? { label: "Stars", value: `★ ${fmtStars(repo.stars)}` } : { label: "Signal", value: repo.popularitySignal || "Curated" },
+      ],
+      hero: repo.preview || repo.video ? { preview: repo.preview, video: repo.video } : null,
+      items: repo.items || [],
+      commands: [repo.reuseCommand, repo.reusePrompt].filter(Boolean),
+      links: [{ href: repo.url, label: "Repository" }],
+      note: (repo.items && repo.items.length) ? "" : "Interior previews are being captured — open the repository for the complete set.",
+    });
+  }
+
+  function openProject(kind, name) {
+    const launch = kind === "launch";
+    const title = humanize(name);
+    const entry = (data.projectDetails || {})[name] || {};
+    const sourceUrl = launch
+      ? `https://github.com/heygen-com/hyperframes-launches/tree/main/${name}`
+      : `https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/${name}`;
+    const prompt = launch
+      ? `Study the “${title}” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, use deterministic seek-safe animation, and run npm run check.`
+      : `Use the “${title}” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.`;
+    libraryDialog({
+      kicker: launch ? "Official launch reference" : "Student Kit reference",
+      title,
+      description: entry.description || (launch
+        ? "Finished HeyGen product-launch composition. Study its pacing and scene discipline, then build an original launch with your own assets."
+        : "Finished Student Kit learning project. Reuse only MIT-licensed code patterns; replace all AIS branding and media."),
+      meta: [{ label: "Registry name", value: name }, { label: "Track", value: launch ? "hyperframes-launches" : "hyperframes-student-kit" }],
+      hero: entry.preview || entry.video ? { preview: entry.preview, video: entry.video } : null,
+      items: entry.items || [],
+      commands: [prompt],
+      links: [{ href: sourceUrl, label: "Source" }],
+      note: (entry.items && entry.items.length) ? "" : "Scene previews are being captured — open the source for the full project.",
+    });
+  }
+
   function ensureVideoSource(video) {
     if (!video || video.src || !video.dataset.src) return;
     video.src = video.dataset.src;
@@ -348,6 +437,16 @@
     return "pipeline";
   }
 
+  // Real captured media when present, else the labelled CSS fallback diagram.
+  function libraryPoster(entry, fallbackHtml, label) {
+    if (!entry || !entry.preview) return fallbackHtml;
+    const motionNote = entry.video ? "Source preview · play in detail" : "Source preview";
+    return `<div class="repo-visual repo-visual-media" role="img" aria-label="${esc(label)}">
+      <img src="${esc(entry.preview)}" alt="${esc(label)}" loading="lazy" />
+      <span class="repo-visual-label">${esc(motionNote)}</span>
+    </div>`;
+  }
+
   function ecosystemVisual(repo, index) {
     const family = ecosystemVisualFamily(repo);
     const initials = repo.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("").toUpperCase();
@@ -363,11 +462,12 @@
       studio: `<div class="repo-monitor"><strong>${esc(initials)}</strong><i></i><i></i></div><div class="repo-studio-tracks"><i></i><i></i><i></i><b></b></div>`,
       pipeline: `<div class="repo-pipeline-nodes"><i>01</i><i>02</i><i>03</i><i>04</i><span></span></div><strong class="repo-pipeline-mark">${esc(initials)}</strong>`
     };
-    return `<div class="repo-visual repo-visual-${family}" style="--repo-order:${index}" role="img" aria-label="Representative animated ${esc(familyLabel)} diagram for ${esc(repo.name)}">
+    const fallback = `<div class="repo-visual repo-visual-${family}" style="--repo-order:${index}" role="img" aria-label="Representative animated ${esc(familyLabel)} diagram for ${esc(repo.name)}">
       <div class="repo-visual-stage" aria-hidden="true">${scenes[family]}</div>
       <span class="repo-visual-label">Representative workflow · ${esc(familyLabel)}</span>
       <span class="repo-visual-time">00:${String((index % 9) + 3).padStart(2,"0")}</span>
     </div>`;
+    return libraryPoster(repo, fallback, `Preview of ${repo.name}`);
   }
 
   function projectVisualFamily(name) {
@@ -386,7 +486,7 @@
     return "product";
   }
 
-  function projectVisual(name, type, index) {
+  function projectVisual(name, type, index, entry) {
     const title = humanize(name);
     const family = projectVisualFamily(name);
     const mark = title.split(/\s+/).slice(0, 2).map((word) => word[0]).join("").toUpperCase();
@@ -405,7 +505,9 @@
       short: `<div class="project-phone"><strong>${esc(mark)}</strong><span>WATCH THIS</span><i></i><i></i></div><div class="project-short-ui"><i>♥</i><i>↗</i></div>`,
       motion: `<div class="project-motion-shapes"><i></i><i></i><i></i></div><strong class="project-motion-ratio">1.618</strong><div class="project-motion-line"></div>`
     };
-    return `<div class="project-visual project-visual-${family} project-visual-${esc(type)}" style="--project-order:${index}" role="img" aria-label="Representative animated ${esc(familyLabel)} scene for ${esc(title)}"><div class="project-visual-stage" aria-hidden="true">${scenes[family]}</div><span class="project-visual-label">Representative project scene · ${esc(familyLabel)}</span><span class="project-visual-frame">F${String(index * 23 + (type === "launch" ? 24 : 312)).padStart(3,"0")}</span></div>`;
+    const fallback = `<div class="project-visual project-visual-${family} project-visual-${esc(type)}" style="--project-order:${index}" role="img" aria-label="Representative animated ${esc(familyLabel)} scene for ${esc(title)}"><div class="project-visual-stage" aria-hidden="true">${scenes[family]}</div><span class="project-visual-label">Representative project scene · ${esc(familyLabel)}</span><span class="project-visual-frame">F${String(index * 23 + (type === "launch" ? 24 : 312)).padStart(3,"0")}</span></div>`;
+    if (!entry || !entry.preview) return fallback;
+    return `<div class="project-visual project-visual-media" role="img" aria-label="Preview of ${esc(title)}"><img src="${esc(entry.preview)}" alt="Preview of ${esc(title)}" loading="lazy" /><span class="project-visual-label">Source preview${entry.video ? " · play in detail" : ""}</span></div>`;
   }
 
   function motionCard(item) {
@@ -423,17 +525,19 @@
   }
 
   function renderCommunity() {
-    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card">${ecosystemVisual(repo, index)}<div class="repo-card-copy"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p>${repo.stars || repo.popularitySignal ? `<div class="repo-popularity"><strong>${repo.stars ? `★ ${fmtStars(repo.stars)}` : "Curated"}</strong><span>${esc(repo.popularitySignal || `Researched ${repo.lastPush || "2026"}`)}</span></div>` : ""}<span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-copy="${esc(repo.reuseCommand)}">Copy setup</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div></article>`).join("");
+    $("#repo-ledger").innerHTML = ecosystem.map((repo, index) => `<article class="repo-card" data-open-lib="${index}"><button type="button" class="repo-open" data-open-lib="${index}" aria-label="Open ${esc(repo.name)} library">${ecosystemVisual(repo, index)}</button><div class="repo-card-copy"><span class="repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(repo.name)}</h3><p>${esc(repo.count)} ${esc(repo.countLabel)} · ${esc(repo.description)}</p>${repo.stars || repo.popularitySignal ? `<div class="repo-popularity"><strong>${repo.stars ? `★ ${fmtStars(repo.stars)}` : "Curated"}</strong><span>${esc(repo.popularitySignal || `Researched ${repo.lastPush || "2026"}`)}</span></div>` : ""}<span class="license-chip">${esc(repo.license)}</span><div class="repo-actions"><button type="button" data-open-lib="${index}">View library</button><button type="button" data-copy="${esc(repo.reusePrompt)}">Copy prompt</button><a href="${esc(repo.url)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div></article>`).join("");
+    const projectDetails = data.projectDetails || {};
     const projectCard = (name, type, index) => {
       const title = humanize(name);
       const launch = type === "launch";
+      const entry = projectDetails[name];
       const sourceUrl = launch
         ? `https://github.com/heygen-com/hyperframes-launches/tree/main/${name}`
         : `https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/${name}`;
       const prompt = launch
         ? `Study the “${title}” HyperFrames launch project as a pacing and composition reference. Create an original launch video for [PRODUCT], replace every brand and media asset, use deterministic seek-safe animation, and run npm run check.`
         : `Use the “${title}” Student Kit project as a technical reference for an original [FORMAT] video about [SUBJECT]. Replace AIS branding and media, preserve only reusable code patterns, and validate the finished composition.`;
-      return `<article class="project-reference-card">${projectVisual(name, type, index)}<div class="project-reference-copy"><span>${String(index + 1).padStart(2,"0")} · ${launch ? "Launch reference" : "Learning reference"}</span><h5>${esc(title)}</h5><div><button type="button" data-copy="${esc(prompt)}">Copy prompt</button><a href="${esc(sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></div></article>`;
+      return `<article class="project-reference-card"><button type="button" class="project-open" data-open-project="${esc(type)}:${esc(name)}" aria-label="Open ${esc(title)} project">${projectVisual(name, type, index, entry)}</button><div class="project-reference-copy"><span>${String(index + 1).padStart(2,"0")} · ${launch ? "Launch reference" : "Learning reference"}</span><h5>${esc(title)}</h5><div><button type="button" data-open-project="${esc(type)}:${esc(name)}">View project</button><button type="button" data-copy="${esc(prompt)}">Copy prompt</button><a href="${esc(sourceUrl)}" target="_blank" rel="noreferrer">Source ↗</a></div></div></article>`;
     };
     $("#launch-project-grid").innerHTML = data.launchProjects.map((name, index) => projectCard(name, "launch", index)).join("");
     $("#student-project-grid").innerHTML = data.studentProjects.map((name, index) => projectCard(name, "student", index)).join("");
@@ -489,6 +593,19 @@
         event.preventDefault();
         event.stopPropagation();
         toggleCommunityMotion(communityPlay.closest(".community-card"));
+        return;
+      }
+      const openLibButton = event.target.closest("[data-open-lib]");
+      if (openLibButton) {
+        event.preventDefault();
+        openLibrary(openLibButton.dataset.openLib);
+        return;
+      }
+      const openProjectButton = event.target.closest("[data-open-project]");
+      if (openProjectButton) {
+        event.preventDefault();
+        const [kind, ...rest] = openProjectButton.dataset.openProject.split(":");
+        openProject(kind, rest.join(":"));
         return;
       }
       const openButton = event.target.closest("[data-open]");

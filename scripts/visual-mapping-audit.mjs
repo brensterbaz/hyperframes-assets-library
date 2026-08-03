@@ -62,6 +62,35 @@ for (const key of ["spatial-ui", "physics-stack", "asset-pipeline", "component-s
   expect(threeRenderer.includes(`"${key}"`), `Three.js object factory does not render ${key}`);
 }
 
+// ── Community-collection previews (HyperFrames ecosystem + Remotion libraries) ──
+// Guarantees for the three previously placeholder-backed collections:
+//  1. any referenced preview/video file actually exists on disk (no broken wiring)
+//  2. previews are not reused between cards
+//  3. reports capture coverage (real media vs representative fallback) without
+//     failing on not-yet-captured cards — the capture backlog lives in capture-manifest.json.
+import path from "node:path";
+const seenMedia = new Set();
+const coverage = {};
+function auditPreview(collection, label, preview, video) {
+  coverage[collection] = coverage[collection] || { total: 0, real: 0 };
+  coverage[collection].total += 1;
+  for (const file of [preview, video].filter(Boolean)) {
+    if (/^https?:/.test(file)) continue;
+    expect(fs.existsSync(path.resolve(file)), `${collection} · ${label} references missing media file: ${file}`);
+    expect(!seenMedia.has(file), `${collection} media reused by another card: ${file}`);
+    seenMedia.add(file);
+  }
+  if (preview) coverage[collection].real += 1;
+}
+for (const repo of loadBrowserData("ecosystem-data.js", "VIDEO_ECOSYSTEM").hyperframes) {
+  auditPreview("hf-ecosystem", repo.name, repo.preview, repo.video);
+}
+for (const repo of remotion.repositories) {
+  auditPreview("remotion-library", repo.title, repo.previewUrl, repo.motionUrl);
+}
+const coverageLine = Object.entries(coverage).map(([k, v]) => `${k} ${v.real}/${v.total}`).join(" · ");
+console.log(`Community preview coverage: ${coverageLine}`);
+
 if (failures.length) {
   console.error(`Visual mapping audit failed (${failures.length})`);
   failures.forEach((failure) => console.error(`- ${failure}`));

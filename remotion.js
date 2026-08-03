@@ -276,12 +276,12 @@
 
   function renderRepositories() {
     $("#remotion-repositories").innerHTML = data.repositories.map((item, index) => `<article class="rm-repository-card">
-      <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} source gallery overview" loading="lazy" /><span class="rm-repo-media-label">Source gallery preview</span>` : repositoryDemo(item, index)}</div>
+      <button type="button" class="rm-repo-open" data-remotion-open="${esc(item.id)}" aria-label="Open ${esc(item.title)} library"><div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} source gallery overview" loading="lazy" /><span class="rm-repo-media-label">Source gallery preview</span>` : repositoryDemo(item, index)}</div></button>
       <div class="rm-repo-copy"><span class="rm-repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
         ${item.stars || item.popularitySignal ? `<div class="rm-repo-signal"><strong>${item.stars ? `★ ${fmtStars(item.stars)}` : "CURATED"}</strong><span>${esc(item.popularitySignal || `Last push ${item.lastPush}`)}</span></div>` : ""}
         <div class="rm-repo-count"><strong>${esc(item.count)}</strong><span>${esc(item.countLabel)}</span></div>
-        <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(example)}</span>`).join("")}</div>
-        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><div class="rm-repo-actions"><button type="button" data-copy="${esc(item.installCommand)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
+        <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(typeof example === "string" ? example : example.title)}</span>`).join("")}</div>
+        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><div class="rm-repo-actions"><button type="button" data-remotion-open="${esc(item.id)}">View library</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
     </article>`).join("");
   }
 
@@ -330,15 +330,34 @@
     playCard(card, true);
   }
 
+  // Interior gallery for a library's "full library" view. Examples may be plain
+  // names (string) now, or objects with preview/video once media is captured.
+  function repoItemsGallery(examples) {
+    if (!examples || !examples.length) return "";
+    const cells = examples.map((raw) => {
+      const item = typeof raw === "string" ? { title: raw } : raw;
+      const media = item.video
+        ? `<video muted loop playsinline preload="metadata" poster="${esc(item.preview || "")}" src="${esc(item.video)}" aria-hidden="true"></video>`
+        : item.preview
+          ? `<img src="${esc(item.preview)}" alt="Preview of ${esc(item.title)}" loading="lazy" />`
+          : `<span class="dialog-item-placeholder" aria-hidden="true">${esc((item.title || "").slice(0, 2).toUpperCase())}</span>`;
+      return `<figure class="dialog-item${item.preview || item.video ? " has-media" : ""}">${media}<figcaption>${esc(item.title)}</figcaption></figure>`;
+    }).join("");
+    return `<div class="dialog-items"><p class="dialog-items-title">Inside this library · ${examples.length}</p><div class="dialog-item-grid">${cells}</div></div>`;
+  }
+
   function openDetails(id) {
     const item = data.items.find((candidate) => candidate.id === id);
     if (!item) return;
     const command = item.importHint || item.installCommand || item.sourceUrl;
+    const isRepo = item.collection === "community";
     $("#remotion-dialog-content").innerHTML = `${media(item, true)}
       <div class="dialog-body rm-dialog-body">
         <p class="section-kicker">${esc(item.collectionTitle)} · ${esc(item.kind)}</p>
         <h2>${esc(item.title)}</h2>
         <p>${esc(item.description)}</p>
+        ${isRepo ? repoItemsGallery(item.examples) : ""}
+        ${isRepo && !(item.examples || []).some((e) => typeof e === "object" && (e.preview || e.video)) ? `<p class="dialog-note">Component previews are being captured — open the repository for the full set.</p>` : ""}
         <div class="dialog-facts"><div><span>Package</span><strong>${esc(item.package || "Repository")}</strong></div><div><span>Symbol</span><strong>${esc(item.symbol)}</strong></div><div><span>License signal</span><strong>${esc(item.licenseSignal)}</strong></div></div>
         ${item.installCommand ? `<div class="command-box"><code>${esc(item.installCommand)}</code><button type="button" data-copy="${esc(item.installCommand)}">Copy install</button></div>` : ""}
         ${item.importHint ? `<div class="command-box rm-import-box"><code>${esc(item.importHint)}</code><button type="button" data-copy="${esc(item.importHint)}">Copy import</button></div>` : ""}
