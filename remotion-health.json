@@ -5,16 +5,16 @@
   "officialCommit": "1201aa5524b30a42d82aebcbf92a682b0522144a",
   "remotionVersion": "4.0.504",
   "stats": {
-    "items": 200,
-    "officialComponents": 125,
+    "items": 201,
+    "officialComponents": 126,
     "coreAndMedia": 26,
-    "effects": 62,
+    "effects": 63,
     "transitions": 19,
     "shapesAndAnnotations": 18,
     "templates": 22,
     "soundEffects": 32,
     "communityLibraries": 21,
-    "cachedOfficialPreviews": 106,
+    "cachedOfficialPreviews": 107,
     "motionClips": 11
   }
 }

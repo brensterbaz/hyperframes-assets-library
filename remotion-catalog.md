@@ -131,7 +131,7 @@ Renders an image into a canvas and accepts the official canvas effect pipeline.
 - Import: `import {CanvasImage} from "remotion";`
 - Install: `npm install remotion`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/canvas-image)
+- Documentation: [official docs](https://www.remotion.dev/docs/canvasimage)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core)
 
 ### <Loop>
@@ -157,7 +157,7 @@ Decodes video outside the browser tab for frame-accurate rendering.
 - Import: `import {OffthreadVideo} from "remotion";`
 - Install: `npm install remotion`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/offthread-video)
+- Documentation: [official docs](https://www.remotion.dev/docs/offthreadvideo)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core)
 
 ### <AnimatedImage>
@@ -170,7 +170,7 @@ Displays animated GIF, AVIF or WebP media synchronized to the composition timeli
 - Import: `import {AnimatedImage} from "remotion";`
 - Install: `npm install remotion`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/animated-image)
+- Documentation: [official docs](https://www.remotion.dev/docs/animatedimage)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core)
 
 ### <Sequence>
@@ -308,7 +308,7 @@ Renders Rive state-machine animation synchronized with the current frame.
 - Import: `import {RemotionRiveCanvas} from "@remotion/rive";`
 - Install: `npm install @remotion/rive`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/rive-canvas)
+- Documentation: [official docs](https://www.remotion.dev/docs/rive)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### <ThreeCanvas>
@@ -334,7 +334,7 @@ Samples adjacent frames to simulate camera motion blur.
 - Import: `import {CameraMotionBlur} from "@remotion/motion-blur";`
 - Install: `npm install @remotion/motion-blur`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/camera-motion-blur)
+- Documentation: [official docs](https://www.remotion.dev/docs/motion-blur/camera-motion-blur)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### <Trail>
@@ -347,7 +347,7 @@ Creates repeated temporal copies behind animated content.
 - Import: `import {Trail} from "@remotion/motion-blur";`
 - Install: `npm install @remotion/motion-blur`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/trail)
+- Documentation: [official docs](https://www.remotion.dev/docs/motion-blur/trail)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### <LightLeak>
@@ -360,7 +360,7 @@ Adds a photographic light-leak overlay; the package is deprecated in favor of th
 - Import: `import {LightLeak} from "@remotion/light-leaks";`
 - Install: `npm install @remotion/light-leaks`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/light-leak)
+- Documentation: [official docs](https://www.remotion.dev/docs/light-leaks/light-leak)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### createRoundedTextBox()
@@ -378,7 +378,7 @@ Computes a smoothly rounded multi-line box path behind text.
 
 ## Canvas effects
 
-62 records
+63 records
 
 ### Barrel Distortion
 
@@ -1122,17 +1122,31 @@ Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible med
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/tint)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
-### Translate
+### Uv Translate
 
-Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.
+Uv Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.
 
-- ID: `remotion:effects:translate`
+- ID: `remotion:effects:uv-translate`
 - Kind: `canvas-effect`
 - Package: `@remotion/effects`
-- Import: `import {translate} from "@remotion/effects/translate";`
+- Import: `import {uvTranslate} from "@remotion/effects/uv-translate";`
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Preview: [open still](/assets/remotion/effects/translate.jpg)
+- Preview: [open still](/assets/remotion/effects/uv-translate.jpg)
+- Documentation: [official docs](https://www.remotion.dev/docs/effects/uv-translate)
+- Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
+
+### Xy Translate
+
+Xy Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.
+
+- ID: `remotion:effects:xy-translate`
+- Kind: `canvas-effect`
+- Package: `@remotion/effects`
+- Import: `import {xyTranslate} from "@remotion/effects/xy-translate";`
+- Install: `npm install @remotion/effects`
+- License signal: Remotion License — free and company-license conditions vary; check current terms
+- Preview: [open still](/assets/remotion/effects/xy-translate.jpg)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/xy-translate)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 

@@ -6,16 +6,16 @@ window.REMOTION_CATALOG = {
   "officialRepository": "https://github.com/remotion-dev/remotion",
   "officialDocs": "https://www.remotion.dev/docs",
   "stats": {
-    "items": 200,
-    "officialComponents": 125,
+    "items": 201,
+    "officialComponents": 126,
     "coreAndMedia": 26,
-    "effects": 62,
+    "effects": 63,
     "transitions": 19,
     "shapesAndAnnotations": 18,
     "templates": 22,
     "soundEffects": 32,
     "communityLibraries": 21,
-    "cachedOfficialPreviews": 106,
+    "cachedOfficialPreviews": 107,
     "motionClips": 11
   },
   "collections": [
@@ -41,7 +41,7 @@ window.REMOTION_CATALOG = {
       "id": "effects",
       "title": "Canvas effects",
       "package": "@remotion/effects",
-      "count": 62
+      "count": 63
     },
     {
       "id": "transitions",
@@ -267,7 +267,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/canvas-image",
+      "docsUrl": "https://www.remotion.dev/docs/canvasimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {CanvasImage} from \"remotion\";",
@@ -319,7 +319,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/offthread-video",
+      "docsUrl": "https://www.remotion.dev/docs/offthreadvideo",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {OffthreadVideo} from \"remotion\";",
@@ -345,7 +345,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/animated-image",
+      "docsUrl": "https://www.remotion.dev/docs/animatedimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {AnimatedImage} from \"remotion\";",
@@ -605,7 +605,7 @@ window.REMOTION_CATALOG = {
         "@remotion/rive",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/rive-canvas",
+      "docsUrl": "https://www.remotion.dev/docs/rive",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/rive",
       "importHint": "import {RemotionRiveCanvas} from \"@remotion/rive\";",
@@ -657,7 +657,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/camera-motion-blur",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/camera-motion-blur",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {CameraMotionBlur} from \"@remotion/motion-blur\";",
@@ -683,7 +683,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/trail",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/trail",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {Trail} from \"@remotion/motion-blur\";",
@@ -709,7 +709,7 @@ window.REMOTION_CATALOG = {
         "@remotion/light-leaks",
         "deprecated"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/light-leak",
+      "docsUrl": "https://www.remotion.dev/docs/light-leaks/light-leak",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/light-leaks",
       "importHint": "import {LightLeak} from \"@remotion/light-leaks\";",
@@ -2124,9 +2124,35 @@ window.REMOTION_CATALOG = {
       "visual": "effect-tint"
     },
     {
-      "id": "remotion:effects:translate",
+      "id": "remotion:effects:uv-translate",
       "framework": "remotion",
-      "name": "translate",
+      "name": "uv-translate",
+      "collection": "effects",
+      "collectionTitle": "Canvas effects",
+      "package": "@remotion/effects",
+      "tags": [
+        "effects",
+        "@remotion/effects",
+        "official"
+      ],
+      "docsUrl": "https://www.remotion.dev/docs/effects/uv-translate",
+      "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects",
+      "installCommand": "npm install @remotion/effects",
+      "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
+      "deprecated": false,
+      "title": "Uv Translate",
+      "symbol": "uvTranslate()",
+      "kind": "canvas-effect",
+      "description": "Uv Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {uvTranslate} from \"@remotion/effects/uv-translate\";",
+      "previewUrl": "assets/remotion/effects/uv-translate.jpg",
+      "motionUrl": null,
+      "visual": "effect-uv-translate"
+    },
+    {
+      "id": "remotion:effects:xy-translate",
+      "framework": "remotion",
+      "name": "xy-translate",
       "collection": "effects",
       "collectionTitle": "Canvas effects",
       "package": "@remotion/effects",
@@ -2140,14 +2166,14 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Translate",
-      "symbol": "translate()",
+      "title": "Xy Translate",
+      "symbol": "xyTranslate()",
       "kind": "canvas-effect",
-      "description": "Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {translate} from \"@remotion/effects/translate\";",
-      "previewUrl": "assets/remotion/effects/translate.jpg",
+      "description": "Xy Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {xyTranslate} from \"@remotion/effects/xy-translate\";",
+      "previewUrl": "assets/remotion/effects/xy-translate.jpg",
       "motionUrl": null,
-      "visual": "effect-translate"
+      "visual": "effect-xy-translate"
     },
     {
       "id": "remotion:effects:tv-signal-off",
@@ -5882,7 +5908,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/canvas-image",
+      "docsUrl": "https://www.remotion.dev/docs/canvasimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {CanvasImage} from \"remotion\";",
@@ -5934,7 +5960,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/offthread-video",
+      "docsUrl": "https://www.remotion.dev/docs/offthreadvideo",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {OffthreadVideo} from \"remotion\";",
@@ -5960,7 +5986,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/animated-image",
+      "docsUrl": "https://www.remotion.dev/docs/animatedimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {AnimatedImage} from \"remotion\";",
@@ -6220,7 +6246,7 @@ window.REMOTION_CATALOG = {
         "@remotion/rive",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/rive-canvas",
+      "docsUrl": "https://www.remotion.dev/docs/rive",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/rive",
       "importHint": "import {RemotionRiveCanvas} from \"@remotion/rive\";",
@@ -6272,7 +6298,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/camera-motion-blur",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/camera-motion-blur",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {CameraMotionBlur} from \"@remotion/motion-blur\";",
@@ -6298,7 +6324,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/trail",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/trail",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {Trail} from \"@remotion/motion-blur\";",
@@ -6324,7 +6350,7 @@ window.REMOTION_CATALOG = {
         "@remotion/light-leaks",
         "deprecated"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/light-leak",
+      "docsUrl": "https://www.remotion.dev/docs/light-leaks/light-leak",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/light-leaks",
       "importHint": "import {LightLeak} from \"@remotion/light-leaks\";",
@@ -7739,9 +7765,35 @@ window.REMOTION_CATALOG = {
       "visual": "effect-tint"
     },
     {
-      "id": "remotion:effects:translate",
+      "id": "remotion:effects:uv-translate",
       "framework": "remotion",
-      "name": "translate",
+      "name": "uv-translate",
+      "collection": "effects",
+      "collectionTitle": "Canvas effects",
+      "package": "@remotion/effects",
+      "tags": [
+        "effects",
+        "@remotion/effects",
+        "official"
+      ],
+      "docsUrl": "https://www.remotion.dev/docs/effects/uv-translate",
+      "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects",
+      "installCommand": "npm install @remotion/effects",
+      "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
+      "deprecated": false,
+      "title": "Uv Translate",
+      "symbol": "uvTranslate()",
+      "kind": "canvas-effect",
+      "description": "Uv Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {uvTranslate} from \"@remotion/effects/uv-translate\";",
+      "previewUrl": "assets/remotion/effects/uv-translate.jpg",
+      "motionUrl": null,
+      "visual": "effect-uv-translate"
+    },
+    {
+      "id": "remotion:effects:xy-translate",
+      "framework": "remotion",
+      "name": "xy-translate",
       "collection": "effects",
       "collectionTitle": "Canvas effects",
       "package": "@remotion/effects",
@@ -7755,14 +7807,14 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Translate",
-      "symbol": "translate()",
+      "title": "Xy Translate",
+      "symbol": "xyTranslate()",
       "kind": "canvas-effect",
-      "description": "Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {translate} from \"@remotion/effects/translate\";",
-      "previewUrl": "assets/remotion/effects/translate.jpg",
+      "description": "Xy Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {xyTranslate} from \"@remotion/effects/xy-translate\";",
+      "previewUrl": "assets/remotion/effects/xy-translate.jpg",
       "motionUrl": null,
-      "visual": "effect-translate"
+      "visual": "effect-xy-translate"
     },
     {
       "id": "remotion:effects:tv-signal-off",

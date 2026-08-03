@@ -20,7 +20,7 @@ The official registry is complete at commit 74fadf69c464c0e0658bd7a6b740986fc3ac
 ## Remotion Component Atlas
 
 - [Interactive Remotion catalog](/remotion): Search and visually inspect official components, effects, transitions, shapes, templates and community sources.
-- [Remotion structured catalog](/remotion-catalog.json): Preferred source for Mission Control and programmatic ingestion; 200 stable records.
+- [Remotion structured catalog](/remotion-catalog.json): Preferred source for Mission Control and programmatic ingestion; 201 stable records.
 - [Remotion Obsidian document](/remotion-catalog.md): Markdown with YAML frontmatter, install hints, license signals and media links.
 - [Remotion health manifest](/remotion-health.json): Snapshot commit, package version and verified counts.
 

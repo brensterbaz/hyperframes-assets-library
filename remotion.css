@@ -151,7 +151,8 @@
 
 .rm-effect-mirror .rm-effect-after .rm-effect-scene { transform: scaleX(-1); }
 .rm-effect-scale .rm-effect-after .rm-effect-scene { transform: scale(.72); }
-.rm-effect-translate .rm-effect-after .rm-effect-scene { transform: translate(18px,-9px); }
+.rm-effect-xy-translate .rm-effect-after .rm-effect-scene { transform: translate(18px,-9px); }
+.rm-effect-uv-translate .rm-effect-after .rm-effect-scene { transform: translate(-14px,11px); }
 .rm-effect-skew .rm-effect-after .rm-effect-scene { transform: skewX(-17deg) scale(.92); }
 .rm-effect-fisheye .rm-effect-after .rm-effect-scene, .rm-effect-barrel-distortion .rm-effect-after .rm-effect-scene { border-radius: 50%; transform: scale(1.22); }
 .rm-effect-corner-pin .rm-effect-after .rm-effect-scene { clip-path: polygon(12% 7%,95% 18%,82% 94%,2% 75%); transform: scale(.92); }

@@ -41,12 +41,24 @@ function remotionSfxUrl(name) {
   return `https://remotion.media/${fileName}.wav`;
 }
 
+// Real Remotion docs slugs for component/integration pages whose slug is not a
+// plain kebab of the symbol (verified against remotion.dev).
+const componentDocsOverrides = {
+  "canvas-image": "canvasimage",
+  "offthread-video": "offthreadvideo",
+  "animated-image": "animatedimage",
+  "rive-canvas": "rive",
+  "trail": "motion-blur/trail",
+  "camera-motion-blur": "motion-blur/camera-motion-blur",
+  "light-leak": "light-leaks/light-leak",
+};
+
 function docsUrl(collection, name) {
   const routes = {
-    core: `https://www.remotion.dev/docs/${name}`,
+    core: `https://www.remotion.dev/docs/${componentDocsOverrides[name] || name}`,
     media: `https://www.remotion.dev/docs/media/${name}`,
-    integrations: `https://www.remotion.dev/docs/${name}`,
-    effects: `https://www.remotion.dev/docs/effects/${name === "translate" ? "xy-translate" : name}`,
+    integrations: `https://www.remotion.dev/docs/${componentDocsOverrides[name] || name}`,
+    effects: `https://www.remotion.dev/docs/effects/${name}`,
     transitions: `https://www.remotion.dev/docs/transitions/presentations/${name}`,
     shapes: `https://www.remotion.dev/docs/shapes/${name}`,
     annotations: `https://www.remotion.dev/docs/rough-notation/${name}`,
