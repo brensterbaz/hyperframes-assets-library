@@ -1,0 +1,10 @@
+import { bundle } from "@remotion/bundler";
+import { renderStill, selectComposition } from "@remotion/renderer";
+import path from "node:path";
+console.log("Bundling…");
+const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
+console.log("Selecting composition…");
+const composition = await selectComposition({ serveUrl, id: "effect-blur" });
+console.log("Rendering still (downloads headless chrome on first run)…");
+await renderStill({ serveUrl, composition, output: path.resolve("out/blur-spike.png"), chromiumOptions: { gl: "angle" } });
+console.log("DONE -> out/blur-spike.png");

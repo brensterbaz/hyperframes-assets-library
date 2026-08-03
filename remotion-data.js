@@ -16,7 +16,7 @@ window.REMOTION_CATALOG = {
     "soundEffects": 32,
     "communityLibraries": 21,
     "cachedOfficialPreviews": 107,
-    "motionClips": 11
+    "motionClips": 74
   },
   "collections": [
     {
@@ -768,7 +768,8 @@ window.REMOTION_CATALOG = {
       "description": "Barrel Distortion canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {barrelDistortion} from \"@remotion/effects/barrel-distortion\";",
       "previewUrl": "assets/remotion/effects/barrel-distortion.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/barrel-distortion.mp4",
+      "videoDuration": 2,
       "visual": "effect-barrel-distortion"
     },
     {
@@ -794,7 +795,8 @@ window.REMOTION_CATALOG = {
       "description": "Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {blur} from \"@remotion/effects/blur\";",
       "previewUrl": "assets/remotion/effects/blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-blur"
     },
     {
@@ -820,7 +822,8 @@ window.REMOTION_CATALOG = {
       "description": "Burlap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {burlap} from \"@remotion/effects/burlap\";",
       "previewUrl": "assets/remotion/effects/burlap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/burlap.mp4",
+      "videoDuration": 2,
       "visual": "effect-burlap"
     },
     {
@@ -846,7 +849,8 @@ window.REMOTION_CATALOG = {
       "description": "Flannel canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {flannel} from \"@remotion/effects/flannel\";",
       "previewUrl": "assets/remotion/effects/flannel.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/flannel.mp4",
+      "videoDuration": 2,
       "visual": "effect-flannel"
     },
     {
@@ -872,7 +876,8 @@ window.REMOTION_CATALOG = {
       "description": "Checkerboard canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {checkerboard} from \"@remotion/effects/checkerboard\";",
       "previewUrl": "assets/remotion/effects/checkerboard.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/checkerboard.mp4",
+      "videoDuration": 2,
       "visual": "effect-checkerboard"
     },
     {
@@ -898,7 +903,8 @@ window.REMOTION_CATALOG = {
       "description": "Chromatic Aberration canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {chromaticAberration} from \"@remotion/effects/chromatic-aberration\";",
       "previewUrl": "assets/remotion/effects/chromatic-aberration.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/chromatic-aberration.mp4",
+      "videoDuration": 2,
       "visual": "effect-chromatic-aberration"
     },
     {
@@ -924,7 +930,8 @@ window.REMOTION_CATALOG = {
       "description": "Color Key canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {colorKey} from \"@remotion/effects/color-key\";",
       "previewUrl": "assets/remotion/effects/color-key.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/color-key.mp4",
+      "videoDuration": 2,
       "visual": "effect-color-key"
     },
     {
@@ -950,7 +957,8 @@ window.REMOTION_CATALOG = {
       "description": "Brightness canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {brightness} from \"@remotion/effects/brightness\";",
       "previewUrl": "assets/remotion/effects/brightness.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/brightness.mp4",
+      "videoDuration": 2,
       "visual": "effect-brightness"
     },
     {
@@ -976,7 +984,8 @@ window.REMOTION_CATALOG = {
       "description": "Contrast canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contrast} from \"@remotion/effects/contrast\";",
       "previewUrl": "assets/remotion/effects/contrast.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contrast.mp4",
+      "videoDuration": 2,
       "visual": "effect-contrast"
     },
     {
@@ -1002,7 +1011,8 @@ window.REMOTION_CATALOG = {
       "description": "Contour Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contourLines} from \"@remotion/effects/contour-lines\";",
       "previewUrl": "assets/remotion/effects/contour-lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contour-lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-contour-lines"
     },
     {
@@ -1028,7 +1038,8 @@ window.REMOTION_CATALOG = {
       "description": "Drop Shadow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dropShadow} from \"@remotion/effects/drop-shadow\";",
       "previewUrl": "assets/remotion/effects/drop-shadow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/drop-shadow.mp4",
+      "videoDuration": 2,
       "visual": "effect-drop-shadow"
     },
     {
@@ -1054,7 +1065,8 @@ window.REMOTION_CATALOG = {
       "description": "Duotone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {duotone} from \"@remotion/effects/duotone\";",
       "previewUrl": "assets/remotion/effects/duotone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/duotone.mp4",
+      "videoDuration": 2,
       "visual": "effect-duotone"
     },
     {
@@ -1080,7 +1092,8 @@ window.REMOTION_CATALOG = {
       "description": "Emboss canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {emboss} from \"@remotion/effects/emboss\";",
       "previewUrl": "assets/remotion/effects/emboss.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/emboss.mp4",
+      "videoDuration": 2,
       "visual": "effect-emboss"
     },
     {
@@ -1106,7 +1119,8 @@ window.REMOTION_CATALOG = {
       "description": "Evolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {evolve} from \"@remotion/effects/evolve\";",
       "previewUrl": "assets/remotion/effects/evolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/evolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-evolve"
     },
     {
@@ -1132,7 +1146,8 @@ window.REMOTION_CATALOG = {
       "description": "Fisheye canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {fisheye} from \"@remotion/effects/fisheye\";",
       "previewUrl": "assets/remotion/effects/fisheye.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/fisheye.mp4",
+      "videoDuration": 2,
       "visual": "effect-fisheye"
     },
     {
@@ -1158,7 +1173,8 @@ window.REMOTION_CATALOG = {
       "description": "Corner Pin canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {cornerPin} from \"@remotion/effects/corner-pin\";",
       "previewUrl": "assets/remotion/effects/corner-pin.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/corner-pin.mp4",
+      "videoDuration": 2,
       "visual": "effect-corner-pin"
     },
     {
@@ -1184,7 +1200,8 @@ window.REMOTION_CATALOG = {
       "description": "Glow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {glow} from \"@remotion/effects/glow\";",
       "previewUrl": "assets/remotion/effects/glow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/glow.mp4",
+      "videoDuration": 2,
       "visual": "effect-glow"
     },
     {
@@ -1210,7 +1227,8 @@ window.REMOTION_CATALOG = {
       "description": "Gridlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {gridlines} from \"@remotion/effects/gridlines\";",
       "previewUrl": "assets/remotion/effects/gridlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/gridlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-gridlines"
     },
     {
@@ -1236,7 +1254,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftone} from \"@remotion/effects/halftone\";",
       "previewUrl": "assets/remotion/effects/halftone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone"
     },
     {
@@ -1262,7 +1281,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftoneLinearGradient} from \"@remotion/effects/halftone-linear-gradient\";",
       "previewUrl": "assets/remotion/effects/halftone-linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone-linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone-linear-gradient"
     },
     {
@@ -1288,7 +1308,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixel Dissolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelDissolve} from \"@remotion/effects/pixel-dissolve\";",
       "previewUrl": "assets/remotion/effects/pixel-dissolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixel-dissolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixel-dissolve"
     },
     {
@@ -1314,7 +1335,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelate} from \"@remotion/effects/pixelate\";",
       "previewUrl": "assets/remotion/effects/pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixelate"
     },
     {
@@ -1340,7 +1362,8 @@ window.REMOTION_CATALOG = {
       "description": "Grayscale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {grayscale} from \"@remotion/effects/grayscale\";",
       "previewUrl": "assets/remotion/effects/grayscale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/grayscale.mp4",
+      "videoDuration": 2,
       "visual": "effect-grayscale"
     },
     {
@@ -1366,7 +1389,8 @@ window.REMOTION_CATALOG = {
       "description": "Hue canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {hue} from \"@remotion/effects/hue\";",
       "previewUrl": "assets/remotion/effects/hue.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/hue.mp4",
+      "videoDuration": 2,
       "visual": "effect-hue"
     },
     {
@@ -1392,7 +1416,8 @@ window.REMOTION_CATALOG = {
       "description": "Invert canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {invert} from \"@remotion/effects/invert\";",
       "previewUrl": "assets/remotion/effects/invert.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/invert.mp4",
+      "videoDuration": 2,
       "visual": "effect-invert"
     },
     {
@@ -1418,7 +1443,8 @@ window.REMOTION_CATALOG = {
       "description": "Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lines} from \"@remotion/effects/lines\";",
       "previewUrl": "assets/remotion/effects/lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-lines"
     },
     {
@@ -1444,7 +1470,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradient} from \"@remotion/effects/linear-gradient\";",
       "previewUrl": "assets/remotion/effects/linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient"
     },
     {
@@ -1470,7 +1497,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradientTint} from \"@remotion/effects/linear-gradient-tint\";",
       "previewUrl": "assets/remotion/effects/linear-gradient-tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient-tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient-tint"
     },
     {
@@ -1496,7 +1524,8 @@ window.REMOTION_CATALOG = {
       "description": "Liquid Contours canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {liquidContours} from \"@remotion/effects/liquid-contours\";",
       "previewUrl": "assets/remotion/effects/liquid-contours.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/liquid-contours.mp4",
+      "videoDuration": 2,
       "visual": "effect-liquid-contours"
     },
     {
@@ -1522,7 +1551,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressiveBlur} from \"@remotion/effects/linear-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-blur"
     },
     {
@@ -1548,7 +1578,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressivePixelate} from \"@remotion/effects/linear-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-pixelate"
     },
     {
@@ -1574,7 +1605,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Leak canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightLeak} from \"@remotion/effects/light-leak\";",
       "previewUrl": "assets/remotion/effects/light-leak.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-leak.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-leak"
     },
     {
@@ -1600,7 +1632,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Trail canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightTrail} from \"@remotion/effects/light-trail\";",
       "previewUrl": "assets/remotion/effects/light-trail.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-trail.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-trail"
     },
     {
@@ -1626,7 +1659,8 @@ window.REMOTION_CATALOG = {
       "description": "Dot Grid canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dotGrid} from \"@remotion/effects/dot-grid\";",
       "previewUrl": "assets/remotion/effects/dot-grid.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/dot-grid.mp4",
+      "videoDuration": 2,
       "visual": "effect-dot-grid"
     },
     {
@@ -1652,7 +1686,8 @@ window.REMOTION_CATALOG = {
       "description": "Mirror canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {mirror} from \"@remotion/effects/mirror\";",
       "previewUrl": "assets/remotion/effects/mirror.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/mirror.mp4",
+      "videoDuration": 2,
       "visual": "effect-mirror"
     },
     {
@@ -1678,7 +1713,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noise} from \"@remotion/effects/noise\";",
       "previewUrl": "assets/remotion/effects/noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise"
     },
     {
@@ -1704,7 +1740,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise Displacement canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noiseDisplacement} from \"@remotion/effects/noise-displacement\";",
       "previewUrl": "assets/remotion/effects/noise-displacement.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise-displacement.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise-displacement"
     },
     {
@@ -1730,7 +1767,8 @@ window.REMOTION_CATALOG = {
       "description": "Paper canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {paper} from \"@remotion/effects/paper\";",
       "previewUrl": "assets/remotion/effects/paper.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/paper.mp4",
+      "videoDuration": 2,
       "visual": "effect-paper"
     },
     {
@@ -1756,7 +1794,8 @@ window.REMOTION_CATALOG = {
       "description": "Roughen Edges canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {roughenEdges} from \"@remotion/effects/roughen-edges\";",
       "previewUrl": "assets/remotion/effects/roughen-edges.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/roughen-edges.mp4",
+      "videoDuration": 2,
       "visual": "effect-roughen-edges"
     },
     {
@@ -1782,7 +1821,8 @@ window.REMOTION_CATALOG = {
       "description": "Pattern canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pattern} from \"@remotion/effects/pattern\";",
       "previewUrl": "assets/remotion/effects/pattern.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pattern.mp4",
+      "videoDuration": 2,
       "visual": "effect-pattern"
     },
     {
@@ -1808,7 +1848,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressiveBlur} from \"@remotion/effects/radial-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-blur"
     },
     {
@@ -1834,7 +1875,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressivePixelate} from \"@remotion/effects/radial-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-pixelate"
     },
     {
@@ -1860,7 +1902,8 @@ window.REMOTION_CATALOG = {
       "description": "Rings canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {rings} from \"@remotion/effects/rings\";",
       "previewUrl": "assets/remotion/effects/rings.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/rings.mp4",
+      "videoDuration": 2,
       "visual": "effect-rings"
     },
     {
@@ -1886,7 +1929,8 @@ window.REMOTION_CATALOG = {
       "description": "Saturation canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {saturation} from \"@remotion/effects/saturation\";",
       "previewUrl": "assets/remotion/effects/saturation.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/saturation.mp4",
+      "videoDuration": 2,
       "visual": "effect-saturation"
     },
     {
@@ -1912,7 +1956,8 @@ window.REMOTION_CATALOG = {
       "description": "Scanlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scanlines} from \"@remotion/effects/scanlines\";",
       "previewUrl": "assets/remotion/effects/scanlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scanlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-scanlines"
     },
     {
@@ -1938,7 +1983,8 @@ window.REMOTION_CATALOG = {
       "description": "Scale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scale} from \"@remotion/effects/scale\";",
       "previewUrl": "assets/remotion/effects/scale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scale.mp4",
+      "videoDuration": 2,
       "visual": "effect-scale"
     },
     {
@@ -1964,7 +2010,8 @@ window.REMOTION_CATALOG = {
       "description": "Shine canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shine} from \"@remotion/effects/shine\";",
       "previewUrl": "assets/remotion/effects/shine.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shine.mp4",
+      "videoDuration": 2,
       "visual": "effect-shine"
     },
     {
@@ -1990,7 +2037,8 @@ window.REMOTION_CATALOG = {
       "description": "Shrinkwrap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shrinkwrap} from \"@remotion/effects/shrinkwrap\";",
       "previewUrl": "assets/remotion/effects/shrinkwrap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shrinkwrap.mp4",
+      "videoDuration": 2,
       "visual": "effect-shrinkwrap"
     },
     {
@@ -2016,7 +2064,8 @@ window.REMOTION_CATALOG = {
       "description": "Skew canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {skew} from \"@remotion/effects/skew\";",
       "previewUrl": "assets/remotion/effects/skew.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/skew.mp4",
+      "videoDuration": 2,
       "visual": "effect-skew"
     },
     {
@@ -2042,7 +2091,8 @@ window.REMOTION_CATALOG = {
       "description": "Speckle canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {speckle} from \"@remotion/effects/speckle\";",
       "previewUrl": "assets/remotion/effects/speckle.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/speckle.mp4",
+      "videoDuration": 2,
       "visual": "effect-speckle"
     },
     {
@@ -2068,7 +2118,8 @@ window.REMOTION_CATALOG = {
       "description": "Starburst canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {starburst} from \"@remotion/effects/starburst\";",
       "previewUrl": "assets/remotion/effects/starburst.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/starburst.mp4",
+      "videoDuration": 2,
       "visual": "effect-starburst"
     },
     {
@@ -2094,7 +2145,8 @@ window.REMOTION_CATALOG = {
       "description": "Thermal Vision canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {thermalVision} from \"@remotion/effects/thermal-vision\";",
       "previewUrl": "assets/remotion/effects/thermal-vision.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/thermal-vision.mp4",
+      "videoDuration": 2,
       "visual": "effect-thermal-vision"
     },
     {
@@ -2120,7 +2172,8 @@ window.REMOTION_CATALOG = {
       "description": "Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tint} from \"@remotion/effects/tint\";",
       "previewUrl": "assets/remotion/effects/tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-tint"
     },
     {
@@ -2140,13 +2193,14 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Uv Translate",
+      "title": "UV Translate",
       "symbol": "uvTranslate()",
       "kind": "canvas-effect",
-      "description": "Uv Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {uvTranslate} from \"@remotion/effects/uv-translate\";",
+      "description": "UV Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {uvTranslate} from \"@remotion/effects/translate\";",
       "previewUrl": "assets/remotion/effects/uv-translate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/uv-translate.mp4",
+      "videoDuration": 2,
       "visual": "effect-uv-translate"
     },
     {
@@ -2166,13 +2220,14 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Xy Translate",
+      "title": "XY Translate",
       "symbol": "xyTranslate()",
       "kind": "canvas-effect",
-      "description": "Xy Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {xyTranslate} from \"@remotion/effects/xy-translate\";",
+      "description": "XY Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {xyTranslate} from \"@remotion/effects/translate\";",
       "previewUrl": "assets/remotion/effects/xy-translate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/xy-translate.mp4",
+      "videoDuration": 2,
       "visual": "effect-xy-translate"
     },
     {
@@ -2198,7 +2253,8 @@ window.REMOTION_CATALOG = {
       "description": "TV Signal Off canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tvSignalOff} from \"@remotion/effects/tv-signal-off\";",
       "previewUrl": "assets/remotion/effects/tv-signal-off.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tv-signal-off.mp4",
+      "videoDuration": 2,
       "visual": "effect-tv-signal-off"
     },
     {
@@ -2224,7 +2280,8 @@ window.REMOTION_CATALOG = {
       "description": "Venetian Blinds canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {venetianBlinds} from \"@remotion/effects/venetian-blinds\";",
       "previewUrl": "assets/remotion/effects/venetian-blinds.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/venetian-blinds.mp4",
+      "videoDuration": 2,
       "visual": "effect-venetian-blinds"
     },
     {
@@ -2250,7 +2307,8 @@ window.REMOTION_CATALOG = {
       "description": "Vignette canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {vignette} from \"@remotion/effects/vignette\";",
       "previewUrl": "assets/remotion/effects/vignette.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/vignette.mp4",
+      "videoDuration": 2,
       "visual": "effect-vignette"
     },
     {
@@ -2276,7 +2334,8 @@ window.REMOTION_CATALOG = {
       "description": "Wave canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {wave} from \"@remotion/effects/wave\";",
       "previewUrl": "assets/remotion/effects/wave.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/wave.mp4",
+      "videoDuration": 2,
       "visual": "effect-wave"
     },
     {
@@ -2302,7 +2361,8 @@ window.REMOTION_CATALOG = {
       "description": "Waves canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {waves} from \"@remotion/effects/waves\";",
       "previewUrl": "assets/remotion/effects/waves.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/waves.mp4",
+      "videoDuration": 2,
       "visual": "effect-waves"
     },
     {
@@ -2328,7 +2388,8 @@ window.REMOTION_CATALOG = {
       "description": "White Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {whiteNoise} from \"@remotion/effects/white-noise\";",
       "previewUrl": "assets/remotion/effects/white-noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/white-noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-white-noise"
     },
     {
@@ -2354,7 +2415,8 @@ window.REMOTION_CATALOG = {
       "description": "Zoom Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zoomBlur} from \"@remotion/effects/zoom-blur\";",
       "previewUrl": "assets/remotion/effects/zoom-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zoom-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-zoom-blur"
     },
     {
@@ -2380,7 +2442,8 @@ window.REMOTION_CATALOG = {
       "description": "Zigzag canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zigzag} from \"@remotion/effects/zigzag\";",
       "previewUrl": "assets/remotion/effects/zigzag.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zigzag.mp4",
+      "videoDuration": 2,
       "visual": "effect-zigzag"
     },
     {
@@ -6409,7 +6472,8 @@ window.REMOTION_CATALOG = {
       "description": "Barrel Distortion canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {barrelDistortion} from \"@remotion/effects/barrel-distortion\";",
       "previewUrl": "assets/remotion/effects/barrel-distortion.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/barrel-distortion.mp4",
+      "videoDuration": 2,
       "visual": "effect-barrel-distortion"
     },
     {
@@ -6435,7 +6499,8 @@ window.REMOTION_CATALOG = {
       "description": "Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {blur} from \"@remotion/effects/blur\";",
       "previewUrl": "assets/remotion/effects/blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-blur"
     },
     {
@@ -6461,7 +6526,8 @@ window.REMOTION_CATALOG = {
       "description": "Burlap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {burlap} from \"@remotion/effects/burlap\";",
       "previewUrl": "assets/remotion/effects/burlap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/burlap.mp4",
+      "videoDuration": 2,
       "visual": "effect-burlap"
     },
     {
@@ -6487,7 +6553,8 @@ window.REMOTION_CATALOG = {
       "description": "Flannel canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {flannel} from \"@remotion/effects/flannel\";",
       "previewUrl": "assets/remotion/effects/flannel.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/flannel.mp4",
+      "videoDuration": 2,
       "visual": "effect-flannel"
     },
     {
@@ -6513,7 +6580,8 @@ window.REMOTION_CATALOG = {
       "description": "Checkerboard canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {checkerboard} from \"@remotion/effects/checkerboard\";",
       "previewUrl": "assets/remotion/effects/checkerboard.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/checkerboard.mp4",
+      "videoDuration": 2,
       "visual": "effect-checkerboard"
     },
     {
@@ -6539,7 +6607,8 @@ window.REMOTION_CATALOG = {
       "description": "Chromatic Aberration canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {chromaticAberration} from \"@remotion/effects/chromatic-aberration\";",
       "previewUrl": "assets/remotion/effects/chromatic-aberration.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/chromatic-aberration.mp4",
+      "videoDuration": 2,
       "visual": "effect-chromatic-aberration"
     },
     {
@@ -6565,7 +6634,8 @@ window.REMOTION_CATALOG = {
       "description": "Color Key canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {colorKey} from \"@remotion/effects/color-key\";",
       "previewUrl": "assets/remotion/effects/color-key.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/color-key.mp4",
+      "videoDuration": 2,
       "visual": "effect-color-key"
     },
     {
@@ -6591,7 +6661,8 @@ window.REMOTION_CATALOG = {
       "description": "Brightness canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {brightness} from \"@remotion/effects/brightness\";",
       "previewUrl": "assets/remotion/effects/brightness.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/brightness.mp4",
+      "videoDuration": 2,
       "visual": "effect-brightness"
     },
     {
@@ -6617,7 +6688,8 @@ window.REMOTION_CATALOG = {
       "description": "Contrast canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contrast} from \"@remotion/effects/contrast\";",
       "previewUrl": "assets/remotion/effects/contrast.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contrast.mp4",
+      "videoDuration": 2,
       "visual": "effect-contrast"
     },
     {
@@ -6643,7 +6715,8 @@ window.REMOTION_CATALOG = {
       "description": "Contour Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contourLines} from \"@remotion/effects/contour-lines\";",
       "previewUrl": "assets/remotion/effects/contour-lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contour-lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-contour-lines"
     },
     {
@@ -6669,7 +6742,8 @@ window.REMOTION_CATALOG = {
       "description": "Drop Shadow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dropShadow} from \"@remotion/effects/drop-shadow\";",
       "previewUrl": "assets/remotion/effects/drop-shadow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/drop-shadow.mp4",
+      "videoDuration": 2,
       "visual": "effect-drop-shadow"
     },
     {
@@ -6695,7 +6769,8 @@ window.REMOTION_CATALOG = {
       "description": "Duotone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {duotone} from \"@remotion/effects/duotone\";",
       "previewUrl": "assets/remotion/effects/duotone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/duotone.mp4",
+      "videoDuration": 2,
       "visual": "effect-duotone"
     },
     {
@@ -6721,7 +6796,8 @@ window.REMOTION_CATALOG = {
       "description": "Emboss canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {emboss} from \"@remotion/effects/emboss\";",
       "previewUrl": "assets/remotion/effects/emboss.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/emboss.mp4",
+      "videoDuration": 2,
       "visual": "effect-emboss"
     },
     {
@@ -6747,7 +6823,8 @@ window.REMOTION_CATALOG = {
       "description": "Evolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {evolve} from \"@remotion/effects/evolve\";",
       "previewUrl": "assets/remotion/effects/evolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/evolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-evolve"
     },
     {
@@ -6773,7 +6850,8 @@ window.REMOTION_CATALOG = {
       "description": "Fisheye canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {fisheye} from \"@remotion/effects/fisheye\";",
       "previewUrl": "assets/remotion/effects/fisheye.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/fisheye.mp4",
+      "videoDuration": 2,
       "visual": "effect-fisheye"
     },
     {
@@ -6799,7 +6877,8 @@ window.REMOTION_CATALOG = {
       "description": "Corner Pin canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {cornerPin} from \"@remotion/effects/corner-pin\";",
       "previewUrl": "assets/remotion/effects/corner-pin.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/corner-pin.mp4",
+      "videoDuration": 2,
       "visual": "effect-corner-pin"
     },
     {
@@ -6825,7 +6904,8 @@ window.REMOTION_CATALOG = {
       "description": "Glow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {glow} from \"@remotion/effects/glow\";",
       "previewUrl": "assets/remotion/effects/glow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/glow.mp4",
+      "videoDuration": 2,
       "visual": "effect-glow"
     },
     {
@@ -6851,7 +6931,8 @@ window.REMOTION_CATALOG = {
       "description": "Gridlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {gridlines} from \"@remotion/effects/gridlines\";",
       "previewUrl": "assets/remotion/effects/gridlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/gridlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-gridlines"
     },
     {
@@ -6877,7 +6958,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftone} from \"@remotion/effects/halftone\";",
       "previewUrl": "assets/remotion/effects/halftone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone"
     },
     {
@@ -6903,7 +6985,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftoneLinearGradient} from \"@remotion/effects/halftone-linear-gradient\";",
       "previewUrl": "assets/remotion/effects/halftone-linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone-linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone-linear-gradient"
     },
     {
@@ -6929,7 +7012,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixel Dissolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelDissolve} from \"@remotion/effects/pixel-dissolve\";",
       "previewUrl": "assets/remotion/effects/pixel-dissolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixel-dissolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixel-dissolve"
     },
     {
@@ -6955,7 +7039,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelate} from \"@remotion/effects/pixelate\";",
       "previewUrl": "assets/remotion/effects/pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixelate"
     },
     {
@@ -6981,7 +7066,8 @@ window.REMOTION_CATALOG = {
       "description": "Grayscale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {grayscale} from \"@remotion/effects/grayscale\";",
       "previewUrl": "assets/remotion/effects/grayscale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/grayscale.mp4",
+      "videoDuration": 2,
       "visual": "effect-grayscale"
     },
     {
@@ -7007,7 +7093,8 @@ window.REMOTION_CATALOG = {
       "description": "Hue canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {hue} from \"@remotion/effects/hue\";",
       "previewUrl": "assets/remotion/effects/hue.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/hue.mp4",
+      "videoDuration": 2,
       "visual": "effect-hue"
     },
     {
@@ -7033,7 +7120,8 @@ window.REMOTION_CATALOG = {
       "description": "Invert canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {invert} from \"@remotion/effects/invert\";",
       "previewUrl": "assets/remotion/effects/invert.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/invert.mp4",
+      "videoDuration": 2,
       "visual": "effect-invert"
     },
     {
@@ -7059,7 +7147,8 @@ window.REMOTION_CATALOG = {
       "description": "Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lines} from \"@remotion/effects/lines\";",
       "previewUrl": "assets/remotion/effects/lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-lines"
     },
     {
@@ -7085,7 +7174,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradient} from \"@remotion/effects/linear-gradient\";",
       "previewUrl": "assets/remotion/effects/linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient"
     },
     {
@@ -7111,7 +7201,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradientTint} from \"@remotion/effects/linear-gradient-tint\";",
       "previewUrl": "assets/remotion/effects/linear-gradient-tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient-tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient-tint"
     },
     {
@@ -7137,7 +7228,8 @@ window.REMOTION_CATALOG = {
       "description": "Liquid Contours canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {liquidContours} from \"@remotion/effects/liquid-contours\";",
       "previewUrl": "assets/remotion/effects/liquid-contours.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/liquid-contours.mp4",
+      "videoDuration": 2,
       "visual": "effect-liquid-contours"
     },
     {
@@ -7163,7 +7255,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressiveBlur} from \"@remotion/effects/linear-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-blur"
     },
     {
@@ -7189,7 +7282,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressivePixelate} from \"@remotion/effects/linear-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-pixelate"
     },
     {
@@ -7215,7 +7309,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Leak canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightLeak} from \"@remotion/effects/light-leak\";",
       "previewUrl": "assets/remotion/effects/light-leak.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-leak.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-leak"
     },
     {
@@ -7241,7 +7336,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Trail canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightTrail} from \"@remotion/effects/light-trail\";",
       "previewUrl": "assets/remotion/effects/light-trail.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-trail.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-trail"
     },
     {
@@ -7267,7 +7363,8 @@ window.REMOTION_CATALOG = {
       "description": "Dot Grid canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dotGrid} from \"@remotion/effects/dot-grid\";",
       "previewUrl": "assets/remotion/effects/dot-grid.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/dot-grid.mp4",
+      "videoDuration": 2,
       "visual": "effect-dot-grid"
     },
     {
@@ -7293,7 +7390,8 @@ window.REMOTION_CATALOG = {
       "description": "Mirror canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {mirror} from \"@remotion/effects/mirror\";",
       "previewUrl": "assets/remotion/effects/mirror.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/mirror.mp4",
+      "videoDuration": 2,
       "visual": "effect-mirror"
     },
     {
@@ -7319,7 +7417,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noise} from \"@remotion/effects/noise\";",
       "previewUrl": "assets/remotion/effects/noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise"
     },
     {
@@ -7345,7 +7444,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise Displacement canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noiseDisplacement} from \"@remotion/effects/noise-displacement\";",
       "previewUrl": "assets/remotion/effects/noise-displacement.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise-displacement.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise-displacement"
     },
     {
@@ -7371,7 +7471,8 @@ window.REMOTION_CATALOG = {
       "description": "Paper canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {paper} from \"@remotion/effects/paper\";",
       "previewUrl": "assets/remotion/effects/paper.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/paper.mp4",
+      "videoDuration": 2,
       "visual": "effect-paper"
     },
     {
@@ -7397,7 +7498,8 @@ window.REMOTION_CATALOG = {
       "description": "Roughen Edges canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {roughenEdges} from \"@remotion/effects/roughen-edges\";",
       "previewUrl": "assets/remotion/effects/roughen-edges.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/roughen-edges.mp4",
+      "videoDuration": 2,
       "visual": "effect-roughen-edges"
     },
     {
@@ -7423,7 +7525,8 @@ window.REMOTION_CATALOG = {
       "description": "Pattern canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pattern} from \"@remotion/effects/pattern\";",
       "previewUrl": "assets/remotion/effects/pattern.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pattern.mp4",
+      "videoDuration": 2,
       "visual": "effect-pattern"
     },
     {
@@ -7449,7 +7552,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressiveBlur} from \"@remotion/effects/radial-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-blur"
     },
     {
@@ -7475,7 +7579,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressivePixelate} from \"@remotion/effects/radial-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-pixelate"
     },
     {
@@ -7501,7 +7606,8 @@ window.REMOTION_CATALOG = {
       "description": "Rings canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {rings} from \"@remotion/effects/rings\";",
       "previewUrl": "assets/remotion/effects/rings.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/rings.mp4",
+      "videoDuration": 2,
       "visual": "effect-rings"
     },
     {
@@ -7527,7 +7633,8 @@ window.REMOTION_CATALOG = {
       "description": "Saturation canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {saturation} from \"@remotion/effects/saturation\";",
       "previewUrl": "assets/remotion/effects/saturation.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/saturation.mp4",
+      "videoDuration": 2,
       "visual": "effect-saturation"
     },
     {
@@ -7553,7 +7660,8 @@ window.REMOTION_CATALOG = {
       "description": "Scanlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scanlines} from \"@remotion/effects/scanlines\";",
       "previewUrl": "assets/remotion/effects/scanlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scanlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-scanlines"
     },
     {
@@ -7579,7 +7687,8 @@ window.REMOTION_CATALOG = {
       "description": "Scale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scale} from \"@remotion/effects/scale\";",
       "previewUrl": "assets/remotion/effects/scale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scale.mp4",
+      "videoDuration": 2,
       "visual": "effect-scale"
     },
     {
@@ -7605,7 +7714,8 @@ window.REMOTION_CATALOG = {
       "description": "Shine canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shine} from \"@remotion/effects/shine\";",
       "previewUrl": "assets/remotion/effects/shine.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shine.mp4",
+      "videoDuration": 2,
       "visual": "effect-shine"
     },
     {
@@ -7631,7 +7741,8 @@ window.REMOTION_CATALOG = {
       "description": "Shrinkwrap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shrinkwrap} from \"@remotion/effects/shrinkwrap\";",
       "previewUrl": "assets/remotion/effects/shrinkwrap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shrinkwrap.mp4",
+      "videoDuration": 2,
       "visual": "effect-shrinkwrap"
     },
     {
@@ -7657,7 +7768,8 @@ window.REMOTION_CATALOG = {
       "description": "Skew canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {skew} from \"@remotion/effects/skew\";",
       "previewUrl": "assets/remotion/effects/skew.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/skew.mp4",
+      "videoDuration": 2,
       "visual": "effect-skew"
     },
     {
@@ -7683,7 +7795,8 @@ window.REMOTION_CATALOG = {
       "description": "Speckle canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {speckle} from \"@remotion/effects/speckle\";",
       "previewUrl": "assets/remotion/effects/speckle.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/speckle.mp4",
+      "videoDuration": 2,
       "visual": "effect-speckle"
     },
     {
@@ -7709,7 +7822,8 @@ window.REMOTION_CATALOG = {
       "description": "Starburst canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {starburst} from \"@remotion/effects/starburst\";",
       "previewUrl": "assets/remotion/effects/starburst.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/starburst.mp4",
+      "videoDuration": 2,
       "visual": "effect-starburst"
     },
     {
@@ -7735,7 +7849,8 @@ window.REMOTION_CATALOG = {
       "description": "Thermal Vision canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {thermalVision} from \"@remotion/effects/thermal-vision\";",
       "previewUrl": "assets/remotion/effects/thermal-vision.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/thermal-vision.mp4",
+      "videoDuration": 2,
       "visual": "effect-thermal-vision"
     },
     {
@@ -7761,7 +7876,8 @@ window.REMOTION_CATALOG = {
       "description": "Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tint} from \"@remotion/effects/tint\";",
       "previewUrl": "assets/remotion/effects/tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-tint"
     },
     {
@@ -7781,13 +7897,14 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Uv Translate",
+      "title": "UV Translate",
       "symbol": "uvTranslate()",
       "kind": "canvas-effect",
-      "description": "Uv Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {uvTranslate} from \"@remotion/effects/uv-translate\";",
+      "description": "UV Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {uvTranslate} from \"@remotion/effects/translate\";",
       "previewUrl": "assets/remotion/effects/uv-translate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/uv-translate.mp4",
+      "videoDuration": 2,
       "visual": "effect-uv-translate"
     },
     {
@@ -7807,13 +7924,14 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Xy Translate",
+      "title": "XY Translate",
       "symbol": "xyTranslate()",
       "kind": "canvas-effect",
-      "description": "Xy Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {xyTranslate} from \"@remotion/effects/xy-translate\";",
+      "description": "XY Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {xyTranslate} from \"@remotion/effects/translate\";",
       "previewUrl": "assets/remotion/effects/xy-translate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/xy-translate.mp4",
+      "videoDuration": 2,
       "visual": "effect-xy-translate"
     },
     {
@@ -7839,7 +7957,8 @@ window.REMOTION_CATALOG = {
       "description": "TV Signal Off canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tvSignalOff} from \"@remotion/effects/tv-signal-off\";",
       "previewUrl": "assets/remotion/effects/tv-signal-off.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tv-signal-off.mp4",
+      "videoDuration": 2,
       "visual": "effect-tv-signal-off"
     },
     {
@@ -7865,7 +7984,8 @@ window.REMOTION_CATALOG = {
       "description": "Venetian Blinds canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {venetianBlinds} from \"@remotion/effects/venetian-blinds\";",
       "previewUrl": "assets/remotion/effects/venetian-blinds.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/venetian-blinds.mp4",
+      "videoDuration": 2,
       "visual": "effect-venetian-blinds"
     },
     {
@@ -7891,7 +8011,8 @@ window.REMOTION_CATALOG = {
       "description": "Vignette canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {vignette} from \"@remotion/effects/vignette\";",
       "previewUrl": "assets/remotion/effects/vignette.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/vignette.mp4",
+      "videoDuration": 2,
       "visual": "effect-vignette"
     },
     {
@@ -7917,7 +8038,8 @@ window.REMOTION_CATALOG = {
       "description": "Wave canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {wave} from \"@remotion/effects/wave\";",
       "previewUrl": "assets/remotion/effects/wave.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/wave.mp4",
+      "videoDuration": 2,
       "visual": "effect-wave"
     },
     {
@@ -7943,7 +8065,8 @@ window.REMOTION_CATALOG = {
       "description": "Waves canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {waves} from \"@remotion/effects/waves\";",
       "previewUrl": "assets/remotion/effects/waves.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/waves.mp4",
+      "videoDuration": 2,
       "visual": "effect-waves"
     },
     {
@@ -7969,7 +8092,8 @@ window.REMOTION_CATALOG = {
       "description": "White Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {whiteNoise} from \"@remotion/effects/white-noise\";",
       "previewUrl": "assets/remotion/effects/white-noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/white-noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-white-noise"
     },
     {
@@ -7995,7 +8119,8 @@ window.REMOTION_CATALOG = {
       "description": "Zoom Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zoomBlur} from \"@remotion/effects/zoom-blur\";",
       "previewUrl": "assets/remotion/effects/zoom-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zoom-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-zoom-blur"
     },
     {
@@ -8021,7 +8146,8 @@ window.REMOTION_CATALOG = {
       "description": "Zigzag canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zigzag} from \"@remotion/effects/zigzag\";",
       "previewUrl": "assets/remotion/effects/zigzag.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zigzag.mp4",
+      "videoDuration": 2,
       "visual": "effect-zigzag"
     },
     {

@@ -8,7 +8,9 @@ const titleOverrides = {
   "ui-switch": "UI Switch",
   "windows-xp-error": "Windows XP Error",
   "omg-hell-nah": "OMG Hell Nah",
-  "nelly-ahh": "Nelly Ahh"
+  "nelly-ahh": "Nelly Ahh",
+  "uv-translate": "UV Translate",
+  "xy-translate": "XY Translate"
 };
 
 const camelOverrides = {
@@ -138,15 +140,18 @@ function normalizeNameItem(source, collection, name) {
 
   if (collection.id === "effects") {
     const symbol = camelCase(name);
+    // uvTranslate and xyTranslate both ship from the `translate` module in 4.0.504.
+    const effectModule = (name === "uv-translate" || name === "xy-translate") ? "translate" : name;
     return {
       ...common,
       title,
       symbol: `${symbol}()`,
       kind: "canvas-effect",
       description: `${title} canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.`,
-      importHint: `import {${symbol}} from "@remotion/effects/${name}";`,
+      importHint: `import {${symbol}} from "@remotion/effects/${effectModule}";`,
       previewUrl: `assets/remotion/effects/${name}.jpg`,
-      motionUrl: null,
+      motionUrl: `assets/remotion/effects-motion/${name}.mp4`,
+      videoDuration: 2,
       visual: `effect-${name}`,
     };
   }

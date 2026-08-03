@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7a59"/><stop offset="0.5" stop-color="#ffcf6b"/><stop offset="1" stop-color="#8ec5ff"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.7" cy="0.35" r="0.25">
+      <stop offset="0" stop-color="#fff7e0"/><stop offset="1" stop-color="#ffb347"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <circle cx="900" cy="250" r="120" fill="url(#sun)"/>
+  <g fill="#2b2f38"><polygon points="0,720 300,360 560,720"/><polygon points="360,720 760,300 1160,720"/><polygon points="820,720 1120,420 1280,600 1280,720"/></g>
+  <g stroke="#ffffff" stroke-width="2" opacity="0.5">
+    <line x1="0" y1="620" x2="1280" y2="620"/><line x1="0" y1="660" x2="1280" y2="660"/><line x1="0" y1="700" x2="1280" y2="700"/>
+  </g>
+  <g transform="translate(120,150)"><circle r="70" fill="#ffd9c0"/><circle cx="-22" cy="-10" r="9" fill="#2b2f38"/><circle cx="22" cy="-10" r="9" fill="#2b2f38"/><path d="M-26 28 Q0 52 26 28" stroke="#2b2f38" stroke-width="6" fill="none"/></g>
+  <text x="60" y="560" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#ffffff">EFFECT TEST</text>
+  <text x="62" y="600" font-family="monospace" font-size="22" fill="#2b2f38">1280×720 · fine detail · gradients · edges</text>
+  <g fill="#ff2d78"><rect x="980" y="500" width="40" height="40"/><rect x="1030" y="500" width="40" height="40"/><rect x="1080" y="500" width="40" height="40"/></g>
+</svg>

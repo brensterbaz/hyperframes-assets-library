@@ -5,3 +5,6 @@ dist/
 output/
 node_modules/
 .playwright-cli/
+render/out/
+render/.remotion/
+*.log

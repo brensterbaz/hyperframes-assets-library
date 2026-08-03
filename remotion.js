@@ -92,9 +92,14 @@
 
   function media(item, detail = false) {
     if (item.motionUrl) {
+      // Effects are our own before/after renders of the real effect; everything
+      // else with a motionUrl is official documentation media.
+      const rendered = item.collection === "effects";
+      const label = rendered ? "Rendered example · before / after" : "Official motion clip";
+      const poster = item.previewUrl ? ` poster="${esc(item.previewUrl)}"` : "";
       return `<div class="rm-card-visual rm-video-visual">
-        <video class="rm-preview-video" muted loop playsinline preload="none" data-src="${esc(item.motionUrl)}" aria-label="${esc(item.title)} official motion preview"></video>
-        <span class="rm-media-label"><i></i> Official motion clip</span>
+        <video class="rm-preview-video" muted loop playsinline preload="none"${poster} data-src="${esc(item.motionUrl)}" aria-label="${esc(item.title)} ${rendered ? "rendered example" : "official motion preview"}"></video>
+        <span class="rm-media-label"><i></i> ${label}</span>
       </div>`;
     }
     if (item.collection === "effects") {

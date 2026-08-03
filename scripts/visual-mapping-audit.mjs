@@ -15,8 +15,12 @@ const remotionRenderer = fs.readFileSync("remotion.js", "utf8");
 const remotionCss = fs.readFileSync("remotion.css", "utf8");
 const transitions = remotion.items.filter((item) => item.collection === "transitions");
 expect(transitions.length === 19, `Expected 19 Remotion transitions, found ${transitions.length}`);
-expect(remotionRenderer.includes("function effectDiagram"), "Remotion effects still use source screenshots instead of a semantic effect renderer");
-expect(remotionRenderer.includes("Representative effect behavior"), "Remotion effect previews are not labelled as representative behavior");
+// Every canvas effect must ship a real rendered before/after example (clip + poster).
+const effectItems = remotion.items.filter((item) => item.collection === "effects");
+for (const item of effectItems) {
+  expect(Boolean(item.motionUrl), `Effect ${item.title} has no rendered example clip`);
+  expect(Boolean(item.previewUrl), `Effect ${item.title} has no rendered poster`);
+}
 for (const item of transitions.filter((entry) => !entry.motionUrl)) {
   expect(remotionCss.includes(`.rm-${item.visual}`), `${item.title} has no distinct transition presentation`);
 }
