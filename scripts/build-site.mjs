@@ -16,6 +16,12 @@ import {
   threeLlmsSection,
   threeMarkdown,
 } from "./three-catalog.mjs";
+import {
+  brollLlmsSection,
+  brollMarkdown,
+  buildBrollBrowserData,
+  buildBrollIngestionCatalog,
+} from "./broll-catalog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -337,6 +343,8 @@ const remotionBrowser = buildRemotionBrowserData(loadRemotionResearch(root));
 const remotionCatalog = buildRemotionIngestionCatalog(remotionBrowser);
 const threeBrowser = buildThreeBrowserData(loadThreeResearch(root));
 const threeCatalog = buildThreeIngestionCatalog(threeBrowser);
+const brollBrowser = buildBrollBrowserData();
+const brollCatalog = buildBrollIngestionCatalog(brollBrowser);
 validateMedia(catalog);
 validateMedia(remotionCatalog);
 
@@ -372,6 +380,15 @@ const frameworkIndex = {
       health: "/three-health.json",
       stats: threeCatalog.stats,
     },
+    {
+      id: "broll",
+      title: brollCatalog.title,
+      interactive: "/broll",
+      catalog: "/broll-catalog.json",
+      markdown: "/broll-catalog.md",
+      health: "/broll-health.json",
+      stats: brollCatalog.stats,
+    },
   ],
 };
 
@@ -401,8 +418,17 @@ const generated = {
     threeVersion: threeCatalog.threeVersion,
     stats: threeCatalog.stats,
   }, null, 2)}\n`,
+  "broll-data.js": `window.BROLL_CATALOG = ${JSON.stringify(brollBrowser, null, 2)};\n`,
+  "broll-catalog.json": `${JSON.stringify(brollCatalog, null, 2)}\n`,
+  "broll-catalog.md": brollMarkdown(brollCatalog),
+  "broll-health.json": `${JSON.stringify({
+    ok: true,
+    schemaVersion: brollCatalog.schemaVersion,
+    generatedAt: brollCatalog.generatedAt,
+    stats: brollCatalog.stats,
+  }, null, 2)}\n`,
   "atlas.json": `${JSON.stringify(frameworkIndex, null, 2)}\n`,
-  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}\n${threeLlmsSection(threeCatalog)}`,
+  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}\n${threeLlmsSection(threeCatalog)}\n${brollLlmsSection(brollCatalog)}`,
   "health.json": `${JSON.stringify({
     ok: true,
     schemaVersion: catalog.schemaVersion,
@@ -413,7 +439,7 @@ const generated = {
   "manifest.webmanifest": `${JSON.stringify({
     name: "Video Asset Atlas",
     short_name: "Asset Atlas",
-    description: "Visual and machine-readable component catalogs for HyperFrames, Remotion and Three.js.",
+    description: "Visual and machine-readable catalogs for HyperFrames, Remotion, Three.js and brand B-roll.",
     start_url: "/",
     display: "standalone",
     background_color: "#eeeae0",
@@ -433,6 +459,7 @@ for (const file of [
   "index.html", "styles.css", "app.js", "data.js", "preview.png",
   "remotion.html", "remotion.css", "remotion.js",
   "three.html", "three.css", "three-atlas.js",
+  "broll.html", "broll.css", "broll.js",
   ...Object.keys(generated),
 ]) {
   fs.copyFileSync(path.join(root, file), path.join(dist, file));
@@ -446,12 +473,13 @@ fs.copyFileSync(path.join(root, "node_modules", "three", "examples", "jsm", "con
 
 console.log(JSON.stringify({
   output: dist,
-  frameworks: 3,
+  frameworks: 4,
   hyperframesItems: catalog.stats.items,
   hyperframesMotionPreviews: catalog.stats.motionPreviews,
   remotionItems: remotionCatalog.stats.items,
   remotionOfficialComponents: remotionCatalog.stats.officialComponents,
   threeItems: threeCatalog.stats.items,
   threeSpecimens: threeCatalog.stats.specimens,
+  brollItems: brollCatalog.stats.items,
   copiedMediaFiles: fs.readdirSync(path.join(dist, "assets"), { recursive: true }).length,
 }, null, 2));

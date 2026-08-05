@@ -1,7 +1,7 @@
 {
   "name": "Video Asset Atlas",
   "short_name": "Asset Atlas",
-  "description": "Visual and machine-readable component catalogs for HyperFrames, Remotion and Three.js.",
+  "description": "Visual and machine-readable catalogs for HyperFrames, Remotion, Three.js and brand B-roll.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#eeeae0",

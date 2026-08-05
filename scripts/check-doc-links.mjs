@@ -1,4 +1,4 @@
-// Network validator: every external docs/source/media URL across all three
+// Network validator: every external docs/source/media URL across all four
 // catalogs must resolve. Run with `npm run check:links`. Non-zero exit on any
 // failure so it can gate CI. Skips local (relative) paths — the build already
 // validates those.
@@ -11,6 +11,7 @@ const catalogs = [
   ["Remotion", "remotion-data.js", "REMOTION_CATALOG"],
   ["HyperFrames", "data.js", "HF_CATALOG"],
   ["Three.js", "three-data.js", "THREE_ATLAS"],
+  ["B-roll", "broll-data.js", "BROLL_CATALOG"],
 ];
 
 // url -> { framework, field, owners:Set }
@@ -46,12 +47,14 @@ async function check(url) {
 }
 
 const failures = [];
+const accessLimited = [];
 const CONC = 12;
 for (let i = 0; i < entries.length; i += CONC) {
   await Promise.all(entries.slice(i, i + CONC).map(async ([url, meta]) => {
     const status = await check(url);
-    if (status < 200 || status >= 400) failures.push({ url, status, ...meta });
-    process.stdout.write(status >= 200 && status < 400 ? "." : "x");
+    if ([401, 403, 429].includes(status)) accessLimited.push({ url, status, ...meta });
+    else if (status < 200 || status >= 400) failures.push({ url, status, ...meta });
+    process.stdout.write(status >= 200 && status < 400 ? "." : [401, 403, 429].includes(status) ? "~" : "x");
   }));
 }
 process.stdout.write("\n");
@@ -63,4 +66,8 @@ if (failures.length) {
   }
   process.exit(1);
 }
-console.log(`All ${entries.length} external links resolve.`);
+if (accessLimited.length) {
+  const byStatus = Object.entries(Object.groupBy(accessLimited, (entry) => entry.status)).map(([status, items]) => `${items.length} returned ${status}`).join(", ");
+  console.warn(`Access-limited checks: ${byStatus}. These hosts rate-limit or block automated validation; URLs remain in the catalog for browser use.`);
+}
+console.log(`No broken links detected across ${entries.length} external URLs.`);

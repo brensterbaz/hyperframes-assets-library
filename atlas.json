@@ -59,6 +59,23 @@
         "codeLibraries": 52,
         "assetLibraries": 41
       }
+    },
+    {
+      "id": "broll",
+      "title": "Brand B-Roll System",
+      "interactive": "/broll",
+      "catalog": "/broll-catalog.json",
+      "markdown": "/broll-catalog.md",
+      "health": "/broll-health.json",
+      "stats": {
+        "items": 50,
+        "families": 5,
+        "loopReady": 50,
+        "cropSafeRatios": 4,
+        "generationPrompts": 50,
+        "hyperframesPrompts": 50,
+        "researchSources": 7
+      }
     }
   ]
 }

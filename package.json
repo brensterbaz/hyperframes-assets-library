@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Deployable visual and machine-readable atlas of HyperFrames, Remotion and Three.js assets.",
+  "description": "Deployable visual and machine-readable atlas of HyperFrames, Remotion, Three.js and brand B-roll assets.",
   "scripts": {
     "build": "node scripts/build-site.mjs",
+    "audit:broll": "node scripts/broll-catalog.test.mjs",
     "audit:visuals": "node scripts/visual-mapping-audit.mjs",
     "preview": "npx --yes serve dist -l 4177",
     "check:links": "node scripts/check-doc-links.mjs"

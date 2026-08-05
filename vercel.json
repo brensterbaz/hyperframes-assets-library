@@ -14,6 +14,9 @@
     { "source": "/api/three/catalog", "destination": "/three-catalog.json" },
     { "source": "/api/three/health", "destination": "/three-health.json" },
     { "source": "/three/obsidian", "destination": "/three-catalog.md" },
+    { "source": "/api/broll/catalog", "destination": "/broll-catalog.json" },
+    { "source": "/api/broll/health", "destination": "/broll-health.json" },
+    { "source": "/broll/obsidian", "destination": "/broll-catalog.md" },
     { "source": "/api/atlas", "destination": "/atlas.json" }
   ],
   "headers": [
@@ -32,14 +35,14 @@
       ]
     },
     {
-      "source": "/(catalog.json|catalog.md|llms.txt|health.json|remotion-catalog.json|remotion-catalog.md|remotion-health.json|three-catalog.json|three-catalog.md|three-health.json|atlas.json|api/catalog|api/health|obsidian|api/remotion/catalog|api/remotion/health|remotion/obsidian|api/three/catalog|api/three/health|three/obsidian|api/atlas)",
+      "source": "/(catalog.json|catalog.md|llms.txt|health.json|remotion-catalog.json|remotion-catalog.md|remotion-health.json|three-catalog.json|three-catalog.md|three-health.json|broll-catalog.json|broll-catalog.md|broll-health.json|atlas.json|api/catalog|api/health|obsidian|api/remotion/catalog|api/remotion/health|remotion/obsidian|api/three/catalog|api/three/health|three/obsidian|api/broll/catalog|api/broll/health|broll/obsidian|api/atlas)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=300, s-maxage=3600" },
         { "key": "Access-Control-Allow-Origin", "value": "*" }
       ]
     },
     {
-      "source": "/(catalog.md|obsidian|remotion-catalog.md|remotion/obsidian|three-catalog.md|three/obsidian)",
+      "source": "/(catalog.md|obsidian|remotion-catalog.md|remotion/obsidian|three-catalog.md|three/obsidian|broll-catalog.md|broll/obsidian)",
       "headers": [
         { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
         { "key": "Content-Disposition", "value": "inline" }
