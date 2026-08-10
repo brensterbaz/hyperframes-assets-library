@@ -6,17 +6,17 @@ window.REMOTION_CATALOG = {
   "officialRepository": "https://github.com/remotion-dev/remotion",
   "officialDocs": "https://www.remotion.dev/docs",
   "stats": {
-    "items": 190,
-    "officialComponents": 125,
+    "items": 201,
+    "officialComponents": 126,
     "coreAndMedia": 26,
-    "effects": 62,
+    "effects": 63,
     "transitions": 19,
     "shapesAndAnnotations": 18,
     "templates": 22,
     "soundEffects": 32,
-    "communityLibraries": 11,
-    "cachedOfficialPreviews": 97,
-    "motionClips": 11
+    "communityLibraries": 21,
+    "cachedOfficialPreviews": 107,
+    "motionClips": 74
   },
   "collections": [
     {
@@ -41,7 +41,7 @@ window.REMOTION_CATALOG = {
       "id": "effects",
       "title": "Canvas effects",
       "package": "@remotion/effects",
-      "count": 62
+      "count": 63
     },
     {
       "id": "transitions",
@@ -267,7 +267,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/canvas-image",
+      "docsUrl": "https://www.remotion.dev/docs/canvasimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {CanvasImage} from \"remotion\";",
@@ -319,7 +319,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/offthread-video",
+      "docsUrl": "https://www.remotion.dev/docs/offthreadvideo",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {OffthreadVideo} from \"remotion\";",
@@ -345,7 +345,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/animated-image",
+      "docsUrl": "https://www.remotion.dev/docs/animatedimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {AnimatedImage} from \"remotion\";",
@@ -605,7 +605,7 @@ window.REMOTION_CATALOG = {
         "@remotion/rive",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/rive-canvas",
+      "docsUrl": "https://www.remotion.dev/docs/rive",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/rive",
       "importHint": "import {RemotionRiveCanvas} from \"@remotion/rive\";",
@@ -657,7 +657,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/camera-motion-blur",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/camera-motion-blur",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {CameraMotionBlur} from \"@remotion/motion-blur\";",
@@ -683,7 +683,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/trail",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/trail",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {Trail} from \"@remotion/motion-blur\";",
@@ -709,7 +709,7 @@ window.REMOTION_CATALOG = {
         "@remotion/light-leaks",
         "deprecated"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/light-leak",
+      "docsUrl": "https://www.remotion.dev/docs/light-leaks/light-leak",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/light-leaks",
       "importHint": "import {LightLeak} from \"@remotion/light-leaks\";",
@@ -768,7 +768,8 @@ window.REMOTION_CATALOG = {
       "description": "Barrel Distortion canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {barrelDistortion} from \"@remotion/effects/barrel-distortion\";",
       "previewUrl": "assets/remotion/effects/barrel-distortion.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/barrel-distortion.mp4",
+      "videoDuration": 2,
       "visual": "effect-barrel-distortion"
     },
     {
@@ -794,7 +795,8 @@ window.REMOTION_CATALOG = {
       "description": "Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {blur} from \"@remotion/effects/blur\";",
       "previewUrl": "assets/remotion/effects/blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-blur"
     },
     {
@@ -820,7 +822,8 @@ window.REMOTION_CATALOG = {
       "description": "Burlap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {burlap} from \"@remotion/effects/burlap\";",
       "previewUrl": "assets/remotion/effects/burlap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/burlap.mp4",
+      "videoDuration": 2,
       "visual": "effect-burlap"
     },
     {
@@ -846,7 +849,8 @@ window.REMOTION_CATALOG = {
       "description": "Flannel canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {flannel} from \"@remotion/effects/flannel\";",
       "previewUrl": "assets/remotion/effects/flannel.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/flannel.mp4",
+      "videoDuration": 2,
       "visual": "effect-flannel"
     },
     {
@@ -872,7 +876,8 @@ window.REMOTION_CATALOG = {
       "description": "Checkerboard canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {checkerboard} from \"@remotion/effects/checkerboard\";",
       "previewUrl": "assets/remotion/effects/checkerboard.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/checkerboard.mp4",
+      "videoDuration": 2,
       "visual": "effect-checkerboard"
     },
     {
@@ -898,7 +903,8 @@ window.REMOTION_CATALOG = {
       "description": "Chromatic Aberration canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {chromaticAberration} from \"@remotion/effects/chromatic-aberration\";",
       "previewUrl": "assets/remotion/effects/chromatic-aberration.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/chromatic-aberration.mp4",
+      "videoDuration": 2,
       "visual": "effect-chromatic-aberration"
     },
     {
@@ -924,7 +930,8 @@ window.REMOTION_CATALOG = {
       "description": "Color Key canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {colorKey} from \"@remotion/effects/color-key\";",
       "previewUrl": "assets/remotion/effects/color-key.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/color-key.mp4",
+      "videoDuration": 2,
       "visual": "effect-color-key"
     },
     {
@@ -950,7 +957,8 @@ window.REMOTION_CATALOG = {
       "description": "Brightness canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {brightness} from \"@remotion/effects/brightness\";",
       "previewUrl": "assets/remotion/effects/brightness.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/brightness.mp4",
+      "videoDuration": 2,
       "visual": "effect-brightness"
     },
     {
@@ -976,7 +984,8 @@ window.REMOTION_CATALOG = {
       "description": "Contrast canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contrast} from \"@remotion/effects/contrast\";",
       "previewUrl": "assets/remotion/effects/contrast.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contrast.mp4",
+      "videoDuration": 2,
       "visual": "effect-contrast"
     },
     {
@@ -1002,7 +1011,8 @@ window.REMOTION_CATALOG = {
       "description": "Contour Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contourLines} from \"@remotion/effects/contour-lines\";",
       "previewUrl": "assets/remotion/effects/contour-lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contour-lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-contour-lines"
     },
     {
@@ -1028,7 +1038,8 @@ window.REMOTION_CATALOG = {
       "description": "Drop Shadow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dropShadow} from \"@remotion/effects/drop-shadow\";",
       "previewUrl": "assets/remotion/effects/drop-shadow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/drop-shadow.mp4",
+      "videoDuration": 2,
       "visual": "effect-drop-shadow"
     },
     {
@@ -1054,7 +1065,8 @@ window.REMOTION_CATALOG = {
       "description": "Duotone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {duotone} from \"@remotion/effects/duotone\";",
       "previewUrl": "assets/remotion/effects/duotone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/duotone.mp4",
+      "videoDuration": 2,
       "visual": "effect-duotone"
     },
     {
@@ -1080,7 +1092,8 @@ window.REMOTION_CATALOG = {
       "description": "Emboss canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {emboss} from \"@remotion/effects/emboss\";",
       "previewUrl": "assets/remotion/effects/emboss.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/emboss.mp4",
+      "videoDuration": 2,
       "visual": "effect-emboss"
     },
     {
@@ -1106,7 +1119,8 @@ window.REMOTION_CATALOG = {
       "description": "Evolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {evolve} from \"@remotion/effects/evolve\";",
       "previewUrl": "assets/remotion/effects/evolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/evolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-evolve"
     },
     {
@@ -1132,7 +1146,8 @@ window.REMOTION_CATALOG = {
       "description": "Fisheye canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {fisheye} from \"@remotion/effects/fisheye\";",
       "previewUrl": "assets/remotion/effects/fisheye.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/fisheye.mp4",
+      "videoDuration": 2,
       "visual": "effect-fisheye"
     },
     {
@@ -1158,7 +1173,8 @@ window.REMOTION_CATALOG = {
       "description": "Corner Pin canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {cornerPin} from \"@remotion/effects/corner-pin\";",
       "previewUrl": "assets/remotion/effects/corner-pin.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/corner-pin.mp4",
+      "videoDuration": 2,
       "visual": "effect-corner-pin"
     },
     {
@@ -1184,7 +1200,8 @@ window.REMOTION_CATALOG = {
       "description": "Glow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {glow} from \"@remotion/effects/glow\";",
       "previewUrl": "assets/remotion/effects/glow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/glow.mp4",
+      "videoDuration": 2,
       "visual": "effect-glow"
     },
     {
@@ -1210,7 +1227,8 @@ window.REMOTION_CATALOG = {
       "description": "Gridlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {gridlines} from \"@remotion/effects/gridlines\";",
       "previewUrl": "assets/remotion/effects/gridlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/gridlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-gridlines"
     },
     {
@@ -1236,7 +1254,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftone} from \"@remotion/effects/halftone\";",
       "previewUrl": "assets/remotion/effects/halftone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone"
     },
     {
@@ -1262,7 +1281,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftoneLinearGradient} from \"@remotion/effects/halftone-linear-gradient\";",
       "previewUrl": "assets/remotion/effects/halftone-linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone-linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone-linear-gradient"
     },
     {
@@ -1288,7 +1308,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixel Dissolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelDissolve} from \"@remotion/effects/pixel-dissolve\";",
       "previewUrl": "assets/remotion/effects/pixel-dissolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixel-dissolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixel-dissolve"
     },
     {
@@ -1314,7 +1335,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelate} from \"@remotion/effects/pixelate\";",
       "previewUrl": "assets/remotion/effects/pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixelate"
     },
     {
@@ -1340,7 +1362,8 @@ window.REMOTION_CATALOG = {
       "description": "Grayscale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {grayscale} from \"@remotion/effects/grayscale\";",
       "previewUrl": "assets/remotion/effects/grayscale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/grayscale.mp4",
+      "videoDuration": 2,
       "visual": "effect-grayscale"
     },
     {
@@ -1366,7 +1389,8 @@ window.REMOTION_CATALOG = {
       "description": "Hue canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {hue} from \"@remotion/effects/hue\";",
       "previewUrl": "assets/remotion/effects/hue.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/hue.mp4",
+      "videoDuration": 2,
       "visual": "effect-hue"
     },
     {
@@ -1392,7 +1416,8 @@ window.REMOTION_CATALOG = {
       "description": "Invert canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {invert} from \"@remotion/effects/invert\";",
       "previewUrl": "assets/remotion/effects/invert.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/invert.mp4",
+      "videoDuration": 2,
       "visual": "effect-invert"
     },
     {
@@ -1418,7 +1443,8 @@ window.REMOTION_CATALOG = {
       "description": "Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lines} from \"@remotion/effects/lines\";",
       "previewUrl": "assets/remotion/effects/lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-lines"
     },
     {
@@ -1444,7 +1470,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradient} from \"@remotion/effects/linear-gradient\";",
       "previewUrl": "assets/remotion/effects/linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient"
     },
     {
@@ -1470,7 +1497,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradientTint} from \"@remotion/effects/linear-gradient-tint\";",
       "previewUrl": "assets/remotion/effects/linear-gradient-tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient-tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient-tint"
     },
     {
@@ -1496,7 +1524,8 @@ window.REMOTION_CATALOG = {
       "description": "Liquid Contours canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {liquidContours} from \"@remotion/effects/liquid-contours\";",
       "previewUrl": "assets/remotion/effects/liquid-contours.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/liquid-contours.mp4",
+      "videoDuration": 2,
       "visual": "effect-liquid-contours"
     },
     {
@@ -1522,7 +1551,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressiveBlur} from \"@remotion/effects/linear-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-blur"
     },
     {
@@ -1548,7 +1578,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressivePixelate} from \"@remotion/effects/linear-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-pixelate"
     },
     {
@@ -1574,7 +1605,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Leak canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightLeak} from \"@remotion/effects/light-leak\";",
       "previewUrl": "assets/remotion/effects/light-leak.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-leak.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-leak"
     },
     {
@@ -1600,7 +1632,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Trail canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightTrail} from \"@remotion/effects/light-trail\";",
       "previewUrl": "assets/remotion/effects/light-trail.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-trail.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-trail"
     },
     {
@@ -1626,7 +1659,8 @@ window.REMOTION_CATALOG = {
       "description": "Dot Grid canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dotGrid} from \"@remotion/effects/dot-grid\";",
       "previewUrl": "assets/remotion/effects/dot-grid.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/dot-grid.mp4",
+      "videoDuration": 2,
       "visual": "effect-dot-grid"
     },
     {
@@ -1652,7 +1686,8 @@ window.REMOTION_CATALOG = {
       "description": "Mirror canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {mirror} from \"@remotion/effects/mirror\";",
       "previewUrl": "assets/remotion/effects/mirror.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/mirror.mp4",
+      "videoDuration": 2,
       "visual": "effect-mirror"
     },
     {
@@ -1678,7 +1713,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noise} from \"@remotion/effects/noise\";",
       "previewUrl": "assets/remotion/effects/noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise"
     },
     {
@@ -1704,7 +1740,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise Displacement canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noiseDisplacement} from \"@remotion/effects/noise-displacement\";",
       "previewUrl": "assets/remotion/effects/noise-displacement.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise-displacement.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise-displacement"
     },
     {
@@ -1730,7 +1767,8 @@ window.REMOTION_CATALOG = {
       "description": "Paper canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {paper} from \"@remotion/effects/paper\";",
       "previewUrl": "assets/remotion/effects/paper.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/paper.mp4",
+      "videoDuration": 2,
       "visual": "effect-paper"
     },
     {
@@ -1756,7 +1794,8 @@ window.REMOTION_CATALOG = {
       "description": "Roughen Edges canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {roughenEdges} from \"@remotion/effects/roughen-edges\";",
       "previewUrl": "assets/remotion/effects/roughen-edges.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/roughen-edges.mp4",
+      "videoDuration": 2,
       "visual": "effect-roughen-edges"
     },
     {
@@ -1782,7 +1821,8 @@ window.REMOTION_CATALOG = {
       "description": "Pattern canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pattern} from \"@remotion/effects/pattern\";",
       "previewUrl": "assets/remotion/effects/pattern.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pattern.mp4",
+      "videoDuration": 2,
       "visual": "effect-pattern"
     },
     {
@@ -1808,7 +1848,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressiveBlur} from \"@remotion/effects/radial-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-blur"
     },
     {
@@ -1834,7 +1875,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressivePixelate} from \"@remotion/effects/radial-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-pixelate"
     },
     {
@@ -1860,7 +1902,8 @@ window.REMOTION_CATALOG = {
       "description": "Rings canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {rings} from \"@remotion/effects/rings\";",
       "previewUrl": "assets/remotion/effects/rings.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/rings.mp4",
+      "videoDuration": 2,
       "visual": "effect-rings"
     },
     {
@@ -1886,7 +1929,8 @@ window.REMOTION_CATALOG = {
       "description": "Saturation canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {saturation} from \"@remotion/effects/saturation\";",
       "previewUrl": "assets/remotion/effects/saturation.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/saturation.mp4",
+      "videoDuration": 2,
       "visual": "effect-saturation"
     },
     {
@@ -1912,7 +1956,8 @@ window.REMOTION_CATALOG = {
       "description": "Scanlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scanlines} from \"@remotion/effects/scanlines\";",
       "previewUrl": "assets/remotion/effects/scanlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scanlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-scanlines"
     },
     {
@@ -1938,7 +1983,8 @@ window.REMOTION_CATALOG = {
       "description": "Scale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scale} from \"@remotion/effects/scale\";",
       "previewUrl": "assets/remotion/effects/scale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scale.mp4",
+      "videoDuration": 2,
       "visual": "effect-scale"
     },
     {
@@ -1964,7 +2010,8 @@ window.REMOTION_CATALOG = {
       "description": "Shine canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shine} from \"@remotion/effects/shine\";",
       "previewUrl": "assets/remotion/effects/shine.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shine.mp4",
+      "videoDuration": 2,
       "visual": "effect-shine"
     },
     {
@@ -1990,7 +2037,8 @@ window.REMOTION_CATALOG = {
       "description": "Shrinkwrap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shrinkwrap} from \"@remotion/effects/shrinkwrap\";",
       "previewUrl": "assets/remotion/effects/shrinkwrap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shrinkwrap.mp4",
+      "videoDuration": 2,
       "visual": "effect-shrinkwrap"
     },
     {
@@ -2016,7 +2064,8 @@ window.REMOTION_CATALOG = {
       "description": "Skew canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {skew} from \"@remotion/effects/skew\";",
       "previewUrl": "assets/remotion/effects/skew.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/skew.mp4",
+      "videoDuration": 2,
       "visual": "effect-skew"
     },
     {
@@ -2042,7 +2091,8 @@ window.REMOTION_CATALOG = {
       "description": "Speckle canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {speckle} from \"@remotion/effects/speckle\";",
       "previewUrl": "assets/remotion/effects/speckle.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/speckle.mp4",
+      "videoDuration": 2,
       "visual": "effect-speckle"
     },
     {
@@ -2068,7 +2118,8 @@ window.REMOTION_CATALOG = {
       "description": "Starburst canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {starburst} from \"@remotion/effects/starburst\";",
       "previewUrl": "assets/remotion/effects/starburst.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/starburst.mp4",
+      "videoDuration": 2,
       "visual": "effect-starburst"
     },
     {
@@ -2094,7 +2145,8 @@ window.REMOTION_CATALOG = {
       "description": "Thermal Vision canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {thermalVision} from \"@remotion/effects/thermal-vision\";",
       "previewUrl": "assets/remotion/effects/thermal-vision.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/thermal-vision.mp4",
+      "videoDuration": 2,
       "visual": "effect-thermal-vision"
     },
     {
@@ -2120,13 +2172,41 @@ window.REMOTION_CATALOG = {
       "description": "Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tint} from \"@remotion/effects/tint\";",
       "previewUrl": "assets/remotion/effects/tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-tint"
     },
     {
-      "id": "remotion:effects:translate",
+      "id": "remotion:effects:uv-translate",
       "framework": "remotion",
-      "name": "translate",
+      "name": "uv-translate",
+      "collection": "effects",
+      "collectionTitle": "Canvas effects",
+      "package": "@remotion/effects",
+      "tags": [
+        "effects",
+        "@remotion/effects",
+        "official"
+      ],
+      "docsUrl": "https://www.remotion.dev/docs/effects/uv-translate",
+      "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects",
+      "installCommand": "npm install @remotion/effects",
+      "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
+      "deprecated": false,
+      "title": "UV Translate",
+      "symbol": "uvTranslate()",
+      "kind": "canvas-effect",
+      "description": "UV Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {uvTranslate} from \"@remotion/effects/translate\";",
+      "previewUrl": "assets/remotion/effects/uv-translate.jpg",
+      "motionUrl": "assets/remotion/effects-motion/uv-translate.mp4",
+      "videoDuration": 2,
+      "visual": "effect-uv-translate"
+    },
+    {
+      "id": "remotion:effects:xy-translate",
+      "framework": "remotion",
+      "name": "xy-translate",
       "collection": "effects",
       "collectionTitle": "Canvas effects",
       "package": "@remotion/effects",
@@ -2140,14 +2220,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Translate",
-      "symbol": "translate()",
+      "title": "XY Translate",
+      "symbol": "xyTranslate()",
       "kind": "canvas-effect",
-      "description": "Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {translate} from \"@remotion/effects/translate\";",
-      "previewUrl": "assets/remotion/effects/translate.jpg",
-      "motionUrl": null,
-      "visual": "effect-translate"
+      "description": "XY Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {xyTranslate} from \"@remotion/effects/translate\";",
+      "previewUrl": "assets/remotion/effects/xy-translate.jpg",
+      "motionUrl": "assets/remotion/effects-motion/xy-translate.mp4",
+      "videoDuration": 2,
+      "visual": "effect-xy-translate"
     },
     {
       "id": "remotion:effects:tv-signal-off",
@@ -2172,7 +2253,8 @@ window.REMOTION_CATALOG = {
       "description": "TV Signal Off canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tvSignalOff} from \"@remotion/effects/tv-signal-off\";",
       "previewUrl": "assets/remotion/effects/tv-signal-off.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tv-signal-off.mp4",
+      "videoDuration": 2,
       "visual": "effect-tv-signal-off"
     },
     {
@@ -2198,7 +2280,8 @@ window.REMOTION_CATALOG = {
       "description": "Venetian Blinds canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {venetianBlinds} from \"@remotion/effects/venetian-blinds\";",
       "previewUrl": "assets/remotion/effects/venetian-blinds.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/venetian-blinds.mp4",
+      "videoDuration": 2,
       "visual": "effect-venetian-blinds"
     },
     {
@@ -2224,7 +2307,8 @@ window.REMOTION_CATALOG = {
       "description": "Vignette canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {vignette} from \"@remotion/effects/vignette\";",
       "previewUrl": "assets/remotion/effects/vignette.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/vignette.mp4",
+      "videoDuration": 2,
       "visual": "effect-vignette"
     },
     {
@@ -2250,7 +2334,8 @@ window.REMOTION_CATALOG = {
       "description": "Wave canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {wave} from \"@remotion/effects/wave\";",
       "previewUrl": "assets/remotion/effects/wave.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/wave.mp4",
+      "videoDuration": 2,
       "visual": "effect-wave"
     },
     {
@@ -2276,7 +2361,8 @@ window.REMOTION_CATALOG = {
       "description": "Waves canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {waves} from \"@remotion/effects/waves\";",
       "previewUrl": "assets/remotion/effects/waves.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/waves.mp4",
+      "videoDuration": 2,
       "visual": "effect-waves"
     },
     {
@@ -2302,7 +2388,8 @@ window.REMOTION_CATALOG = {
       "description": "White Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {whiteNoise} from \"@remotion/effects/white-noise\";",
       "previewUrl": "assets/remotion/effects/white-noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/white-noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-white-noise"
     },
     {
@@ -2328,7 +2415,8 @@ window.REMOTION_CATALOG = {
       "description": "Zoom Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zoomBlur} from \"@remotion/effects/zoom-blur\";",
       "previewUrl": "assets/remotion/effects/zoom-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zoom-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-zoom-blur"
     },
     {
@@ -2354,7 +2442,8 @@ window.REMOTION_CATALOG = {
       "description": "Zigzag canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zigzag} from \"@remotion/effects/zigzag\";",
       "previewUrl": "assets/remotion/effects/zigzag.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zigzag.mp4",
+      "videoDuration": 2,
       "visual": "effect-zigzag"
     },
     {
@@ -4808,6 +4897,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 256,
       "countLabel": "registry components",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Soft Blur In",
         "Shader Mesh Gradient",
@@ -4848,6 +4940,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 81,
       "countLabel": "standalone templates",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Bar Chart",
         "Glitch Text",
@@ -4888,6 +4983,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 62,
       "countLabel": "registry entries",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Animated Text",
         "Particle System",
@@ -4929,6 +5027,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 6,
       "countLabel": "declarative primitives",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Animated",
         "Fade",
@@ -4970,6 +5071,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 104,
       "countLabel": "shot recipe cards",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Deck Deal Fly-in",
         "Row Embed",
@@ -5010,6 +5114,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 20,
       "countLabel": "curated source families",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Remotion Subtitles",
         "Audio Visualizers",
@@ -5050,6 +5157,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 120,
       "countLabel": "source-owned components",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Social Clip",
         "Captions",
@@ -5090,6 +5200,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 201,
       "countLabel": "professional scenes",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Text Kinetic",
         "Liquid Morph",
@@ -5124,12 +5237,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "git clone https://github.com/reactvideoeditor/clippkit.git",
       "importHint": null,
       "licenseSignal": "MIT",
-      "previewUrl": null,
+      "previewUrl": "assets/remotion/community/clippkit.png",
       "motionUrl": null,
       "visual": "community",
       "deprecated": false,
       "count": "Growing",
       "countLabel": "component registry",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Hero Intros",
         "Split-screen Layouts",
@@ -5164,12 +5280,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @curvable/motion remotion react",
       "importHint": null,
       "licenseSignal": "MIT",
-      "previewUrl": null,
+      "previewUrl": "assets/remotion/community/curvable-motion.gif",
       "motionUrl": null,
       "visual": "community",
       "deprecated": false,
       "count": 14,
       "countLabel": "launch-video scenes",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Typewriter",
         "Cascading Text",
@@ -5204,12 +5323,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "git clone https://github.com/Hainrixz/editor-pro-max.git",
       "importHint": null,
       "licenseSignal": "MIT; Remotion and dependencies retain their own terms",
-      "previewUrl": null,
+      "previewUrl": "assets/remotion/community/editor-pro-max.png",
       "motionUrl": null,
       "visual": "community",
       "deprecated": false,
       "count": 35,
       "countLabel": "components + templates",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "TikTok",
         "Presentation",
@@ -5218,6 +5340,436 @@ window.REMOTION_CATALOG = {
         "Podcast Clip"
       ],
       "reusePrompt": "Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:digitalsamba:claude-code-video-toolkit",
+      "framework": "remotion",
+      "name": "digitalsamba/claude-code-video-toolkit",
+      "title": "Claude Code Video Toolkit",
+      "symbol": "digitalsamba/claude-code-video-toolkit",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Highly adopted AI-native Remotion workspace with reusable components, branded themes, product-demo templates, browser capture and scene review.",
+      "tags": [
+        "community",
+        "github",
+        "Product Demo",
+        "Sprint Review",
+        "Glitch Transition",
+        "Light Leak",
+        "Browser Chrome"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "installCommand": "git clone https://github.com/digitalsamba/claude-code-video-toolkit.git",
+      "importHint": null,
+      "licenseSignal": "MIT; Remotion retains its own terms",
+      "previewUrl": "assets/remotion/community/claude-code-video-toolkit.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 18,
+      "countLabel": "components + custom transitions",
+      "stars": 1885,
+      "lastPush": "2026-07-06",
+      "popularitySignal": "1.9K GitHub stars · active Jul 2026",
+      "examples": [
+        "Product Demo",
+        "Sprint Review",
+        "Glitch Transition",
+        "Light Leak",
+        "Browser Chrome"
+      ],
+      "reusePrompt": "Use Claude Code Video Toolkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Product Demo, Sprint Review, Glitch Transition), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:gyoridavid:short-video-maker",
+      "framework": "remotion",
+      "name": "gyoridavid/short-video-maker",
+      "title": "Short Video Maker",
+      "symbol": "gyoridavid/short-video-maker",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube Shorts with Remotion.",
+      "tags": [
+        "community",
+        "github",
+        "TikTok Short",
+        "Instagram Reel",
+        "YouTube Short",
+        "Captions",
+        "Voiceover"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/gyoridavid/short-video-maker",
+      "installCommand": "git clone https://github.com/gyoridavid/short-video-maker.git",
+      "importHint": null,
+      "licenseSignal": "MIT; generated media terms vary",
+      "previewUrl": "assets/remotion/community/short-video-maker.jpg",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 1,
+      "countLabel": "short-form MCP pipeline",
+      "stars": 1258,
+      "lastPush": "2025-06-21",
+      "popularitySignal": "1.3K GitHub stars · established short-form workflow",
+      "examples": [
+        "TikTok Short",
+        "Instagram Reel",
+        "YouTube Short",
+        "Captions",
+        "Voiceover"
+      ],
+      "reusePrompt": "Use Short Video Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok Short, Instagram Reel, YouTube Short), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:noahgsolomon:brainrot.js",
+      "framework": "remotion",
+      "name": "noahgsolomon/brainrot.js",
+      "title": "Brainrot.js",
+      "symbol": "noahgsolomon/brainrot.js",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Modern text-to-video generator for fast-paced character explainers, mobile layouts and meme-native educational clips.",
+      "tags": [
+        "community",
+        "github",
+        "Character Explainer",
+        "Mobile Captions",
+        "Gameplay Background",
+        "Narrated Short",
+        "Meme Layout"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/noahgsolomon/brainrot.js",
+      "installCommand": "git clone https://github.com/noahgsolomon/brainrot.js.git",
+      "importHint": null,
+      "licenseSignal": "MIT; source media and voices require separate review",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 1,
+      "countLabel": "viral-video generator",
+      "stars": 956,
+      "lastPush": "2026-04-25",
+      "popularitySignal": "956 GitHub stars · active Apr 2026",
+      "examples": [
+        "Character Explainer",
+        "Mobile Captions",
+        "Gameplay Background",
+        "Narrated Short",
+        "Meme Layout"
+      ],
+      "reusePrompt": "Use Brainrot.js to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Character Explainer, Mobile Captions, Gameplay Background), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:iart-ai:motion-skills",
+      "framework": "remotion",
+      "name": "iart-ai/motion-skills",
+      "title": "Motion Skills",
+      "symbol": "iart-ai/motion-skills",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Installable motion-design knowledge covering kinetic typography, data visualization, explainers, WebGL, social video and Remotion craft.",
+      "tags": [
+        "community",
+        "github",
+        "Kinetic Type",
+        "Data Viz",
+        "Explainer",
+        "TikTok/Reels",
+        "WebGL Motion"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "installCommand": "npx skills add iart-ai/motion-skills",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": "assets/remotion/community/motion-skills.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 50,
+      "countLabel": "open motion skills",
+      "stars": 327,
+      "lastPush": "2026-06-30",
+      "popularitySignal": "327 GitHub stars · active Jun 2026",
+      "examples": [
+        "Kinetic Type",
+        "Data Viz",
+        "Explainer",
+        "TikTok/Reels",
+        "WebGL Motion"
+      ],
+      "reusePrompt": "Use Motion Skills to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Kinetic Type, Data Viz, Explainer), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:ucsandman:marketing-studio",
+      "framework": "remotion",
+      "name": "ucsandman/marketing-studio",
+      "title": "Marketing Studio",
+      "symbol": "ucsandman/marketing-studio",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Agent-driven launch suite producing logo reveals, product demos, launch films, social clips and animated Open Graph assets.",
+      "tags": [
+        "community",
+        "github",
+        "Logo Reveal",
+        "Product Demo",
+        "Launch Video",
+        "Social Clip",
+        "Animated OG"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/ucsandman/marketing-studio",
+      "installCommand": "git clone https://github.com/ucsandman/marketing-studio.git",
+      "importHint": null,
+      "licenseSignal": "MIT; Blender and Remotion dependencies retain their own terms",
+      "previewUrl": "assets/remotion/community/marketing-studio.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 5,
+      "countLabel": "branded launch assets",
+      "stars": 203,
+      "lastPush": "2026-07-13",
+      "popularitySignal": "203 GitHub stars · active Jul 2026",
+      "examples": [
+        "Logo Reveal",
+        "Product Demo",
+        "Launch Video",
+        "Social Clip",
+        "Animated OG"
+      ],
+      "reusePrompt": "Use Marketing Studio to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Logo Reveal, Product Demo, Launch Video), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:cyberlesterr:paper-collage-video",
+      "framework": "remotion",
+      "name": "cyberlesterr/paper-collage-video",
+      "title": "Paper Collage Video",
+      "symbol": "cyberlesterr/paper-collage-video",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Configuration-driven layered-paper Remotion workflow with parallax, registered paper transitions, human checkpoints and technical acceptance.",
+      "tags": [
+        "community",
+        "github",
+        "Paper Cutout",
+        "Layered Parallax",
+        "Editorial Title",
+        "Paper Transition",
+        "Story Collage"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/cyberlesterr/paper-collage-video",
+      "installCommand": "git clone https://github.com/cyberlesterr/paper-collage-video.git",
+      "importHint": null,
+      "licenseSignal": "MIT; provider and generated-media terms vary",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 1,
+      "countLabel": "editorial collage pipeline",
+      "stars": 152,
+      "lastPush": "2026-07-27",
+      "popularitySignal": "152 GitHub stars · active Jul 2026",
+      "examples": [
+        "Paper Cutout",
+        "Layered Parallax",
+        "Editorial Title",
+        "Paper Transition",
+        "Story Collage"
+      ],
+      "reusePrompt": "Use Paper Collage Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Paper Cutout, Layered Parallax, Editorial Title), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:norahe0304-art:30x-video",
+      "framework": "remotion",
+      "name": "norahe0304-art/30x-video",
+      "title": "30x Video",
+      "symbol": "norahe0304-art/30x-video",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Taste-led website-to-launch-video skill tested across twelve brands, with a deterministic Remotion scaffold, shaders, captions and review gates.",
+      "tags": [
+        "community",
+        "github",
+        "SaaS Launch",
+        "Editorial World",
+        "Shader Scene",
+        "Website Proof",
+        "Kinetic Captions"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/norahe0304-art/30x-video",
+      "installCommand": "npx skills add norahe0304-art/30x-video",
+      "importHint": null,
+      "licenseSignal": "MIT; captured website assets retain their owners' terms",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 12,
+      "countLabel": "tested visual worlds",
+      "stars": 61,
+      "lastPush": "2026-07-09",
+      "popularitySignal": "61 GitHub stars · active Jul 2026",
+      "examples": [
+        "SaaS Launch",
+        "Editorial World",
+        "Shader Scene",
+        "Website Proof",
+        "Kinetic Captions"
+      ],
+      "reusePrompt": "Use 30x Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Launch, Editorial World, Shader Scene), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:locomotion-pro:locomotion",
+      "framework": "remotion",
+      "name": "locomotion-pro/locomotion",
+      "title": "Locomotion",
+      "symbol": "locomotion-pro/locomotion",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Fast-growing set of production-oriented Remotion 4 templates for SaaS, text animation, data visualization and product tours.",
+      "tags": [
+        "community",
+        "github",
+        "SaaS Hero",
+        "Product Tour",
+        "Data Viz",
+        "Text Animation",
+        "Feature Grid"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/locomotion-pro/locomotion",
+      "installCommand": "git clone https://github.com/locomotion-pro/locomotion.git",
+      "importHint": null,
+      "licenseSignal": "No license detected; verify every template before reuse",
+      "previewUrl": "assets/remotion/community/locomotion.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 67,
+      "countLabel": "copy-paste templates",
+      "stars": 7,
+      "lastPush": "2026-04-01",
+      "popularitySignal": "67 templates · active Apr 2026",
+      "examples": [
+        "SaaS Hero",
+        "Product Tour",
+        "Data Viz",
+        "Text Animation",
+        "Feature Grid"
+      ],
+      "reusePrompt": "Use Locomotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Hero, Product Tour, Data Viz), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:vercel-labs:json-render",
+      "framework": "remotion",
+      "name": "vercel-labs/json-render",
+      "title": "JSON Render · Remotion",
+      "symbol": "vercel-labs/json-render",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Widely adopted generative-UI framework with a Remotion renderer, typed timeline schema, tracks, clips, audio and a standard component catalog.",
+      "tags": [
+        "community",
+        "github",
+        "Title Card",
+        "Timeline Tracks",
+        "Typed Clips",
+        "Audio Tracks",
+        "Generated Video UI"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/vercel-labs/json-render",
+      "installCommand": "npm install @json-render/core @json-render/remotion @remotion/player",
+      "importHint": null,
+      "licenseSignal": "Apache-2.0",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 25,
+      "countLabel": "standard video components",
+      "stars": 15809,
+      "lastPush": "2026-07-08",
+      "popularitySignal": "15.8K GitHub stars · active Jul 2026",
+      "examples": [
+        "Title Card",
+        "Timeline Tracks",
+        "Typed Clips",
+        "Audio Tracks",
+        "Generated Video UI"
+      ],
+      "reusePrompt": "Use JSON Render · Remotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Title Card, Timeline Tracks, Typed Clips), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:agents365-ai:video-podcast-maker",
+      "framework": "remotion",
+      "name": "Agents365-ai/video-podcast-maker",
+      "title": "Video Podcast Maker",
+      "symbol": "Agents365-ai/video-podcast-maker",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Current 4K narrated-video system with a manifest asset engine, word-level subtitles and Remotion composition for long-form and podcast formats.",
+      "tags": [
+        "community",
+        "github",
+        "Video Podcast",
+        "4K Narration",
+        "Word Captions",
+        "Asset Manifest",
+        "Talking Segment"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/Agents365-ai/video-podcast-maker",
+      "installCommand": "git clone https://github.com/Agents365-ai/video-podcast-maker.git",
+      "importHint": null,
+      "licenseSignal": "No detected SPDX licence; verify before reuse",
+      "previewUrl": "assets/remotion/community/video-podcast-maker.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 11,
+      "countLabel": "voice + subtitle platforms",
+      "stars": 1512,
+      "lastPush": "2026-08-01",
+      "popularitySignal": "1.5K GitHub stars · active Aug 2026",
+      "examples": [
+        "Video Podcast",
+        "4K Narration",
+        "Word Captions",
+        "Asset Manifest",
+        "Talking Segment"
+      ],
+      "reusePrompt": "Use Video Podcast Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Video Podcast, 4K Narration, Word Captions), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     }
   ],
   "official": [
@@ -5419,7 +5971,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/canvas-image",
+      "docsUrl": "https://www.remotion.dev/docs/canvasimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {CanvasImage} from \"remotion\";",
@@ -5471,7 +6023,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/offthread-video",
+      "docsUrl": "https://www.remotion.dev/docs/offthreadvideo",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {OffthreadVideo} from \"remotion\";",
@@ -5497,7 +6049,7 @@ window.REMOTION_CATALOG = {
         "remotion",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/animated-image",
+      "docsUrl": "https://www.remotion.dev/docs/animatedimage",
       "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core",
       "installCommand": "npm install remotion",
       "importHint": "import {AnimatedImage} from \"remotion\";",
@@ -5757,7 +6309,7 @@ window.REMOTION_CATALOG = {
         "@remotion/rive",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/rive-canvas",
+      "docsUrl": "https://www.remotion.dev/docs/rive",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/rive",
       "importHint": "import {RemotionRiveCanvas} from \"@remotion/rive\";",
@@ -5809,7 +6361,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/camera-motion-blur",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/camera-motion-blur",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {CameraMotionBlur} from \"@remotion/motion-blur\";",
@@ -5835,7 +6387,7 @@ window.REMOTION_CATALOG = {
         "@remotion/motion-blur",
         "official"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/trail",
+      "docsUrl": "https://www.remotion.dev/docs/motion-blur/trail",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/motion-blur",
       "importHint": "import {Trail} from \"@remotion/motion-blur\";",
@@ -5861,7 +6413,7 @@ window.REMOTION_CATALOG = {
         "@remotion/light-leaks",
         "deprecated"
       ],
-      "docsUrl": "https://www.remotion.dev/docs/light-leak",
+      "docsUrl": "https://www.remotion.dev/docs/light-leaks/light-leak",
       "sourceUrl": "https://github.com/remotion-dev/remotion",
       "installCommand": "npm install @remotion/light-leaks",
       "importHint": "import {LightLeak} from \"@remotion/light-leaks\";",
@@ -5920,7 +6472,8 @@ window.REMOTION_CATALOG = {
       "description": "Barrel Distortion canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {barrelDistortion} from \"@remotion/effects/barrel-distortion\";",
       "previewUrl": "assets/remotion/effects/barrel-distortion.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/barrel-distortion.mp4",
+      "videoDuration": 2,
       "visual": "effect-barrel-distortion"
     },
     {
@@ -5946,7 +6499,8 @@ window.REMOTION_CATALOG = {
       "description": "Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {blur} from \"@remotion/effects/blur\";",
       "previewUrl": "assets/remotion/effects/blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-blur"
     },
     {
@@ -5972,7 +6526,8 @@ window.REMOTION_CATALOG = {
       "description": "Burlap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {burlap} from \"@remotion/effects/burlap\";",
       "previewUrl": "assets/remotion/effects/burlap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/burlap.mp4",
+      "videoDuration": 2,
       "visual": "effect-burlap"
     },
     {
@@ -5998,7 +6553,8 @@ window.REMOTION_CATALOG = {
       "description": "Flannel canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {flannel} from \"@remotion/effects/flannel\";",
       "previewUrl": "assets/remotion/effects/flannel.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/flannel.mp4",
+      "videoDuration": 2,
       "visual": "effect-flannel"
     },
     {
@@ -6024,7 +6580,8 @@ window.REMOTION_CATALOG = {
       "description": "Checkerboard canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {checkerboard} from \"@remotion/effects/checkerboard\";",
       "previewUrl": "assets/remotion/effects/checkerboard.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/checkerboard.mp4",
+      "videoDuration": 2,
       "visual": "effect-checkerboard"
     },
     {
@@ -6050,7 +6607,8 @@ window.REMOTION_CATALOG = {
       "description": "Chromatic Aberration canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {chromaticAberration} from \"@remotion/effects/chromatic-aberration\";",
       "previewUrl": "assets/remotion/effects/chromatic-aberration.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/chromatic-aberration.mp4",
+      "videoDuration": 2,
       "visual": "effect-chromatic-aberration"
     },
     {
@@ -6076,7 +6634,8 @@ window.REMOTION_CATALOG = {
       "description": "Color Key canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {colorKey} from \"@remotion/effects/color-key\";",
       "previewUrl": "assets/remotion/effects/color-key.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/color-key.mp4",
+      "videoDuration": 2,
       "visual": "effect-color-key"
     },
     {
@@ -6102,7 +6661,8 @@ window.REMOTION_CATALOG = {
       "description": "Brightness canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {brightness} from \"@remotion/effects/brightness\";",
       "previewUrl": "assets/remotion/effects/brightness.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/brightness.mp4",
+      "videoDuration": 2,
       "visual": "effect-brightness"
     },
     {
@@ -6128,7 +6688,8 @@ window.REMOTION_CATALOG = {
       "description": "Contrast canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contrast} from \"@remotion/effects/contrast\";",
       "previewUrl": "assets/remotion/effects/contrast.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contrast.mp4",
+      "videoDuration": 2,
       "visual": "effect-contrast"
     },
     {
@@ -6154,7 +6715,8 @@ window.REMOTION_CATALOG = {
       "description": "Contour Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {contourLines} from \"@remotion/effects/contour-lines\";",
       "previewUrl": "assets/remotion/effects/contour-lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/contour-lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-contour-lines"
     },
     {
@@ -6180,7 +6742,8 @@ window.REMOTION_CATALOG = {
       "description": "Drop Shadow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dropShadow} from \"@remotion/effects/drop-shadow\";",
       "previewUrl": "assets/remotion/effects/drop-shadow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/drop-shadow.mp4",
+      "videoDuration": 2,
       "visual": "effect-drop-shadow"
     },
     {
@@ -6206,7 +6769,8 @@ window.REMOTION_CATALOG = {
       "description": "Duotone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {duotone} from \"@remotion/effects/duotone\";",
       "previewUrl": "assets/remotion/effects/duotone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/duotone.mp4",
+      "videoDuration": 2,
       "visual": "effect-duotone"
     },
     {
@@ -6232,7 +6796,8 @@ window.REMOTION_CATALOG = {
       "description": "Emboss canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {emboss} from \"@remotion/effects/emboss\";",
       "previewUrl": "assets/remotion/effects/emboss.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/emboss.mp4",
+      "videoDuration": 2,
       "visual": "effect-emboss"
     },
     {
@@ -6258,7 +6823,8 @@ window.REMOTION_CATALOG = {
       "description": "Evolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {evolve} from \"@remotion/effects/evolve\";",
       "previewUrl": "assets/remotion/effects/evolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/evolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-evolve"
     },
     {
@@ -6284,7 +6850,8 @@ window.REMOTION_CATALOG = {
       "description": "Fisheye canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {fisheye} from \"@remotion/effects/fisheye\";",
       "previewUrl": "assets/remotion/effects/fisheye.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/fisheye.mp4",
+      "videoDuration": 2,
       "visual": "effect-fisheye"
     },
     {
@@ -6310,7 +6877,8 @@ window.REMOTION_CATALOG = {
       "description": "Corner Pin canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {cornerPin} from \"@remotion/effects/corner-pin\";",
       "previewUrl": "assets/remotion/effects/corner-pin.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/corner-pin.mp4",
+      "videoDuration": 2,
       "visual": "effect-corner-pin"
     },
     {
@@ -6336,7 +6904,8 @@ window.REMOTION_CATALOG = {
       "description": "Glow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {glow} from \"@remotion/effects/glow\";",
       "previewUrl": "assets/remotion/effects/glow.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/glow.mp4",
+      "videoDuration": 2,
       "visual": "effect-glow"
     },
     {
@@ -6362,7 +6931,8 @@ window.REMOTION_CATALOG = {
       "description": "Gridlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {gridlines} from \"@remotion/effects/gridlines\";",
       "previewUrl": "assets/remotion/effects/gridlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/gridlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-gridlines"
     },
     {
@@ -6388,7 +6958,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftone} from \"@remotion/effects/halftone\";",
       "previewUrl": "assets/remotion/effects/halftone.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone"
     },
     {
@@ -6414,7 +6985,8 @@ window.REMOTION_CATALOG = {
       "description": "Halftone Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {halftoneLinearGradient} from \"@remotion/effects/halftone-linear-gradient\";",
       "previewUrl": "assets/remotion/effects/halftone-linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/halftone-linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-halftone-linear-gradient"
     },
     {
@@ -6440,7 +7012,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixel Dissolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelDissolve} from \"@remotion/effects/pixel-dissolve\";",
       "previewUrl": "assets/remotion/effects/pixel-dissolve.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixel-dissolve.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixel-dissolve"
     },
     {
@@ -6466,7 +7039,8 @@ window.REMOTION_CATALOG = {
       "description": "Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pixelate} from \"@remotion/effects/pixelate\";",
       "previewUrl": "assets/remotion/effects/pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-pixelate"
     },
     {
@@ -6492,7 +7066,8 @@ window.REMOTION_CATALOG = {
       "description": "Grayscale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {grayscale} from \"@remotion/effects/grayscale\";",
       "previewUrl": "assets/remotion/effects/grayscale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/grayscale.mp4",
+      "videoDuration": 2,
       "visual": "effect-grayscale"
     },
     {
@@ -6518,7 +7093,8 @@ window.REMOTION_CATALOG = {
       "description": "Hue canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {hue} from \"@remotion/effects/hue\";",
       "previewUrl": "assets/remotion/effects/hue.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/hue.mp4",
+      "videoDuration": 2,
       "visual": "effect-hue"
     },
     {
@@ -6544,7 +7120,8 @@ window.REMOTION_CATALOG = {
       "description": "Invert canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {invert} from \"@remotion/effects/invert\";",
       "previewUrl": "assets/remotion/effects/invert.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/invert.mp4",
+      "videoDuration": 2,
       "visual": "effect-invert"
     },
     {
@@ -6570,7 +7147,8 @@ window.REMOTION_CATALOG = {
       "description": "Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lines} from \"@remotion/effects/lines\";",
       "previewUrl": "assets/remotion/effects/lines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/lines.mp4",
+      "videoDuration": 2,
       "visual": "effect-lines"
     },
     {
@@ -6596,7 +7174,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradient} from \"@remotion/effects/linear-gradient\";",
       "previewUrl": "assets/remotion/effects/linear-gradient.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient"
     },
     {
@@ -6622,7 +7201,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Gradient Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearGradientTint} from \"@remotion/effects/linear-gradient-tint\";",
       "previewUrl": "assets/remotion/effects/linear-gradient-tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-gradient-tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-gradient-tint"
     },
     {
@@ -6648,7 +7228,8 @@ window.REMOTION_CATALOG = {
       "description": "Liquid Contours canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {liquidContours} from \"@remotion/effects/liquid-contours\";",
       "previewUrl": "assets/remotion/effects/liquid-contours.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/liquid-contours.mp4",
+      "videoDuration": 2,
       "visual": "effect-liquid-contours"
     },
     {
@@ -6674,7 +7255,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressiveBlur} from \"@remotion/effects/linear-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-blur"
     },
     {
@@ -6700,7 +7282,8 @@ window.REMOTION_CATALOG = {
       "description": "Linear Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {linearProgressivePixelate} from \"@remotion/effects/linear-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/linear-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/linear-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-linear-progressive-pixelate"
     },
     {
@@ -6726,7 +7309,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Leak canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightLeak} from \"@remotion/effects/light-leak\";",
       "previewUrl": "assets/remotion/effects/light-leak.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-leak.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-leak"
     },
     {
@@ -6752,7 +7336,8 @@ window.REMOTION_CATALOG = {
       "description": "Light Trail canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {lightTrail} from \"@remotion/effects/light-trail\";",
       "previewUrl": "assets/remotion/effects/light-trail.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/light-trail.mp4",
+      "videoDuration": 2,
       "visual": "effect-light-trail"
     },
     {
@@ -6778,7 +7363,8 @@ window.REMOTION_CATALOG = {
       "description": "Dot Grid canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {dotGrid} from \"@remotion/effects/dot-grid\";",
       "previewUrl": "assets/remotion/effects/dot-grid.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/dot-grid.mp4",
+      "videoDuration": 2,
       "visual": "effect-dot-grid"
     },
     {
@@ -6804,7 +7390,8 @@ window.REMOTION_CATALOG = {
       "description": "Mirror canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {mirror} from \"@remotion/effects/mirror\";",
       "previewUrl": "assets/remotion/effects/mirror.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/mirror.mp4",
+      "videoDuration": 2,
       "visual": "effect-mirror"
     },
     {
@@ -6830,7 +7417,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noise} from \"@remotion/effects/noise\";",
       "previewUrl": "assets/remotion/effects/noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise"
     },
     {
@@ -6856,7 +7444,8 @@ window.REMOTION_CATALOG = {
       "description": "Noise Displacement canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {noiseDisplacement} from \"@remotion/effects/noise-displacement\";",
       "previewUrl": "assets/remotion/effects/noise-displacement.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/noise-displacement.mp4",
+      "videoDuration": 2,
       "visual": "effect-noise-displacement"
     },
     {
@@ -6882,7 +7471,8 @@ window.REMOTION_CATALOG = {
       "description": "Paper canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {paper} from \"@remotion/effects/paper\";",
       "previewUrl": "assets/remotion/effects/paper.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/paper.mp4",
+      "videoDuration": 2,
       "visual": "effect-paper"
     },
     {
@@ -6908,7 +7498,8 @@ window.REMOTION_CATALOG = {
       "description": "Roughen Edges canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {roughenEdges} from \"@remotion/effects/roughen-edges\";",
       "previewUrl": "assets/remotion/effects/roughen-edges.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/roughen-edges.mp4",
+      "videoDuration": 2,
       "visual": "effect-roughen-edges"
     },
     {
@@ -6934,7 +7525,8 @@ window.REMOTION_CATALOG = {
       "description": "Pattern canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {pattern} from \"@remotion/effects/pattern\";",
       "previewUrl": "assets/remotion/effects/pattern.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/pattern.mp4",
+      "videoDuration": 2,
       "visual": "effect-pattern"
     },
     {
@@ -6960,7 +7552,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressiveBlur} from \"@remotion/effects/radial-progressive-blur\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-blur"
     },
     {
@@ -6986,7 +7579,8 @@ window.REMOTION_CATALOG = {
       "description": "Radial Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {radialProgressivePixelate} from \"@remotion/effects/radial-progressive-pixelate\";",
       "previewUrl": "assets/remotion/effects/radial-progressive-pixelate.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/radial-progressive-pixelate.mp4",
+      "videoDuration": 2,
       "visual": "effect-radial-progressive-pixelate"
     },
     {
@@ -7012,7 +7606,8 @@ window.REMOTION_CATALOG = {
       "description": "Rings canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {rings} from \"@remotion/effects/rings\";",
       "previewUrl": "assets/remotion/effects/rings.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/rings.mp4",
+      "videoDuration": 2,
       "visual": "effect-rings"
     },
     {
@@ -7038,7 +7633,8 @@ window.REMOTION_CATALOG = {
       "description": "Saturation canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {saturation} from \"@remotion/effects/saturation\";",
       "previewUrl": "assets/remotion/effects/saturation.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/saturation.mp4",
+      "videoDuration": 2,
       "visual": "effect-saturation"
     },
     {
@@ -7064,7 +7660,8 @@ window.REMOTION_CATALOG = {
       "description": "Scanlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scanlines} from \"@remotion/effects/scanlines\";",
       "previewUrl": "assets/remotion/effects/scanlines.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scanlines.mp4",
+      "videoDuration": 2,
       "visual": "effect-scanlines"
     },
     {
@@ -7090,7 +7687,8 @@ window.REMOTION_CATALOG = {
       "description": "Scale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {scale} from \"@remotion/effects/scale\";",
       "previewUrl": "assets/remotion/effects/scale.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/scale.mp4",
+      "videoDuration": 2,
       "visual": "effect-scale"
     },
     {
@@ -7116,7 +7714,8 @@ window.REMOTION_CATALOG = {
       "description": "Shine canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shine} from \"@remotion/effects/shine\";",
       "previewUrl": "assets/remotion/effects/shine.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shine.mp4",
+      "videoDuration": 2,
       "visual": "effect-shine"
     },
     {
@@ -7142,7 +7741,8 @@ window.REMOTION_CATALOG = {
       "description": "Shrinkwrap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {shrinkwrap} from \"@remotion/effects/shrinkwrap\";",
       "previewUrl": "assets/remotion/effects/shrinkwrap.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/shrinkwrap.mp4",
+      "videoDuration": 2,
       "visual": "effect-shrinkwrap"
     },
     {
@@ -7168,7 +7768,8 @@ window.REMOTION_CATALOG = {
       "description": "Skew canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {skew} from \"@remotion/effects/skew\";",
       "previewUrl": "assets/remotion/effects/skew.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/skew.mp4",
+      "videoDuration": 2,
       "visual": "effect-skew"
     },
     {
@@ -7194,7 +7795,8 @@ window.REMOTION_CATALOG = {
       "description": "Speckle canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {speckle} from \"@remotion/effects/speckle\";",
       "previewUrl": "assets/remotion/effects/speckle.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/speckle.mp4",
+      "videoDuration": 2,
       "visual": "effect-speckle"
     },
     {
@@ -7220,7 +7822,8 @@ window.REMOTION_CATALOG = {
       "description": "Starburst canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {starburst} from \"@remotion/effects/starburst\";",
       "previewUrl": "assets/remotion/effects/starburst.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/starburst.mp4",
+      "videoDuration": 2,
       "visual": "effect-starburst"
     },
     {
@@ -7246,7 +7849,8 @@ window.REMOTION_CATALOG = {
       "description": "Thermal Vision canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {thermalVision} from \"@remotion/effects/thermal-vision\";",
       "previewUrl": "assets/remotion/effects/thermal-vision.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/thermal-vision.mp4",
+      "videoDuration": 2,
       "visual": "effect-thermal-vision"
     },
     {
@@ -7272,13 +7876,41 @@ window.REMOTION_CATALOG = {
       "description": "Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tint} from \"@remotion/effects/tint\";",
       "previewUrl": "assets/remotion/effects/tint.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tint.mp4",
+      "videoDuration": 2,
       "visual": "effect-tint"
     },
     {
-      "id": "remotion:effects:translate",
+      "id": "remotion:effects:uv-translate",
       "framework": "remotion",
-      "name": "translate",
+      "name": "uv-translate",
+      "collection": "effects",
+      "collectionTitle": "Canvas effects",
+      "package": "@remotion/effects",
+      "tags": [
+        "effects",
+        "@remotion/effects",
+        "official"
+      ],
+      "docsUrl": "https://www.remotion.dev/docs/effects/uv-translate",
+      "sourceUrl": "https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects",
+      "installCommand": "npm install @remotion/effects",
+      "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
+      "deprecated": false,
+      "title": "UV Translate",
+      "symbol": "uvTranslate()",
+      "kind": "canvas-effect",
+      "description": "UV Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {uvTranslate} from \"@remotion/effects/translate\";",
+      "previewUrl": "assets/remotion/effects/uv-translate.jpg",
+      "motionUrl": "assets/remotion/effects-motion/uv-translate.mp4",
+      "videoDuration": 2,
+      "visual": "effect-uv-translate"
+    },
+    {
+      "id": "remotion:effects:xy-translate",
+      "framework": "remotion",
+      "name": "xy-translate",
       "collection": "effects",
       "collectionTitle": "Canvas effects",
       "package": "@remotion/effects",
@@ -7292,14 +7924,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @remotion/effects",
       "licenseSignal": "Remotion License — free and company-license conditions vary; check current terms",
       "deprecated": false,
-      "title": "Translate",
-      "symbol": "translate()",
+      "title": "XY Translate",
+      "symbol": "xyTranslate()",
       "kind": "canvas-effect",
-      "description": "Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
-      "importHint": "import {translate} from \"@remotion/effects/translate\";",
-      "previewUrl": "assets/remotion/effects/translate.jpg",
-      "motionUrl": null,
-      "visual": "effect-translate"
+      "description": "XY Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
+      "importHint": "import {xyTranslate} from \"@remotion/effects/translate\";",
+      "previewUrl": "assets/remotion/effects/xy-translate.jpg",
+      "motionUrl": "assets/remotion/effects-motion/xy-translate.mp4",
+      "videoDuration": 2,
+      "visual": "effect-xy-translate"
     },
     {
       "id": "remotion:effects:tv-signal-off",
@@ -7324,7 +7957,8 @@ window.REMOTION_CATALOG = {
       "description": "TV Signal Off canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {tvSignalOff} from \"@remotion/effects/tv-signal-off\";",
       "previewUrl": "assets/remotion/effects/tv-signal-off.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/tv-signal-off.mp4",
+      "videoDuration": 2,
       "visual": "effect-tv-signal-off"
     },
     {
@@ -7350,7 +7984,8 @@ window.REMOTION_CATALOG = {
       "description": "Venetian Blinds canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {venetianBlinds} from \"@remotion/effects/venetian-blinds\";",
       "previewUrl": "assets/remotion/effects/venetian-blinds.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/venetian-blinds.mp4",
+      "videoDuration": 2,
       "visual": "effect-venetian-blinds"
     },
     {
@@ -7376,7 +8011,8 @@ window.REMOTION_CATALOG = {
       "description": "Vignette canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {vignette} from \"@remotion/effects/vignette\";",
       "previewUrl": "assets/remotion/effects/vignette.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/vignette.mp4",
+      "videoDuration": 2,
       "visual": "effect-vignette"
     },
     {
@@ -7402,7 +8038,8 @@ window.REMOTION_CATALOG = {
       "description": "Wave canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {wave} from \"@remotion/effects/wave\";",
       "previewUrl": "assets/remotion/effects/wave.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/wave.mp4",
+      "videoDuration": 2,
       "visual": "effect-wave"
     },
     {
@@ -7428,7 +8065,8 @@ window.REMOTION_CATALOG = {
       "description": "Waves canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {waves} from \"@remotion/effects/waves\";",
       "previewUrl": "assets/remotion/effects/waves.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/waves.mp4",
+      "videoDuration": 2,
       "visual": "effect-waves"
     },
     {
@@ -7454,7 +8092,8 @@ window.REMOTION_CATALOG = {
       "description": "White Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {whiteNoise} from \"@remotion/effects/white-noise\";",
       "previewUrl": "assets/remotion/effects/white-noise.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/white-noise.mp4",
+      "videoDuration": 2,
       "visual": "effect-white-noise"
     },
     {
@@ -7480,7 +8119,8 @@ window.REMOTION_CATALOG = {
       "description": "Zoom Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zoomBlur} from \"@remotion/effects/zoom-blur\";",
       "previewUrl": "assets/remotion/effects/zoom-blur.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zoom-blur.mp4",
+      "videoDuration": 2,
       "visual": "effect-zoom-blur"
     },
     {
@@ -7506,7 +8146,8 @@ window.REMOTION_CATALOG = {
       "description": "Zigzag canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.",
       "importHint": "import {zigzag} from \"@remotion/effects/zigzag\";",
       "previewUrl": "assets/remotion/effects/zigzag.jpg",
-      "motionUrl": null,
+      "motionUrl": "assets/remotion/effects-motion/zigzag.mp4",
+      "videoDuration": 2,
       "visual": "effect-zigzag"
     },
     {
@@ -9966,6 +10607,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 256,
       "countLabel": "registry components",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Soft Blur In",
         "Shader Mesh Gradient",
@@ -10006,6 +10650,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 81,
       "countLabel": "standalone templates",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Bar Chart",
         "Glitch Text",
@@ -10046,6 +10693,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 62,
       "countLabel": "registry entries",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Animated Text",
         "Particle System",
@@ -10087,6 +10737,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 6,
       "countLabel": "declarative primitives",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Animated",
         "Fade",
@@ -10128,6 +10781,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 104,
       "countLabel": "shot recipe cards",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Deck Deal Fly-in",
         "Row Embed",
@@ -10168,6 +10824,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 20,
       "countLabel": "curated source families",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Remotion Subtitles",
         "Audio Visualizers",
@@ -10208,6 +10867,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 120,
       "countLabel": "source-owned components",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Social Clip",
         "Captions",
@@ -10248,6 +10910,9 @@ window.REMOTION_CATALOG = {
       "deprecated": false,
       "count": 201,
       "countLabel": "professional scenes",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Text Kinetic",
         "Liquid Morph",
@@ -10282,12 +10947,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "git clone https://github.com/reactvideoeditor/clippkit.git",
       "importHint": null,
       "licenseSignal": "MIT",
-      "previewUrl": null,
+      "previewUrl": "assets/remotion/community/clippkit.png",
       "motionUrl": null,
       "visual": "community",
       "deprecated": false,
       "count": "Growing",
       "countLabel": "component registry",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Hero Intros",
         "Split-screen Layouts",
@@ -10322,12 +10990,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "npm install @curvable/motion remotion react",
       "importHint": null,
       "licenseSignal": "MIT",
-      "previewUrl": null,
+      "previewUrl": "assets/remotion/community/curvable-motion.gif",
       "motionUrl": null,
       "visual": "community",
       "deprecated": false,
       "count": 14,
       "countLabel": "launch-video scenes",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "Typewriter",
         "Cascading Text",
@@ -10362,12 +11033,15 @@ window.REMOTION_CATALOG = {
       "installCommand": "git clone https://github.com/Hainrixz/editor-pro-max.git",
       "importHint": null,
       "licenseSignal": "MIT; Remotion and dependencies retain their own terms",
-      "previewUrl": null,
+      "previewUrl": "assets/remotion/community/editor-pro-max.png",
       "motionUrl": null,
       "visual": "community",
       "deprecated": false,
       "count": 35,
       "countLabel": "components + templates",
+      "stars": null,
+      "lastPush": null,
+      "popularitySignal": null,
       "examples": [
         "TikTok",
         "Presentation",
@@ -10376,6 +11050,436 @@ window.REMOTION_CATALOG = {
         "Podcast Clip"
       ],
       "reusePrompt": "Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:digitalsamba:claude-code-video-toolkit",
+      "framework": "remotion",
+      "name": "digitalsamba/claude-code-video-toolkit",
+      "title": "Claude Code Video Toolkit",
+      "symbol": "digitalsamba/claude-code-video-toolkit",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Highly adopted AI-native Remotion workspace with reusable components, branded themes, product-demo templates, browser capture and scene review.",
+      "tags": [
+        "community",
+        "github",
+        "Product Demo",
+        "Sprint Review",
+        "Glitch Transition",
+        "Light Leak",
+        "Browser Chrome"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "installCommand": "git clone https://github.com/digitalsamba/claude-code-video-toolkit.git",
+      "importHint": null,
+      "licenseSignal": "MIT; Remotion retains its own terms",
+      "previewUrl": "assets/remotion/community/claude-code-video-toolkit.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 18,
+      "countLabel": "components + custom transitions",
+      "stars": 1885,
+      "lastPush": "2026-07-06",
+      "popularitySignal": "1.9K GitHub stars · active Jul 2026",
+      "examples": [
+        "Product Demo",
+        "Sprint Review",
+        "Glitch Transition",
+        "Light Leak",
+        "Browser Chrome"
+      ],
+      "reusePrompt": "Use Claude Code Video Toolkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Product Demo, Sprint Review, Glitch Transition), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:gyoridavid:short-video-maker",
+      "framework": "remotion",
+      "name": "gyoridavid/short-video-maker",
+      "title": "Short Video Maker",
+      "symbol": "gyoridavid/short-video-maker",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube Shorts with Remotion.",
+      "tags": [
+        "community",
+        "github",
+        "TikTok Short",
+        "Instagram Reel",
+        "YouTube Short",
+        "Captions",
+        "Voiceover"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/gyoridavid/short-video-maker",
+      "installCommand": "git clone https://github.com/gyoridavid/short-video-maker.git",
+      "importHint": null,
+      "licenseSignal": "MIT; generated media terms vary",
+      "previewUrl": "assets/remotion/community/short-video-maker.jpg",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 1,
+      "countLabel": "short-form MCP pipeline",
+      "stars": 1258,
+      "lastPush": "2025-06-21",
+      "popularitySignal": "1.3K GitHub stars · established short-form workflow",
+      "examples": [
+        "TikTok Short",
+        "Instagram Reel",
+        "YouTube Short",
+        "Captions",
+        "Voiceover"
+      ],
+      "reusePrompt": "Use Short Video Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok Short, Instagram Reel, YouTube Short), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:noahgsolomon:brainrot.js",
+      "framework": "remotion",
+      "name": "noahgsolomon/brainrot.js",
+      "title": "Brainrot.js",
+      "symbol": "noahgsolomon/brainrot.js",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Modern text-to-video generator for fast-paced character explainers, mobile layouts and meme-native educational clips.",
+      "tags": [
+        "community",
+        "github",
+        "Character Explainer",
+        "Mobile Captions",
+        "Gameplay Background",
+        "Narrated Short",
+        "Meme Layout"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/noahgsolomon/brainrot.js",
+      "installCommand": "git clone https://github.com/noahgsolomon/brainrot.js.git",
+      "importHint": null,
+      "licenseSignal": "MIT; source media and voices require separate review",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 1,
+      "countLabel": "viral-video generator",
+      "stars": 956,
+      "lastPush": "2026-04-25",
+      "popularitySignal": "956 GitHub stars · active Apr 2026",
+      "examples": [
+        "Character Explainer",
+        "Mobile Captions",
+        "Gameplay Background",
+        "Narrated Short",
+        "Meme Layout"
+      ],
+      "reusePrompt": "Use Brainrot.js to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Character Explainer, Mobile Captions, Gameplay Background), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:iart-ai:motion-skills",
+      "framework": "remotion",
+      "name": "iart-ai/motion-skills",
+      "title": "Motion Skills",
+      "symbol": "iart-ai/motion-skills",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Installable motion-design knowledge covering kinetic typography, data visualization, explainers, WebGL, social video and Remotion craft.",
+      "tags": [
+        "community",
+        "github",
+        "Kinetic Type",
+        "Data Viz",
+        "Explainer",
+        "TikTok/Reels",
+        "WebGL Motion"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "installCommand": "npx skills add iart-ai/motion-skills",
+      "importHint": null,
+      "licenseSignal": "MIT",
+      "previewUrl": "assets/remotion/community/motion-skills.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 50,
+      "countLabel": "open motion skills",
+      "stars": 327,
+      "lastPush": "2026-06-30",
+      "popularitySignal": "327 GitHub stars · active Jun 2026",
+      "examples": [
+        "Kinetic Type",
+        "Data Viz",
+        "Explainer",
+        "TikTok/Reels",
+        "WebGL Motion"
+      ],
+      "reusePrompt": "Use Motion Skills to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Kinetic Type, Data Viz, Explainer), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:ucsandman:marketing-studio",
+      "framework": "remotion",
+      "name": "ucsandman/marketing-studio",
+      "title": "Marketing Studio",
+      "symbol": "ucsandman/marketing-studio",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Agent-driven launch suite producing logo reveals, product demos, launch films, social clips and animated Open Graph assets.",
+      "tags": [
+        "community",
+        "github",
+        "Logo Reveal",
+        "Product Demo",
+        "Launch Video",
+        "Social Clip",
+        "Animated OG"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/ucsandman/marketing-studio",
+      "installCommand": "git clone https://github.com/ucsandman/marketing-studio.git",
+      "importHint": null,
+      "licenseSignal": "MIT; Blender and Remotion dependencies retain their own terms",
+      "previewUrl": "assets/remotion/community/marketing-studio.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 5,
+      "countLabel": "branded launch assets",
+      "stars": 203,
+      "lastPush": "2026-07-13",
+      "popularitySignal": "203 GitHub stars · active Jul 2026",
+      "examples": [
+        "Logo Reveal",
+        "Product Demo",
+        "Launch Video",
+        "Social Clip",
+        "Animated OG"
+      ],
+      "reusePrompt": "Use Marketing Studio to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Logo Reveal, Product Demo, Launch Video), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:cyberlesterr:paper-collage-video",
+      "framework": "remotion",
+      "name": "cyberlesterr/paper-collage-video",
+      "title": "Paper Collage Video",
+      "symbol": "cyberlesterr/paper-collage-video",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Configuration-driven layered-paper Remotion workflow with parallax, registered paper transitions, human checkpoints and technical acceptance.",
+      "tags": [
+        "community",
+        "github",
+        "Paper Cutout",
+        "Layered Parallax",
+        "Editorial Title",
+        "Paper Transition",
+        "Story Collage"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/cyberlesterr/paper-collage-video",
+      "installCommand": "git clone https://github.com/cyberlesterr/paper-collage-video.git",
+      "importHint": null,
+      "licenseSignal": "MIT; provider and generated-media terms vary",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 1,
+      "countLabel": "editorial collage pipeline",
+      "stars": 152,
+      "lastPush": "2026-07-27",
+      "popularitySignal": "152 GitHub stars · active Jul 2026",
+      "examples": [
+        "Paper Cutout",
+        "Layered Parallax",
+        "Editorial Title",
+        "Paper Transition",
+        "Story Collage"
+      ],
+      "reusePrompt": "Use Paper Collage Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Paper Cutout, Layered Parallax, Editorial Title), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:norahe0304-art:30x-video",
+      "framework": "remotion",
+      "name": "norahe0304-art/30x-video",
+      "title": "30x Video",
+      "symbol": "norahe0304-art/30x-video",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Taste-led website-to-launch-video skill tested across twelve brands, with a deterministic Remotion scaffold, shaders, captions and review gates.",
+      "tags": [
+        "community",
+        "github",
+        "SaaS Launch",
+        "Editorial World",
+        "Shader Scene",
+        "Website Proof",
+        "Kinetic Captions"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/norahe0304-art/30x-video",
+      "installCommand": "npx skills add norahe0304-art/30x-video",
+      "importHint": null,
+      "licenseSignal": "MIT; captured website assets retain their owners' terms",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 12,
+      "countLabel": "tested visual worlds",
+      "stars": 61,
+      "lastPush": "2026-07-09",
+      "popularitySignal": "61 GitHub stars · active Jul 2026",
+      "examples": [
+        "SaaS Launch",
+        "Editorial World",
+        "Shader Scene",
+        "Website Proof",
+        "Kinetic Captions"
+      ],
+      "reusePrompt": "Use 30x Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Launch, Editorial World, Shader Scene), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:locomotion-pro:locomotion",
+      "framework": "remotion",
+      "name": "locomotion-pro/locomotion",
+      "title": "Locomotion",
+      "symbol": "locomotion-pro/locomotion",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Fast-growing set of production-oriented Remotion 4 templates for SaaS, text animation, data visualization and product tours.",
+      "tags": [
+        "community",
+        "github",
+        "SaaS Hero",
+        "Product Tour",
+        "Data Viz",
+        "Text Animation",
+        "Feature Grid"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/locomotion-pro/locomotion",
+      "installCommand": "git clone https://github.com/locomotion-pro/locomotion.git",
+      "importHint": null,
+      "licenseSignal": "No license detected; verify every template before reuse",
+      "previewUrl": "assets/remotion/community/locomotion.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 67,
+      "countLabel": "copy-paste templates",
+      "stars": 7,
+      "lastPush": "2026-04-01",
+      "popularitySignal": "67 templates · active Apr 2026",
+      "examples": [
+        "SaaS Hero",
+        "Product Tour",
+        "Data Viz",
+        "Text Animation",
+        "Feature Grid"
+      ],
+      "reusePrompt": "Use Locomotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Hero, Product Tour, Data Viz), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:vercel-labs:json-render",
+      "framework": "remotion",
+      "name": "vercel-labs/json-render",
+      "title": "JSON Render · Remotion",
+      "symbol": "vercel-labs/json-render",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Widely adopted generative-UI framework with a Remotion renderer, typed timeline schema, tracks, clips, audio and a standard component catalog.",
+      "tags": [
+        "community",
+        "github",
+        "Title Card",
+        "Timeline Tracks",
+        "Typed Clips",
+        "Audio Tracks",
+        "Generated Video UI"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/vercel-labs/json-render",
+      "installCommand": "npm install @json-render/core @json-render/remotion @remotion/player",
+      "importHint": null,
+      "licenseSignal": "Apache-2.0",
+      "previewUrl": null,
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 25,
+      "countLabel": "standard video components",
+      "stars": 15809,
+      "lastPush": "2026-07-08",
+      "popularitySignal": "15.8K GitHub stars · active Jul 2026",
+      "examples": [
+        "Title Card",
+        "Timeline Tracks",
+        "Typed Clips",
+        "Audio Tracks",
+        "Generated Video UI"
+      ],
+      "reusePrompt": "Use JSON Render · Remotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Title Card, Timeline Tracks, Typed Clips), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
+    },
+    {
+      "id": "remotion:community:agents365-ai:video-podcast-maker",
+      "framework": "remotion",
+      "name": "Agents365-ai/video-podcast-maker",
+      "title": "Video Podcast Maker",
+      "symbol": "Agents365-ai/video-podcast-maker",
+      "kind": "community-library",
+      "collection": "community",
+      "collectionTitle": "Community libraries",
+      "package": null,
+      "description": "Current 4K narrated-video system with a manifest asset engine, word-level subtitles and Remotion composition for long-form and podcast formats.",
+      "tags": [
+        "community",
+        "github",
+        "Video Podcast",
+        "4K Narration",
+        "Word Captions",
+        "Asset Manifest",
+        "Talking Segment"
+      ],
+      "docsUrl": null,
+      "sourceUrl": "https://github.com/Agents365-ai/video-podcast-maker",
+      "installCommand": "git clone https://github.com/Agents365-ai/video-podcast-maker.git",
+      "importHint": null,
+      "licenseSignal": "No detected SPDX licence; verify before reuse",
+      "previewUrl": "assets/remotion/community/video-podcast-maker.gif",
+      "motionUrl": null,
+      "visual": "community",
+      "deprecated": false,
+      "count": 11,
+      "countLabel": "voice + subtitle platforms",
+      "stars": 1512,
+      "lastPush": "2026-08-01",
+      "popularitySignal": "1.5K GitHub stars · active Aug 2026",
+      "examples": [
+        "Video Podcast",
+        "4K Narration",
+        "Word Captions",
+        "Asset Manifest",
+        "Talking Segment"
+      ],
+      "reusePrompt": "Use Video Podcast Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Video Podcast, 4K Narration, Word Captions), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use."
     }
   ]
 };

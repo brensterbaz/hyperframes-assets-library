@@ -7,6 +7,7 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const esc = (value = "") => String(value).replace(/[&<>'"]/g, (character) => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"})[character]);
   const slug = (value = "") => String(value).replace(/[^a-z0-9-]/gi, "-").toLowerCase();
+  const fmtStars = (value) => value >= 1000 ? `${(value / 1000).toFixed(1).replace(".0", "")}K` : String(value || "");
   const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const toast = $("#remotion-toast");
   let toastTimer;
@@ -57,6 +58,15 @@
     }).join("");
   }
 
+  function effectDiagram(item, detail = false) {
+    const scene = (side) => `<span class="rm-effect-scene ${side}"><i class="rm-effect-sun"></i><i class="rm-effect-horizon"></i><i class="rm-effect-subject"></i><i class="rm-effect-chip"></i><b>24</b></span>`;
+    return `<div class="rm-effect-behavior rm-effect-${esc(item.name)}${detail ? " is-detail" : ""}" aria-label="Representative before and after diagram for ${esc(item.title)}">
+      <span class="rm-effect-panel rm-effect-before">${scene("source")}<em>Source</em></span>
+      <span class="rm-effect-panel rm-effect-after">${scene("effect")}<em>Effect</em></span>
+      <strong>${esc(item.title)}</strong>
+    </div>`;
+  }
+
   function diagram(item, detail = false) {
     const classes = `rm-diagram rm-${slug(item.visual)}${detail ? " is-detail" : ""}`;
     if (item.collection === "shapes") {
@@ -66,7 +76,7 @@
       return `<div class="${classes}" aria-hidden="true"><strong>Make the point.</strong><span class="rm-mark"></span></div>`;
     }
     if (item.collection === "transitions") {
-      return `<div class="${classes}" aria-hidden="true"><span class="rm-scene-a">A</span><span class="rm-scene-b">B</span><i class="rm-cut-line"></i></div>`;
+      return `<div class="${classes}" aria-hidden="true"><span class="rm-scene-a">A</span><span class="rm-scene-b">B</span><i class="rm-transition-cue"><b>${esc(item.title)}</b><span>→</span></i></div>`;
     }
     if (item.visual === "audio" || item.visual === "audio-waveform") {
       return `<div class="${classes}" aria-hidden="true"><span class="rm-wave">${waveform(item.name)}</span><b>00:${String(item.name.length).padStart(2, "0")}</b></div>`;
@@ -82,14 +92,21 @@
 
   function media(item, detail = false) {
     if (item.motionUrl) {
+      // Effects are our own before/after renders of the real effect; everything
+      // else with a motionUrl is official documentation media.
+      const rendered = item.collection === "effects";
+      const label = rendered ? "Rendered example · before / after" : "Official motion clip";
+      const poster = item.previewUrl ? ` poster="${esc(item.previewUrl)}"` : "";
       return `<div class="rm-card-visual rm-video-visual">
-        <video class="rm-preview-video" muted loop playsinline preload="none" data-src="${esc(item.motionUrl)}" aria-label="${esc(item.title)} official motion preview"></video>
-        <span class="rm-media-label"><i></i> Official motion clip</span>
-        ${detail ? "" : `<button class="rm-play-toggle" type="button" data-motion-toggle aria-label="Play ${esc(item.title)} preview" aria-pressed="false">▶</button>`}
+        <video class="rm-preview-video" muted loop playsinline preload="none"${poster} data-src="${esc(item.motionUrl)}" aria-label="${esc(item.title)} ${rendered ? "rendered example" : "official motion preview"}"></video>
+        <span class="rm-media-label"><i></i> ${label}</span>
       </div>`;
     }
+    if (item.collection === "effects") {
+      return `<div class="rm-card-visual rm-effect-diagram-visual">${effectDiagram(item, detail)}<span class="rm-media-label">Representative effect behavior</span></div>`;
+    }
     if (item.previewUrl) {
-      return `<div class="rm-card-visual rm-image-visual ${item.collection === "effects" ? "rm-effect-visual" : ""}">
+      return `<div class="rm-card-visual rm-image-visual">
         <img src="${esc(item.previewUrl)}" alt="Official preview for ${esc(item.title)}" loading="lazy" />
         <span class="rm-image-scan" aria-hidden="true"></span>
         <span class="rm-media-label">Official documentation still</span>
@@ -106,6 +123,7 @@
         <div class="rm-card-meta"><span>${esc(item.collectionTitle)}</span><code>${esc(item.package)}</code></div>
         <h3>${esc(item.title)}</h3>
         <p>${esc(item.description)}</p>
+        ${item.motionUrl ? `<div class="rm-motion-control"><button class="rm-play-toggle" type="button" data-motion-toggle aria-label="Play ${esc(item.title)} preview" aria-pressed="false"><span>▶</span> Play motion preview</button></div>` : ""}
         <div class="rm-card-foot"><code>${esc(item.symbol)}</code>${item.deprecated ? "<span>Deprecated</span>" : "<span>Official</span>"}</div>
       </div>
       <button class="card-open" type="button" data-remotion-open="${esc(item.id)}">Open ${esc(item.title)} details</button>
@@ -129,7 +147,7 @@
       return !query || itemSearchText(item).includes(query);
     });
     $("#remotion-grid").innerHTML = filtered.map(card).join("");
-    $("#remotion-results").textContent = `${filtered.length} official entries · ${filtered.filter((item) => item.motionUrl).length} cached clips · ${filtered.filter((item) => item.previewUrl).length} official stills`;
+    $("#remotion-results").textContent = `${filtered.length} official entries · ${filtered.filter((item) => item.motionUrl).length} cached clips · ${filtered.filter((item) => item.collection === "effects").length} effect diagrams`;
     $("#remotion-empty").hidden = filtered.length > 0;
     renderFilters();
   }
@@ -228,13 +246,47 @@
     }
   }
 
+  function repositoryVisualFamily(item) {
+    const text = `${item.title} ${item.description} ${(item.examples || []).join(" ")}`.toLowerCase();
+    if (/paper|collage/.test(text)) return "collage";
+    if (/podcast|talking head|testimonial/.test(text)) return "podcast";
+    if (/json|timeline|typed clip|manifest/.test(text)) return "timeline";
+    if (/brainrot|tiktok|instagram|short|reel|mobile caption/.test(text)) return "vertical";
+    if (/shader|webgl|aurora|grainient|liquid|particle/.test(text)) return "shader";
+    if (/chart|data viz|stats|digit roll|sprint review/.test(text)) return "data";
+    if (/product|browser|saas|website|marketing|launch|logo reveal/.test(text)) return "product";
+    if (/type|text|caption|glitch|matrix/.test(text)) return "type";
+    if (/template|scene|layout|registry|component/.test(text)) return "registry";
+    return "editor";
+  }
+
+  function repositoryDemo(item, index) {
+    const family = repositoryVisualFamily(item);
+    const mark = item.title.split(/\s+/).slice(0, 2).map((word) => word[0]).join("").toUpperCase();
+    const familyName = ({collage:"paper collage",podcast:"podcast edit",timeline:"generated timeline",vertical:"vertical short",shader:"shader scene",data:"data story",product:"product film",type:"kinetic type",registry:"component wall",editor:"video editor"})[family];
+    const scenes = {
+      collage: `<div class="rm-demo-paper paper-a"></div><div class="rm-demo-paper paper-b"></div><div class="rm-demo-paper paper-c"><strong>${esc(mark)}</strong></div><i class="rm-demo-tape"></i>`,
+      podcast: `<div class="rm-demo-speaker speaker-a"><i></i></div><div class="rm-demo-speaker speaker-b"><i></i></div><div class="rm-demo-wave">${waveform(item.title,18)}</div><strong class="rm-demo-caption">MAKE THE POINT</strong>`,
+      timeline: `<div class="rm-demo-program"><strong>${esc(mark)}</strong><i></i><i></i></div><div class="rm-demo-tracks"><span></span><span></span><span></span><b></b></div>`,
+      vertical: `<div class="rm-demo-phone"><div><strong>${esc(mark)}</strong><span>BIG CAPTIONS</span><i></i><i></i></div></div><div class="rm-demo-social"><i>♥</i><i>↗</i><i>•••</i></div>`,
+      shader: `<div class="rm-demo-mesh"></div><div class="rm-demo-shader-code"><span>uniform time</span><i></i><i></i></div><strong class="rm-demo-shader-mark">${esc(mark)}</strong>`,
+      data: `<div class="rm-demo-bars"><i></i><i></i><i></i><i></i><i></i></div><strong class="rm-demo-stat">${String(item.count).padStart(2,"0")}</strong><div class="rm-demo-axis"></div>`,
+      product: `<div class="rm-demo-browser"><span></span><div><strong>${esc(mark)}</strong><i></i><i></i><button>TRY IT</button></div></div><i class="rm-demo-cursor"></i>`,
+      type: `<div class="rm-demo-type"><span>KINETIC</span><strong>${esc(item.examples?.[0] || item.title)}</strong><i>FRAME ${String(index + 1).padStart(2,"0")}</i></div>`,
+      registry: `<div class="rm-demo-registry">${Array.from({length:6},(_,tile)=>`<i><b>${String(tile+1).padStart(2,"0")}</b><span></span></i>`).join("")}</div><strong class="rm-demo-registry-mark">${esc(mark)}</strong>`,
+      editor: `<div class="rm-demo-editor-preview"><strong>${esc(mark)}</strong></div><div class="rm-demo-editor-rail"><i></i><i></i><i></i></div><div class="rm-demo-editor-line"><span></span><b></b></div>`
+    };
+    return `<div class="rm-repo-demo rm-repo-demo-${family}" style="--repo-order:${index}" role="img" aria-label="Representative animated ${esc(familyName)} diagram for ${esc(item.title)}"><div class="rm-repo-demo-stage" aria-hidden="true">${scenes[family]}</div><span class="rm-repo-media-label">Representative demo · ${esc(familyName)}</span><span class="rm-repo-frame">F${String(index * 17 + 30).padStart(3,"0")}</span></div>`;
+  }
+
   function renderRepositories() {
     $("#remotion-repositories").innerHTML = data.repositories.map((item, index) => `<article class="rm-repository-card">
-      <div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} gallery overview" loading="lazy" />` : diagram({...item, visual:index % 2 ? "three" : "lottie"})}</div>
+      <button type="button" class="rm-repo-open" data-remotion-open="${esc(item.id)}" aria-label="Open ${esc(item.title)} library"><div class="rm-repo-visual">${item.previewUrl ? `<img src="${esc(item.previewUrl)}" alt="${esc(item.title)} source gallery overview" loading="lazy" /><span class="rm-repo-media-label">Source gallery preview</span>` : repositoryDemo(item, index)}</div></button>
       <div class="rm-repo-copy"><span class="rm-repo-index">${String(index + 1).padStart(2, "0")}</span><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p>
+        ${item.stars || item.popularitySignal ? `<div class="rm-repo-signal"><strong>${item.stars ? `★ ${fmtStars(item.stars)}` : "CURATED"}</strong><span>${esc(item.popularitySignal || `Last push ${item.lastPush}`)}</span></div>` : ""}
         <div class="rm-repo-count"><strong>${esc(item.count)}</strong><span>${esc(item.countLabel)}</span></div>
-        <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(example)}</span>`).join("")}</div>
-        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><div class="rm-repo-actions"><button type="button" data-copy="${esc(item.installCommand)}">Copy setup</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
+        <div class="rm-example-list">${item.examples.map((example) => `<span>${esc(typeof example === "string" ? example : example.title)}</span>`).join("")}</div>
+        <p class="rm-license-signal">${esc(item.licenseSignal)}</p><div class="rm-repo-actions"><button type="button" data-remotion-open="${esc(item.id)}">View library</button><button type="button" data-copy="${esc(item.reusePrompt)}">Copy prompt</button><a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Repository ↗</a></div></div>
     </article>`).join("");
   }
 
@@ -264,7 +316,7 @@
       card.classList.remove("is-pinned");
       const button = $("[data-motion-toggle]", card);
       if (button) {
-        button.textContent = "▶";
+        button.innerHTML = "<span>▶</span> Play motion preview";
         button.setAttribute("aria-pressed", "false");
       }
     }
@@ -278,20 +330,39 @@
     }
     $$(".rm-card.is-pinned").forEach((candidate) => stopCard(candidate, true));
     card.classList.add("is-pinned");
-    button.textContent = "Ⅱ";
+    button.innerHTML = "<span>Ⅱ</span> Pause motion preview";
     button.setAttribute("aria-pressed", "true");
     playCard(card, true);
+  }
+
+  // Interior gallery for a library's "full library" view. Examples may be plain
+  // names (string) now, or objects with preview/video once media is captured.
+  function repoItemsGallery(examples) {
+    if (!examples || !examples.length) return "";
+    const cells = examples.map((raw) => {
+      const item = typeof raw === "string" ? { title: raw } : raw;
+      const media = item.video
+        ? `<video muted loop playsinline preload="metadata" poster="${esc(item.preview || "")}" src="${esc(item.video)}" aria-hidden="true"></video>`
+        : item.preview
+          ? `<img src="${esc(item.preview)}" alt="Preview of ${esc(item.title)}" loading="lazy" />`
+          : `<span class="dialog-item-placeholder" aria-hidden="true">${esc((item.title || "").slice(0, 2).toUpperCase())}</span>`;
+      return `<figure class="dialog-item${item.preview || item.video ? " has-media" : ""}">${media}<figcaption>${esc(item.title)}</figcaption></figure>`;
+    }).join("");
+    return `<div class="dialog-items"><p class="dialog-items-title">Inside this library · ${examples.length}</p><div class="dialog-item-grid">${cells}</div></div>`;
   }
 
   function openDetails(id) {
     const item = data.items.find((candidate) => candidate.id === id);
     if (!item) return;
     const command = item.importHint || item.installCommand || item.sourceUrl;
+    const isRepo = item.collection === "community";
     $("#remotion-dialog-content").innerHTML = `${media(item, true)}
       <div class="dialog-body rm-dialog-body">
         <p class="section-kicker">${esc(item.collectionTitle)} · ${esc(item.kind)}</p>
         <h2>${esc(item.title)}</h2>
         <p>${esc(item.description)}</p>
+        ${isRepo ? repoItemsGallery(item.examples) : ""}
+        ${isRepo && !(item.examples || []).some((e) => typeof e === "object" && (e.preview || e.video)) ? `<p class="dialog-note">Component previews are being captured — open the repository for the full set.</p>` : ""}
         <div class="dialog-facts"><div><span>Package</span><strong>${esc(item.package || "Repository")}</strong></div><div><span>Symbol</span><strong>${esc(item.symbol)}</strong></div><div><span>License signal</span><strong>${esc(item.licenseSignal)}</strong></div></div>
         ${item.installCommand ? `<div class="command-box"><code>${esc(item.installCommand)}</code><button type="button" data-copy="${esc(item.installCommand)}">Copy install</button></div>` : ""}
         ${item.importHint ? `<div class="command-box rm-import-box"><code>${esc(item.importHint)}</code><button type="button" data-copy="${esc(item.importHint)}">Copy import</button></div>` : ""}

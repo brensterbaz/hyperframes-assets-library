@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Fifty original, brand-safe B-roll motion studies and reusable HyperFrames production prompts." />
+    <meta name="theme-color" content="#10100f" />
+    <title>Brand B-Roll System · Asset Atlas</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310100f'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='18' fill='%23ff6239' font-family='monospace'%3EBR%3C/text%3E%3C/svg%3E" />
+    <link rel="alternate" type="application/json" href="broll-catalog.json" title="Brand B-roll structured catalog" />
+    <link rel="alternate" type="text/markdown" href="broll-catalog.md" title="Brand B-roll Obsidian document" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="broll.css" />
+  </head>
+  <body class="broll-page">
+    <a class="skip-link" href="#broll-catalog">Skip to B-roll library</a>
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Brand B-roll System home"><span class="wordmark-mark">BR</span><span>Asset Atlas</span></a>
+      <nav class="framework-tabs" aria-label="Framework catalogs">
+        <a href="/"><span>01</span> HyperFrames</a>
+        <a href="/remotion"><span>02</span> Remotion</a>
+        <a href="/three"><span>03</span> Three.js</a>
+        <a href="/broll" aria-current="page"><span>04</span> B-roll</a>
+      </nav>
+      <nav class="section-nav" aria-label="B-roll document sections"><a href="#system">System</a><a href="#broll-catalog">Shots</a><a href="#sequence">Sequence</a><a href="#sources">Sources</a></nav>
+      <span class="edition">50 studies · 05 Aug 2026</span>
+    </header>
+
+    <main id="top">
+      <section class="br-hero" aria-labelledby="br-title">
+        <div class="br-hero-lines" aria-hidden="true"></div>
+        <div class="br-hero-copy">
+          <p class="section-kicker">A modular footage language for brands</p>
+          <h1 id="br-title"><span>B‑roll</span><em>with a job.</em></h1>
+          <p class="br-lede">Fifty short motion studies built to hook, prove, bridge and close. Recolour the whole system, inspect every loop, then assemble a shot list for a post.</p>
+          <div class="br-actions"><a class="br-button primary" href="#broll-catalog">Explore all 50 ↓</a><a class="br-button" href="broll-catalog.md">Open for Obsidian ↗</a></div>
+        </div>
+        <div class="br-hero-reel" aria-hidden="true">
+          <div class="br-film-frame f1"><i></i><i></i><i></i></div>
+          <div class="br-film-frame f2"><i></i><i></i><i></i></div>
+          <div class="br-film-frame f3"><i></i><i></i><i></i></div>
+          <span class="br-frame-count">50<br><small>mixable shots</small></span>
+        </div>
+        <div class="br-stat-strip">
+          <article><strong>50</strong><span>original studies</span></article>
+          <article><strong>5</strong><span>shot families</span></article>
+          <article><strong>4–7s</strong><span>loop-ready length</span></article>
+          <article><strong>4×</strong><span>social crops</span></article>
+        </div>
+      </section>
+
+      <section id="system" class="br-system" aria-labelledby="system-title">
+        <div class="br-section-heading"><div><p class="section-kicker">One visual language · many posts</p><h2 id="system-title">A shot system, not a stock folder.</h2></div><p>B-roll earns its place when it does an editing job. Start with a hook, add a detail or proof shot, bridge into the next idea, then finish on a calm close. Every master protects the centre so one shot can travel across formats.</p></div>
+        <div id="br-family-guide" class="br-family-guide"></div>
+        <div class="br-ratio-board" aria-label="Crop safe-area guide">
+          <div class="br-ratio-stage"><span class="ratio-wide">16:9</span><span class="ratio-square">1:1</span><span class="ratio-portrait">4:5</span><span class="ratio-vertical">9:16</span><i>Primary action zone</i></div>
+          <div><p class="section-kicker">Crop once, publish everywhere</p><h3>Keep the action in the middle 40%.</h3><p>The previews show a safe-zone guide on demand. Treat the outer frame as atmosphere; keep the product, gesture or transformation near the centre and keep text out of the footage entirely.</p></div>
+        </div>
+      </section>
+
+      <section id="broll-catalog" class="br-library" aria-labelledby="library-title">
+        <div class="br-section-heading"><div><p class="section-kicker">The motion library</p><h2 id="library-title">Fifty shots ready to cast.</h2></div><p>Hover or focus a card to run its loop. Pin motion, add it to your sequence, or copy either a generative-video brief or a seek-safe HyperFrames recipe.</p></div>
+
+        <aside class="br-brand-lab" aria-labelledby="brand-lab-title">
+          <div><p class="section-kicker">Live brand lab</p><h3 id="brand-lab-title">Try your colours on every shot.</h3></div>
+          <label>Primary <input id="br-primary" type="color" value="#ff6239" /></label>
+          <label>Secondary <input id="br-secondary" type="color" value="#7b8cff" /></label>
+          <div class="br-stage-toggle" aria-label="Preview stage"><button type="button" data-stage="dark" aria-pressed="true">Dark</button><button type="button" data-stage="light" aria-pressed="false">Light</button></div>
+          <button id="br-safe-toggle" class="br-small-button" type="button" aria-pressed="false">Show safe zones</button>
+        </aside>
+
+        <div class="br-controls">
+          <label class="br-search"><span>Search</span><input id="br-search" type="search" placeholder="product, proof, texture…" autocomplete="off" /><kbd>/</kbd></label>
+          <div id="br-family-filters" class="br-filter-row" aria-label="Filter shots by family"></div>
+          <button id="br-reset" class="br-small-button" type="button">Reset</button>
+        </div>
+        <p id="br-results" class="br-results" aria-live="polite">50 of 50 shots</p>
+        <div id="br-grid" class="br-grid"></div>
+      </section>
+
+      <section id="sequence" class="br-sequence-section" aria-labelledby="sequence-title">
+        <div class="br-section-heading"><div><p class="section-kicker">Sequence mixer</p><h2 id="sequence-title">Cut a post before you shoot it.</h2></div><p>Select up to six cards. The mixer totals the running time, checks the edit roles and creates one production prompt you can paste into a HyperFrames workflow.</p></div>
+        <div class="br-sequence-workbench">
+          <div id="br-sequence-empty" class="br-empty-sequence"><strong>＋</strong><span>Add shots from the library above</span></div>
+          <div id="br-sequence" class="br-sequence" aria-live="polite"></div>
+          <aside class="br-sequence-summary"><span>Estimated runtime</span><strong id="br-runtime">0s</strong><p id="br-role-note">Begin with a hook, then add proof or detail and finish with a close.</p><button id="br-copy-sequence" class="br-button primary" type="button" disabled>Copy sequence prompt</button><button id="br-clear-sequence" class="br-button" type="button" disabled>Clear sequence</button></aside>
+        </div>
+      </section>
+
+      <section id="sources" class="br-sources" aria-labelledby="sources-title">
+        <div class="br-section-heading"><div><p class="section-kicker">Research & rights</p><h2 id="sources-title">Original motion first. Stock as reference.</h2></div><p>Free stock is useful inside an edit, but “free” does not erase restrictions around raw redistribution, identifiable people, logos, artwork or private property. This catalog therefore ships original procedural previews and recipes—not copied footage.</p></div>
+        <div id="br-source-grid" class="br-source-grid"></div>
+        <aside class="br-machine"><div><p class="section-kicker">Hermes · Obsidian · Mission Control</p><h3>Every shot has a stable ID.</h3><p>Names, roles, durations, crops, prompts, risk notes and research sources are emitted by the same build as this page.</p></div><div class="br-machine-links"><a href="broll-catalog.json"><span>Structured data</span><strong>broll-catalog.json ↗</strong></a><a href="broll-catalog.md"><span>Obsidian import</span><strong>broll-catalog.md ↗</strong></a><a href="llms.txt"><span>Agent routing</span><strong>llms.txt ↗</strong></a><a href="broll-health.json"><span>Build health</span><strong>broll-health.json ↗</strong></a></div></aside>
+      </section>
+    </main>
+    <footer><p>Brand B-Roll System · original procedural previews · researched 05 Aug 2026</p><a href="#top">Back to top ↑</a></footer>
+    <div id="br-toast" class="br-toast" role="status" aria-live="polite">Copied</div>
+    <script src="broll-data.js"></script>
+    <script src="broll.js"></script>
+  </body>
+</html>

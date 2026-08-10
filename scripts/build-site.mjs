@@ -9,6 +9,19 @@ import {
   remotionLlmsSection,
   remotionMarkdown,
 } from "./remotion-catalog.mjs";
+import {
+  buildThreeBrowserData,
+  buildThreeIngestionCatalog,
+  loadThreeResearch,
+  threeLlmsSection,
+  threeMarkdown,
+} from "./three-catalog.mjs";
+import {
+  brollLlmsSection,
+  brollMarkdown,
+  buildBrollBrowserData,
+  buildBrollIngestionCatalog,
+} from "./broll-catalog.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -176,11 +189,15 @@ function buildIngestionCatalog(data) {
       sourceUrl: source.url,
       installCommand: source.reuseCommand,
       reusePrompt: source.reusePrompt,
+      licenseSignal: source.license,
+      stars: source.stars || null,
+      lastPush: source.lastPush || null,
+      popularitySignal: source.popularitySignal || null,
     })),
   ];
 
   const licenses = new Map(collections.map((collection) => [collection.id, collection.license]));
-  const standaloneItems = items.map((item) => ({ ...item, licenseSignal: licenses.get(item.collection) || "Verify source" }));
+  const standaloneItems = items.map((item) => ({ ...item, licenseSignal: item.licenseSignal || licenses.get(item.collection) || "Verify source" }));
   const motionCount = standaloneItems.filter((item) => item.motionUrl).length;
   return {
     schemaVersion: "1.0.0",
@@ -260,8 +277,12 @@ function markdownFor(catalog) {
       lines.push(`### ${item.title}`, "", item.description || "No description supplied.", "");
       lines.push(`- ID: \`${item.id}\``);
       lines.push(`- Kind: \`${item.kind}\``);
+      if (item.licenseSignal) lines.push(`- License signal: ${item.licenseSignal}`);
       if (item.category) lines.push(`- Category: ${item.category}`);
       if (item.tags?.length) lines.push(`- Tags: ${item.tags.map((tag) => `\`${tag}\``).join(", ")}`);
+      if (item.stars) lines.push(`- GitHub stars at research date: ${item.stars}`);
+      if (item.lastPush) lines.push(`- Last push observed: ${item.lastPush}`);
+      if (item.popularitySignal) lines.push(`- Adoption signal: ${item.popularitySignal}`);
       if (item.installCommand) lines.push(`- Install: \`${item.installCommand}\``);
       if (item.resolveCommand) lines.push(`- Resolve: \`${item.resolveCommand}\``);
       if (item.durationSeconds != null) lines.push(`- Duration: ${item.durationSeconds}s`);
@@ -320,6 +341,10 @@ const ecosystemData = {
 };
 const remotionBrowser = buildRemotionBrowserData(loadRemotionResearch(root));
 const remotionCatalog = buildRemotionIngestionCatalog(remotionBrowser);
+const threeBrowser = buildThreeBrowserData(loadThreeResearch(root));
+const threeCatalog = buildThreeIngestionCatalog(threeBrowser);
+const brollBrowser = buildBrollBrowserData();
+const brollCatalog = buildBrollIngestionCatalog(brollBrowser);
 validateMedia(catalog);
 validateMedia(remotionCatalog);
 
@@ -346,6 +371,24 @@ const frameworkIndex = {
       health: "/remotion-health.json",
       stats: remotionCatalog.stats,
     },
+    {
+      id: "three",
+      title: threeCatalog.title,
+      interactive: "/three",
+      catalog: "/three-catalog.json",
+      markdown: "/three-catalog.md",
+      health: "/three-health.json",
+      stats: threeCatalog.stats,
+    },
+    {
+      id: "broll",
+      title: brollCatalog.title,
+      interactive: "/broll",
+      catalog: "/broll-catalog.json",
+      markdown: "/broll-catalog.md",
+      health: "/broll-health.json",
+      stats: brollCatalog.stats,
+    },
   ],
 };
 
@@ -364,8 +407,28 @@ const generated = {
     remotionVersion: remotionCatalog.remotionVersion,
     stats: remotionCatalog.stats,
   }, null, 2)}\n`,
+  "three-data.js": `window.THREE_ATLAS = ${JSON.stringify(threeBrowser, null, 2)};\n`,
+  "three-catalog.json": `${JSON.stringify(threeCatalog, null, 2)}\n`,
+  "three-catalog.md": threeMarkdown(threeCatalog),
+  "three-health.json": `${JSON.stringify({
+    ok: true,
+    schemaVersion: threeCatalog.schemaVersion,
+    generatedAt: threeCatalog.generatedAt,
+    officialCommit: threeCatalog.officialCommit,
+    threeVersion: threeCatalog.threeVersion,
+    stats: threeCatalog.stats,
+  }, null, 2)}\n`,
+  "broll-data.js": `window.BROLL_CATALOG = ${JSON.stringify(brollBrowser, null, 2)};\n`,
+  "broll-catalog.json": `${JSON.stringify(brollCatalog, null, 2)}\n`,
+  "broll-catalog.md": brollMarkdown(brollCatalog),
+  "broll-health.json": `${JSON.stringify({
+    ok: true,
+    schemaVersion: brollCatalog.schemaVersion,
+    generatedAt: brollCatalog.generatedAt,
+    stats: brollCatalog.stats,
+  }, null, 2)}\n`,
   "atlas.json": `${JSON.stringify(frameworkIndex, null, 2)}\n`,
-  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}`,
+  "llms.txt": `${llmsFor(catalog)}\n${remotionLlmsSection(remotionCatalog)}\n${threeLlmsSection(threeCatalog)}\n${brollLlmsSection(brollCatalog)}`,
   "health.json": `${JSON.stringify({
     ok: true,
     schemaVersion: catalog.schemaVersion,
@@ -376,7 +439,7 @@ const generated = {
   "manifest.webmanifest": `${JSON.stringify({
     name: "Video Asset Atlas",
     short_name: "Asset Atlas",
-    description: "Visual and machine-readable component catalogs for HyperFrames and Remotion.",
+    description: "Visual and machine-readable catalogs for HyperFrames, Remotion, Three.js and brand B-roll.",
     start_url: "/",
     display: "standalone",
     background_color: "#eeeae0",
@@ -395,18 +458,28 @@ fs.mkdirSync(dist, { recursive: true });
 for (const file of [
   "index.html", "styles.css", "app.js", "data.js", "preview.png",
   "remotion.html", "remotion.css", "remotion.js",
+  "three.html", "three.css", "three-atlas.js",
+  "broll.html", "broll.css", "broll.js",
   ...Object.keys(generated),
 ]) {
   fs.copyFileSync(path.join(root, file), path.join(dist, file));
 }
 fs.cpSync(path.join(root, "assets"), path.join(dist, "assets"), { recursive: true });
+const threeVendor = path.join(dist, "vendor", "three");
+fs.mkdirSync(path.join(threeVendor, "addons", "controls"), { recursive: true });
+fs.copyFileSync(path.join(root, "node_modules", "three", "build", "three.module.min.js"), path.join(threeVendor, "three.module.min.js"));
+fs.copyFileSync(path.join(root, "node_modules", "three", "build", "three.core.min.js"), path.join(threeVendor, "three.core.min.js"));
+fs.copyFileSync(path.join(root, "node_modules", "three", "examples", "jsm", "controls", "OrbitControls.js"), path.join(threeVendor, "addons", "controls", "OrbitControls.js"));
 
 console.log(JSON.stringify({
   output: dist,
-  frameworks: 2,
+  frameworks: 4,
   hyperframesItems: catalog.stats.items,
   hyperframesMotionPreviews: catalog.stats.motionPreviews,
   remotionItems: remotionCatalog.stats.items,
   remotionOfficialComponents: remotionCatalog.stats.officialComponents,
+  threeItems: threeCatalog.stats.items,
+  threeSpecimens: threeCatalog.stats.specimens,
+  brollItems: brollCatalog.stats.items,
   copiedMediaFiles: fs.readdirSync(path.join(dist, "assets"), { recursive: true }).length,
 }, null, 2));

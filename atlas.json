@@ -11,7 +11,7 @@
       "markdown": "/catalog.md",
       "health": "/health.json",
       "stats": {
-        "items": 403,
+        "items": 411,
         "motionPreviews": 253,
         "officialBlocks": 113,
         "officialComponents": 25,
@@ -22,7 +22,7 @@
         "promptRecipes": 57,
         "effectIds": 90,
         "productionProjects": 28,
-        "ecosystemSources": 12
+        "ecosystemSources": 20
       }
     },
     {
@@ -33,17 +33,48 @@
       "markdown": "/remotion-catalog.md",
       "health": "/remotion-health.json",
       "stats": {
-        "items": 190,
-        "officialComponents": 125,
+        "items": 201,
+        "officialComponents": 126,
         "coreAndMedia": 26,
-        "effects": 62,
+        "effects": 63,
         "transitions": 19,
         "shapesAndAnnotations": 18,
         "templates": 22,
         "soundEffects": 32,
-        "communityLibraries": 11,
-        "cachedOfficialPreviews": 97,
-        "motionClips": 11
+        "communityLibraries": 21,
+        "cachedOfficialPreviews": 107,
+        "motionClips": 74
+      }
+    },
+    {
+      "id": "three",
+      "title": "Three.js Interactive Asset Atlas",
+      "interactive": "/three",
+      "catalog": "/three-catalog.json",
+      "markdown": "/three-catalog.md",
+      "health": "/three-health.json",
+      "stats": {
+        "items": 149,
+        "specimens": 56,
+        "codeLibraries": 52,
+        "assetLibraries": 41
+      }
+    },
+    {
+      "id": "broll",
+      "title": "Brand B-Roll System",
+      "interactive": "/broll",
+      "catalog": "/broll-catalog.json",
+      "markdown": "/broll-catalog.md",
+      "health": "/broll-health.json",
+      "stats": {
+        "items": 50,
+        "families": 5,
+        "loopReady": 50,
+        "cropSafeRatios": 4,
+        "generationPrompts": 50,
+        "hyperframesPrompts": 50,
+        "researchSources": 7
       }
     }
   ]

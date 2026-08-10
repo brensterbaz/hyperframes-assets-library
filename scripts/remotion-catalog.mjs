@@ -8,7 +8,9 @@ const titleOverrides = {
   "ui-switch": "UI Switch",
   "windows-xp-error": "Windows XP Error",
   "omg-hell-nah": "OMG Hell Nah",
-  "nelly-ahh": "Nelly Ahh"
+  "nelly-ahh": "Nelly Ahh",
+  "uv-translate": "UV Translate",
+  "xy-translate": "XY Translate"
 };
 
 const camelOverrides = {
@@ -41,12 +43,24 @@ function remotionSfxUrl(name) {
   return `https://remotion.media/${fileName}.wav`;
 }
 
+// Real Remotion docs slugs for component/integration pages whose slug is not a
+// plain kebab of the symbol (verified against remotion.dev).
+const componentDocsOverrides = {
+  "canvas-image": "canvasimage",
+  "offthread-video": "offthreadvideo",
+  "animated-image": "animatedimage",
+  "rive-canvas": "rive",
+  "trail": "motion-blur/trail",
+  "camera-motion-blur": "motion-blur/camera-motion-blur",
+  "light-leak": "light-leaks/light-leak",
+};
+
 function docsUrl(collection, name) {
   const routes = {
-    core: `https://www.remotion.dev/docs/${name}`,
+    core: `https://www.remotion.dev/docs/${componentDocsOverrides[name] || name}`,
     media: `https://www.remotion.dev/docs/media/${name}`,
-    integrations: `https://www.remotion.dev/docs/${name}`,
-    effects: `https://www.remotion.dev/docs/effects/${name === "translate" ? "xy-translate" : name}`,
+    integrations: `https://www.remotion.dev/docs/${componentDocsOverrides[name] || name}`,
+    effects: `https://www.remotion.dev/docs/effects/${name}`,
     transitions: `https://www.remotion.dev/docs/transitions/presentations/${name}`,
     shapes: `https://www.remotion.dev/docs/shapes/${name}`,
     annotations: `https://www.remotion.dev/docs/rough-notation/${name}`,
@@ -126,15 +140,18 @@ function normalizeNameItem(source, collection, name) {
 
   if (collection.id === "effects") {
     const symbol = camelCase(name);
+    // uvTranslate and xyTranslate both ship from the `translate` module in 4.0.504.
+    const effectModule = (name === "uv-translate" || name === "xy-translate") ? "translate" : name;
     return {
       ...common,
       title,
       symbol: `${symbol}()`,
       kind: "canvas-effect",
       description: `${title} canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.`,
-      importHint: `import {${symbol}} from "@remotion/effects/${name}";`,
+      importHint: `import {${symbol}} from "@remotion/effects/${effectModule}";`,
       previewUrl: `assets/remotion/effects/${name}.jpg`,
-      motionUrl: null,
+      motionUrl: `assets/remotion/effects-motion/${name}.mp4`,
+      videoDuration: 2,
       visual: `effect-${name}`,
     };
   }
@@ -251,6 +268,9 @@ function normalizeRepository(repo) {
     deprecated: false,
     count: repo.count,
     countLabel: repo.countLabel,
+    stars: repo.stars || null,
+    lastPush: repo.lastPush || null,
+    popularitySignal: repo.popularitySignal || null,
     examples: repo.examples || [],
     reusePrompt: `Use ${repo.name} to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (${(repo.examples || []).slice(0, 3).join(", ") || "select one from the repository"}), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.`,
   };
@@ -372,6 +392,9 @@ export function remotionMarkdown(catalog) {
       lines.push(`- ID: \`${item.id}\``);
       lines.push(`- Kind: \`${item.kind}\``);
       if (item.package) lines.push(`- Package: \`${item.package}\``);
+      if (item.stars) lines.push(`- GitHub stars at research date: ${item.stars}`);
+      if (item.lastPush) lines.push(`- Last push observed: ${item.lastPush}`);
+      if (item.popularitySignal) lines.push(`- Adoption signal: ${item.popularitySignal}`);
       if (item.importHint) lines.push(`- Import: \`${item.importHint}\``);
       if (item.installCommand) lines.push(`- Install: \`${item.installCommand}\``);
       lines.push(`- License signal: ${item.licenseSignal}`);

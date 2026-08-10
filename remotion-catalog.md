@@ -131,7 +131,7 @@ Renders an image into a canvas and accepts the official canvas effect pipeline.
 - Import: `import {CanvasImage} from "remotion";`
 - Install: `npm install remotion`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/canvas-image)
+- Documentation: [official docs](https://www.remotion.dev/docs/canvasimage)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core)
 
 ### <Loop>
@@ -157,7 +157,7 @@ Decodes video outside the browser tab for frame-accurate rendering.
 - Import: `import {OffthreadVideo} from "remotion";`
 - Install: `npm install remotion`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/offthread-video)
+- Documentation: [official docs](https://www.remotion.dev/docs/offthreadvideo)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core)
 
 ### <AnimatedImage>
@@ -170,7 +170,7 @@ Displays animated GIF, AVIF or WebP media synchronized to the composition timeli
 - Import: `import {AnimatedImage} from "remotion";`
 - Install: `npm install remotion`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/animated-image)
+- Documentation: [official docs](https://www.remotion.dev/docs/animatedimage)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/core)
 
 ### <Sequence>
@@ -308,7 +308,7 @@ Renders Rive state-machine animation synchronized with the current frame.
 - Import: `import {RemotionRiveCanvas} from "@remotion/rive";`
 - Install: `npm install @remotion/rive`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/rive-canvas)
+- Documentation: [official docs](https://www.remotion.dev/docs/rive)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### <ThreeCanvas>
@@ -334,7 +334,7 @@ Samples adjacent frames to simulate camera motion blur.
 - Import: `import {CameraMotionBlur} from "@remotion/motion-blur";`
 - Install: `npm install @remotion/motion-blur`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/camera-motion-blur)
+- Documentation: [official docs](https://www.remotion.dev/docs/motion-blur/camera-motion-blur)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### <Trail>
@@ -347,7 +347,7 @@ Creates repeated temporal copies behind animated content.
 - Import: `import {Trail} from "@remotion/motion-blur";`
 - Install: `npm install @remotion/motion-blur`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/trail)
+- Documentation: [official docs](https://www.remotion.dev/docs/motion-blur/trail)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### <LightLeak>
@@ -360,7 +360,7 @@ Adds a photographic light-leak overlay; the package is deprecated in favor of th
 - Import: `import {LightLeak} from "@remotion/light-leaks";`
 - Install: `npm install @remotion/light-leaks`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Documentation: [official docs](https://www.remotion.dev/docs/light-leak)
+- Documentation: [official docs](https://www.remotion.dev/docs/light-leaks/light-leak)
 - Source: [GitHub](https://github.com/remotion-dev/remotion)
 
 ### createRoundedTextBox()
@@ -378,7 +378,7 @@ Computes a smoothly rounded multi-line box path behind text.
 
 ## Canvas effects
 
-62 records
+63 records
 
 ### Barrel Distortion
 
@@ -391,6 +391,7 @@ Barrel Distortion canvas effect for CanvasImage, HtmlInCanvas and other effect-c
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/barrel-distortion.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/barrel-distortion.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/barrel-distortion)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -405,6 +406,7 @@ Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible med
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/blur.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/blur.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/blur)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -419,6 +421,7 @@ Burlap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible m
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/burlap.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/burlap.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/burlap)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -433,6 +436,7 @@ Flannel canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible 
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/flannel.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/flannel.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/flannel)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -447,6 +451,7 @@ Checkerboard canvas effect for CanvasImage, HtmlInCanvas and other effect-compat
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/checkerboard.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/checkerboard.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/checkerboard)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -461,6 +466,7 @@ Chromatic Aberration canvas effect for CanvasImage, HtmlInCanvas and other effec
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/chromatic-aberration.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/chromatic-aberration.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/chromatic-aberration)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -475,6 +481,7 @@ Color Key canvas effect for CanvasImage, HtmlInCanvas and other effect-compatibl
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/color-key.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/color-key.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/color-key)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -489,6 +496,7 @@ Brightness canvas effect for CanvasImage, HtmlInCanvas and other effect-compatib
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/brightness.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/brightness.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/brightness)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -503,6 +511,7 @@ Contrast canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/contrast.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/contrast.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/contrast)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -517,6 +526,7 @@ Contour Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compa
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/contour-lines.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/contour-lines.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/contour-lines)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -531,6 +541,7 @@ Drop Shadow canvas effect for CanvasImage, HtmlInCanvas and other effect-compati
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/drop-shadow.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/drop-shadow.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/drop-shadow)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -545,6 +556,7 @@ Duotone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible 
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/duotone.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/duotone.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/duotone)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -559,6 +571,7 @@ Emboss canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible m
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/emboss.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/emboss.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/emboss)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -573,6 +586,7 @@ Evolve canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible m
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/evolve.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/evolve.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/evolve)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -587,6 +601,7 @@ Fisheye canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible 
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/fisheye.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/fisheye.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/fisheye)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -601,6 +616,7 @@ Corner Pin canvas effect for CanvasImage, HtmlInCanvas and other effect-compatib
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/corner-pin.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/corner-pin.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/corner-pin)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -615,6 +631,7 @@ Glow canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible med
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/glow.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/glow.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/glow)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -629,6 +646,7 @@ Gridlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatibl
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/gridlines.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/gridlines.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/gridlines)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -643,6 +661,7 @@ Halftone canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/halftone.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/halftone.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/halftone)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -657,6 +676,7 @@ Halftone Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other e
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/halftone-linear-gradient.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/halftone-linear-gradient.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/halftone-linear-gradient)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -671,6 +691,7 @@ Pixel Dissolve canvas effect for CanvasImage, HtmlInCanvas and other effect-comp
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/pixel-dissolve.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/pixel-dissolve.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/pixel-dissolve)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -685,6 +706,7 @@ Pixelate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/pixelate.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/pixelate.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/pixelate)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -699,6 +721,7 @@ Grayscale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatibl
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/grayscale.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/grayscale.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/grayscale)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -713,6 +736,7 @@ Hue canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible medi
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/hue.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/hue.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/hue)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -727,6 +751,7 @@ Invert canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible m
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/invert.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/invert.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/invert)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -741,6 +766,7 @@ Lines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/lines.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/lines.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/lines)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -755,6 +781,7 @@ Linear Gradient canvas effect for CanvasImage, HtmlInCanvas and other effect-com
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/linear-gradient.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/linear-gradient.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/linear-gradient)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -769,6 +796,7 @@ Linear Gradient Tint canvas effect for CanvasImage, HtmlInCanvas and other effec
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/linear-gradient-tint.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/linear-gradient-tint.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/linear-gradient-tint)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -783,6 +811,7 @@ Liquid Contours canvas effect for CanvasImage, HtmlInCanvas and other effect-com
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/liquid-contours.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/liquid-contours.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/liquid-contours)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -797,6 +826,7 @@ Linear Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other ef
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/linear-progressive-blur.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/linear-progressive-blur.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/linear-progressive-blur)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -811,6 +841,7 @@ Linear Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and othe
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/linear-progressive-pixelate.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/linear-progressive-pixelate.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/linear-progressive-pixelate)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -825,6 +856,7 @@ Light Leak canvas effect for CanvasImage, HtmlInCanvas and other effect-compatib
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/light-leak.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/light-leak.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/light-leak)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -839,6 +871,7 @@ Light Trail canvas effect for CanvasImage, HtmlInCanvas and other effect-compati
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/light-trail.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/light-trail.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/light-trail)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -853,6 +886,7 @@ Dot Grid canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/dot-grid.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/dot-grid.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/dot-grid)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -867,6 +901,7 @@ Mirror canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible m
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/mirror.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/mirror.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/mirror)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -881,6 +916,7 @@ Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/noise.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/noise.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/noise)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -895,6 +931,7 @@ Noise Displacement canvas effect for CanvasImage, HtmlInCanvas and other effect-
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/noise-displacement.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/noise-displacement.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/noise-displacement)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -909,6 +946,7 @@ Paper canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/paper.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/paper.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/paper)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -923,6 +961,7 @@ Roughen Edges canvas effect for CanvasImage, HtmlInCanvas and other effect-compa
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/roughen-edges.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/roughen-edges.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/roughen-edges)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -937,6 +976,7 @@ Pattern canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible 
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/pattern.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/pattern.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/pattern)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -951,6 +991,7 @@ Radial Progressive Blur canvas effect for CanvasImage, HtmlInCanvas and other ef
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/radial-progressive-blur.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/radial-progressive-blur.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/radial-progressive-blur)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -965,6 +1006,7 @@ Radial Progressive Pixelate canvas effect for CanvasImage, HtmlInCanvas and othe
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/radial-progressive-pixelate.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/radial-progressive-pixelate.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/radial-progressive-pixelate)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -979,6 +1021,7 @@ Rings canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/rings.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/rings.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/rings)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -993,6 +1036,7 @@ Saturation canvas effect for CanvasImage, HtmlInCanvas and other effect-compatib
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/saturation.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/saturation.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/saturation)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1007,6 +1051,7 @@ Scanlines canvas effect for CanvasImage, HtmlInCanvas and other effect-compatibl
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/scanlines.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/scanlines.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/scanlines)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1021,6 +1066,7 @@ Scale canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/scale.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/scale.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/scale)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1035,6 +1081,7 @@ Shine canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/shine.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/shine.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/shine)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1049,6 +1096,7 @@ Shrinkwrap canvas effect for CanvasImage, HtmlInCanvas and other effect-compatib
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/shrinkwrap.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/shrinkwrap.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/shrinkwrap)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1063,6 +1111,7 @@ Skew canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible med
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/skew.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/skew.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/skew)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1077,6 +1126,7 @@ Speckle canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible 
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/speckle.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/speckle.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/speckle)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1091,6 +1141,7 @@ Starburst canvas effect for CanvasImage, HtmlInCanvas and other effect-compatibl
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/starburst.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/starburst.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/starburst)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1105,6 +1156,7 @@ Thermal Vision canvas effect for CanvasImage, HtmlInCanvas and other effect-comp
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/thermal-vision.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/thermal-vision.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/thermal-vision)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1119,20 +1171,37 @@ Tint canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible med
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/tint.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/tint.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/tint)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
-### Translate
+### UV Translate
 
-Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.
+UV Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.
 
-- ID: `remotion:effects:translate`
+- ID: `remotion:effects:uv-translate`
 - Kind: `canvas-effect`
 - Package: `@remotion/effects`
-- Import: `import {translate} from "@remotion/effects/translate";`
+- Import: `import {uvTranslate} from "@remotion/effects/translate";`
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
-- Preview: [open still](/assets/remotion/effects/translate.jpg)
+- Preview: [open still](/assets/remotion/effects/uv-translate.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/uv-translate.mp4)
+- Documentation: [official docs](https://www.remotion.dev/docs/effects/uv-translate)
+- Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
+
+### XY Translate
+
+XY Translate canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible media.
+
+- ID: `remotion:effects:xy-translate`
+- Kind: `canvas-effect`
+- Package: `@remotion/effects`
+- Import: `import {xyTranslate} from "@remotion/effects/translate";`
+- Install: `npm install @remotion/effects`
+- License signal: Remotion License — free and company-license conditions vary; check current terms
+- Preview: [open still](/assets/remotion/effects/xy-translate.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/xy-translate.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/xy-translate)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1147,6 +1216,7 @@ TV Signal Off canvas effect for CanvasImage, HtmlInCanvas and other effect-compa
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/tv-signal-off.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/tv-signal-off.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/tv-signal-off)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1161,6 +1231,7 @@ Venetian Blinds canvas effect for CanvasImage, HtmlInCanvas and other effect-com
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/venetian-blinds.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/venetian-blinds.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/venetian-blinds)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1175,6 +1246,7 @@ Vignette canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/vignette.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/vignette.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/vignette)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1189,6 +1261,7 @@ Wave canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible med
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/wave.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/wave.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/wave)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1203,6 +1276,7 @@ Waves canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible me
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/waves.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/waves.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/waves)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1217,6 +1291,7 @@ White Noise canvas effect for CanvasImage, HtmlInCanvas and other effect-compati
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/white-noise.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/white-noise.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/white-noise)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1231,6 +1306,7 @@ Zoom Blur canvas effect for CanvasImage, HtmlInCanvas and other effect-compatibl
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/zoom-blur.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/zoom-blur.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/zoom-blur)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -1245,6 +1321,7 @@ Zigzag canvas effect for CanvasImage, HtmlInCanvas and other effect-compatible m
 - Install: `npm install @remotion/effects`
 - License signal: Remotion License — free and company-license conditions vary; check current terms
 - Preview: [open still](/assets/remotion/effects/zigzag.jpg)
+- Motion: [play clip](/assets/remotion/effects-motion/zigzag.mp4)
 - Documentation: [official docs](https://www.remotion.dev/docs/effects/zigzag)
 - Source: [GitHub](https://github.com/remotion-dev/remotion/tree/1201aa5524b30a42d82aebcbf92a682b0522144a/packages/effects)
 
@@ -2486,7 +2563,7 @@ Generate word-by-word captions using Whisper.cpp.
 
 ## Community libraries
 
-11 records
+21 records
 
 ### Remocn
 
@@ -2586,6 +2663,7 @@ Reusable intros, text effects, transitions and complete video scenes with docume
 - Kind: `community-library`
 - Install: `git clone https://github.com/reactvideoeditor/clippkit.git`
 - License signal: MIT
+- Preview: [open still](/assets/remotion/community/clippkit.png)
 - Source: [GitHub](https://github.com/reactvideoeditor/clippkit)
 - Reuse prompt: Use Clippkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Hero Intros, Split-screen Layouts, Text Effects), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2597,6 +2675,7 @@ Deterministic, prop-driven text, background and composite launch scenes distribu
 - Kind: `community-library`
 - Install: `npm install @curvable/motion remotion react`
 - License signal: MIT
+- Preview: [open still](/assets/remotion/community/curvable-motion.gif)
 - Source: [GitHub](https://github.com/Curvable/motion)
 - Reuse prompt: Use Curvable Motion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Typewriter, Cascading Text, Grainient), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
 
@@ -2608,5 +2687,152 @@ Agent-driven video editor kit with 25 reusable components and 10 ready-made comp
 - Kind: `community-library`
 - Install: `git clone https://github.com/Hainrixz/editor-pro-max.git`
 - License signal: MIT; Remotion and dependencies retain their own terms
+- Preview: [open still](/assets/remotion/community/editor-pro-max.png)
 - Source: [GitHub](https://github.com/Hainrixz/editor-pro-max)
 - Reuse prompt: Use Editor Pro Max to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok, Presentation, Testimonial), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Claude Code Video Toolkit
+
+Highly adopted AI-native Remotion workspace with reusable components, branded themes, product-demo templates, browser capture and scene review.
+
+- ID: `remotion:community:digitalsamba:claude-code-video-toolkit`
+- Kind: `community-library`
+- GitHub stars at research date: 1885
+- Last push observed: 2026-07-06
+- Adoption signal: 1.9K GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/digitalsamba/claude-code-video-toolkit.git`
+- License signal: MIT; Remotion retains its own terms
+- Preview: [open still](/assets/remotion/community/claude-code-video-toolkit.gif)
+- Source: [GitHub](https://github.com/digitalsamba/claude-code-video-toolkit)
+- Reuse prompt: Use Claude Code Video Toolkit to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Product Demo, Sprint Review, Glitch Transition), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Short Video Maker
+
+Popular REST and MCP workflow for generating captioned TikTok, Reels and YouTube Shorts with Remotion.
+
+- ID: `remotion:community:gyoridavid:short-video-maker`
+- Kind: `community-library`
+- GitHub stars at research date: 1258
+- Last push observed: 2025-06-21
+- Adoption signal: 1.3K GitHub stars · established short-form workflow
+- Install: `git clone https://github.com/gyoridavid/short-video-maker.git`
+- License signal: MIT; generated media terms vary
+- Preview: [open still](/assets/remotion/community/short-video-maker.jpg)
+- Source: [GitHub](https://github.com/gyoridavid/short-video-maker)
+- Reuse prompt: Use Short Video Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (TikTok Short, Instagram Reel, YouTube Short), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Brainrot.js
+
+Modern text-to-video generator for fast-paced character explainers, mobile layouts and meme-native educational clips.
+
+- ID: `remotion:community:noahgsolomon:brainrot.js`
+- Kind: `community-library`
+- GitHub stars at research date: 956
+- Last push observed: 2026-04-25
+- Adoption signal: 956 GitHub stars · active Apr 2026
+- Install: `git clone https://github.com/noahgsolomon/brainrot.js.git`
+- License signal: MIT; source media and voices require separate review
+- Source: [GitHub](https://github.com/noahgsolomon/brainrot.js)
+- Reuse prompt: Use Brainrot.js to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Character Explainer, Mobile Captions, Gameplay Background), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Motion Skills
+
+Installable motion-design knowledge covering kinetic typography, data visualization, explainers, WebGL, social video and Remotion craft.
+
+- ID: `remotion:community:iart-ai:motion-skills`
+- Kind: `community-library`
+- GitHub stars at research date: 327
+- Last push observed: 2026-06-30
+- Adoption signal: 327 GitHub stars · active Jun 2026
+- Install: `npx skills add iart-ai/motion-skills`
+- License signal: MIT
+- Preview: [open still](/assets/remotion/community/motion-skills.gif)
+- Source: [GitHub](https://github.com/iart-ai/motion-skills)
+- Reuse prompt: Use Motion Skills to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Kinetic Type, Data Viz, Explainer), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Marketing Studio
+
+Agent-driven launch suite producing logo reveals, product demos, launch films, social clips and animated Open Graph assets.
+
+- ID: `remotion:community:ucsandman:marketing-studio`
+- Kind: `community-library`
+- GitHub stars at research date: 203
+- Last push observed: 2026-07-13
+- Adoption signal: 203 GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/ucsandman/marketing-studio.git`
+- License signal: MIT; Blender and Remotion dependencies retain their own terms
+- Preview: [open still](/assets/remotion/community/marketing-studio.gif)
+- Source: [GitHub](https://github.com/ucsandman/marketing-studio)
+- Reuse prompt: Use Marketing Studio to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Logo Reveal, Product Demo, Launch Video), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Paper Collage Video
+
+Configuration-driven layered-paper Remotion workflow with parallax, registered paper transitions, human checkpoints and technical acceptance.
+
+- ID: `remotion:community:cyberlesterr:paper-collage-video`
+- Kind: `community-library`
+- GitHub stars at research date: 152
+- Last push observed: 2026-07-27
+- Adoption signal: 152 GitHub stars · active Jul 2026
+- Install: `git clone https://github.com/cyberlesterr/paper-collage-video.git`
+- License signal: MIT; provider and generated-media terms vary
+- Source: [GitHub](https://github.com/cyberlesterr/paper-collage-video)
+- Reuse prompt: Use Paper Collage Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Paper Cutout, Layered Parallax, Editorial Title), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### 30x Video
+
+Taste-led website-to-launch-video skill tested across twelve brands, with a deterministic Remotion scaffold, shaders, captions and review gates.
+
+- ID: `remotion:community:norahe0304-art:30x-video`
+- Kind: `community-library`
+- GitHub stars at research date: 61
+- Last push observed: 2026-07-09
+- Adoption signal: 61 GitHub stars · active Jul 2026
+- Install: `npx skills add norahe0304-art/30x-video`
+- License signal: MIT; captured website assets retain their owners' terms
+- Source: [GitHub](https://github.com/norahe0304-art/30x-video)
+- Reuse prompt: Use 30x Video to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Launch, Editorial World, Shader Scene), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Locomotion
+
+Fast-growing set of production-oriented Remotion 4 templates for SaaS, text animation, data visualization and product tours.
+
+- ID: `remotion:community:locomotion-pro:locomotion`
+- Kind: `community-library`
+- GitHub stars at research date: 7
+- Last push observed: 2026-04-01
+- Adoption signal: 67 templates · active Apr 2026
+- Install: `git clone https://github.com/locomotion-pro/locomotion.git`
+- License signal: No license detected; verify every template before reuse
+- Preview: [open still](/assets/remotion/community/locomotion.gif)
+- Source: [GitHub](https://github.com/locomotion-pro/locomotion)
+- Reuse prompt: Use Locomotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (SaaS Hero, Product Tour, Data Viz), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### JSON Render · Remotion
+
+Widely adopted generative-UI framework with a Remotion renderer, typed timeline schema, tracks, clips, audio and a standard component catalog.
+
+- ID: `remotion:community:vercel-labs:json-render`
+- Kind: `community-library`
+- GitHub stars at research date: 15809
+- Last push observed: 2026-07-08
+- Adoption signal: 15.8K GitHub stars · active Jul 2026
+- Install: `npm install @json-render/core @json-render/remotion @remotion/player`
+- License signal: Apache-2.0
+- Source: [GitHub](https://github.com/vercel-labs/json-render)
+- Reuse prompt: Use JSON Render · Remotion to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Title Card, Timeline Tracks, Typed Clips), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.
+
+### Video Podcast Maker
+
+Current 4K narrated-video system with a manifest asset engine, word-level subtitles and Remotion composition for long-form and podcast formats.
+
+- ID: `remotion:community:agents365-ai:video-podcast-maker`
+- Kind: `community-library`
+- GitHub stars at research date: 1512
+- Last push observed: 2026-08-01
+- Adoption signal: 1.5K GitHub stars · active Aug 2026
+- Install: `git clone https://github.com/Agents365-ai/video-podcast-maker.git`
+- License signal: No detected SPDX licence; verify before reuse
+- Preview: [open still](/assets/remotion/community/video-podcast-maker.gif)
+- Source: [GitHub](https://github.com/Agents365-ai/video-podcast-maker)
+- Reuse prompt: Use Video Podcast Maker to create an original Remotion scene for [SUBJECT]. Start from the closest reusable example (Video Podcast, 4K Narration, Word Captions), replace all example content and branding, drive motion with useCurrentFrame(), and verify the repository and Remotion license terms before production use.

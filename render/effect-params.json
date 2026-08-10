@@ -1,0 +1,101 @@
+{
+  "barrel-distortion": {},
+  "blur": {
+    "radius": 16
+  },
+  "burlap": {},
+  "flannel": {},
+  "checkerboard": {},
+  "chromatic-aberration": {},
+  "color-key": {},
+  "brightness": {
+    "amount": 1
+  },
+  "contrast": {
+    "amount": 1
+  },
+  "contour-lines": {},
+  "drop-shadow": {},
+  "duotone": {},
+  "emboss": {},
+  "evolve": {},
+  "fisheye": {},
+  "corner-pin": {},
+  "glow": {},
+  "gridlines": {},
+  "halftone": {},
+  "halftone-linear-gradient": {},
+  "pixel-dissolve": {},
+  "pixelate": {
+    "blockSize": 16
+  },
+  "grayscale": {},
+  "hue": {
+    "degrees": 150
+  },
+  "invert": {},
+  "lines": {},
+  "linear-gradient": {},
+  "linear-gradient-tint": {},
+  "liquid-contours": {},
+  "linear-progressive-blur": {},
+  "linear-progressive-pixelate": {},
+  "light-leak": {},
+  "light-trail": {},
+  "dot-grid": {},
+  "mirror": {},
+  "noise": {},
+  "noise-displacement": {
+    "center": [
+      0.5,
+      0.5
+    ],
+    "radius": 0.5
+  },
+  "paper": {},
+  "roughen-edges": {},
+  "pattern": {},
+  "radial-progressive-blur": {},
+  "radial-progressive-pixelate": {},
+  "rings": {},
+  "saturation": {
+    "amount": 1
+  },
+  "scanlines": {},
+  "scale": {
+    "scale": 1.35
+  },
+  "shine": {},
+  "shrinkwrap": {},
+  "skew": {},
+  "speckle": {},
+  "starburst": {
+    "rays": 8,
+    "colors": [
+      "#5fe4ff",
+      "#ff2d78",
+      "#ffcf6b"
+    ]
+  },
+  "thermal-vision": {},
+  "tint": {
+    "color": "#ff2d78",
+    "amount": 0.85
+  },
+  "uv-translate": {
+    "u": 0.1,
+    "v": 0.06
+  },
+  "xy-translate": {
+    "x": 90,
+    "y": 45
+  },
+  "tv-signal-off": {},
+  "venetian-blinds": {},
+  "vignette": {},
+  "wave": {},
+  "waves": {},
+  "white-noise": {},
+  "zoom-blur": {},
+  "zigzag": {}
+}

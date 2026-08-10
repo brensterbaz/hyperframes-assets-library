@@ -4,7 +4,7 @@
   "generatedAt": "2026-08-02",
   "officialCommit": "74fadf69c464c0e0658bd7a6b740986fc3aceba8",
   "stats": {
-    "items": 403,
+    "items": 411,
     "motionPreviews": 253,
     "officialBlocks": 113,
     "officialComponents": 25,
@@ -15,6 +15,6 @@
     "promptRecipes": 57,
     "effectIds": 90,
     "productionProjects": 28,
-    "ecosystemSources": 12
+    "ecosystemSources": 20
   }
 }

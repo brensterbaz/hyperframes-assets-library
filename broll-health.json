@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-08-05",
+  "stats": {
+    "items": 50,
+    "families": 5,
+    "loopReady": 50,
+    "cropSafeRatios": 4,
+    "generationPrompts": 50,
+    "hyperframesPrompts": 50,
+    "researchSources": 7
+  }
+}

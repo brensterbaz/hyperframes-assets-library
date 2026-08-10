@@ -1,0 +1,610 @@
+{
+  "generated": "2026-08-03T13:29:08.809Z",
+  "count": 69,
+  "targets": [
+    {
+      "collection": "hf-ecosystem",
+      "title": "Official Launches",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches",
+      "preview": "assets/community/ecosystem/official-launches.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Student Kit",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit",
+      "preview": "assets/community/ecosystem/student-kit.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Motion Library",
+      "sourceUrl": "https://github.com/nutllwhy/hyperframes-motion-library",
+      "preview": "assets/community/ecosystem/motion-library.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Educational Catalog",
+      "sourceUrl": "https://github.com/dgcruzing/hyperslides-hyperframes-educational-catalog",
+      "preview": "assets/community/ecosystem/educational-catalog.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Motion Prompt Bank",
+      "sourceUrl": "https://github.com/cindyxu1030/xiaolan-prompt-bank",
+      "preview": "assets/community/ecosystem/motion-prompt-bank.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "YUV.AI Effects",
+      "sourceUrl": "https://github.com/hoodini/effects-yuv-ai",
+      "preview": "assets/community/ecosystem/yuv-ai-effects.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Open Design HyperFrames Prompts",
+      "sourceUrl": "https://github.com/nexu-io/open-design/tree/main/prompt-templates/video",
+      "preview": "assets/community/ecosystem/open-design-hyperframes-prompts.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "AI Video Generation Shorts",
+      "sourceUrl": "https://github.com/coleam00/hyperframes-ai-video-generation",
+      "preview": "assets/community/ecosystem/ai-video-generation-shorts.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "CYXJ HyperFrames Toolkit",
+      "sourceUrl": "https://github.com/chenyuxiaojin/cyxj-hyperframes",
+      "preview": "assets/community/ecosystem/cyxj-hyperframes-toolkit.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "HyperFrames on Vercel",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-vercel-template",
+      "preview": "assets/community/ecosystem/hyperframes-on-vercel.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "HyperFrames on Cloudflare",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-cloudflare-template",
+      "preview": "assets/community/ecosystem/hyperframes-on-cloudflare.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Hand-drawn Story Video",
+      "sourceUrl": "https://github.com/xiejunjie524/handdraw-story-video",
+      "preview": "assets/community/ecosystem/hand-drawn-story-video.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "OpenMontage",
+      "sourceUrl": "https://github.com/calesthio/OpenMontage",
+      "preview": "assets/community/ecosystem/openmontage.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Video Use",
+      "sourceUrl": "https://github.com/browser-use/video-use",
+      "preview": "assets/community/ecosystem/video-use.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "HTML Video",
+      "sourceUrl": "https://github.com/nexu-io/html-video",
+      "preview": "assets/community/ecosystem/html-video.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Brag",
+      "sourceUrl": "https://github.com/latent-spaces/brag",
+      "preview": "assets/community/ecosystem/brag.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Motion Anything",
+      "sourceUrl": "https://github.com/nexu-io/motion-anything",
+      "preview": "assets/community/ecosystem/motion-anything.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Motion Skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "preview": "assets/community/ecosystem/motion-skills.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "HyperFrames Motion Director",
+      "sourceUrl": "https://github.com/geekjourneyx/hyperframes-motion-director",
+      "preview": "assets/community/ecosystem/hyperframes-motion-director.png"
+    },
+    {
+      "collection": "hf-ecosystem",
+      "title": "Orkas VideoStudio",
+      "sourceUrl": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "preview": "assets/community/ecosystem/orkas-videostudio.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "HF-heygen-stripe",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/HF-heygen-stripe",
+      "preview": "assets/community/launch/hf-heygen-stripe.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "claude-paper-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/claude-paper-launch",
+      "preview": "assets/community/launch/claude-paper-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "cloud-render-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/cloud-render-launch",
+      "preview": "assets/community/launch/cloud-render-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "figma-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/figma-launch",
+      "preview": "assets/community/launch/figma-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "frame-md-launch-storyboard",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/frame-md-launch-storyboard",
+      "preview": "assets/community/launch/frame-md-launch-storyboard.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "hyperframes-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/hyperframes-launch",
+      "preview": "assets/community/launch/hyperframes-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "inspector-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/inspector-launch",
+      "preview": "assets/community/launch/inspector-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "k3-promo",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/k3-promo",
+      "preview": "assets/community/launch/k3-promo.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "pr-to-video-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/pr-to-video-launch",
+      "preview": "assets/community/launch/pr-to-video-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "sfx-music-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/sfx-music-launch",
+      "preview": "assets/community/launch/sfx-music-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "spacex-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/spacex-launch",
+      "preview": "assets/community/launch/spacex-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "texture-launch-video",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/texture-launch-video",
+      "preview": "assets/community/launch/texture-launch-video.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "timeline-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/timeline-launch",
+      "preview": "assets/community/launch/timeline-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "variables-launch",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/variables-launch",
+      "preview": "assets/community/launch/variables-launch.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "vfx-heygen-combined",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/vfx-heygen-combined",
+      "preview": "assets/community/launch/vfx-heygen-combined.png"
+    },
+    {
+      "collection": "hf-launch",
+      "title": "website-to-hyperframes",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes-launches/tree/main/website-to-hyperframes",
+      "preview": "assets/community/launch/website-to-hyperframes.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "aisoc-app-release",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-app-release",
+      "preview": "assets/community/student/aisoc-app-release.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "aisoc-hype",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-hype",
+      "preview": "assets/community/student/aisoc-hype.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "aisoc-lesson-5-1",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/aisoc-lesson-5-1",
+      "preview": "assets/community/student/aisoc-lesson-5-1.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "claude-edit-intro",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/claude-edit-intro",
+      "preview": "assets/community/student/claude-edit-intro.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "clickup-demo",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/clickup-demo",
+      "preview": "assets/community/student/clickup-demo.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "first-agent-promo",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/first-agent-promo",
+      "preview": "assets/community/student/first-agent-promo.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "golden-ratio-demo",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/golden-ratio-demo",
+      "preview": "assets/community/student/golden-ratio-demo.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "hyperframes-sizzle",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/hyperframes-sizzle",
+      "preview": "assets/community/student/hyperframes-sizzle.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "linear-promo-30s",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/linear-promo-30s",
+      "preview": "assets/community/student/linear-promo-30s.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "may-shorts-18",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-18",
+      "preview": "assets/community/student/may-shorts-18.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "may-shorts-19",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-19",
+      "preview": "assets/community/student/may-shorts-19.png"
+    },
+    {
+      "collection": "hf-student",
+      "title": "may-shorts-6",
+      "sourceUrl": "https://github.com/nateherkai/hyperframes-student-kit/tree/main/video-projects/may-shorts-6",
+      "preview": "assets/community/student/may-shorts-6.png"
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Remocn",
+      "sourceUrl": "https://github.com/Remocn/remocn",
+      "preview": "assets/remotion/community/remocn.png",
+      "video": null,
+      "items": [
+        "Soft Blur In",
+        "Shader Mesh Gradient",
+        "Swirl Dissolve",
+        "Animated Bar Chart",
+        "Terminal Simulator"
+      ],
+      "hasAsset": true
+    },
+    {
+      "collection": "remotion-library",
+      "title": "RVE Remotion Templates",
+      "sourceUrl": "https://github.com/reactvideoeditor/remotion-templates",
+      "preview": "assets/remotion/community/rve-remotion-templates.png",
+      "video": null,
+      "items": [
+        "Bar Chart",
+        "Glitch Text",
+        "Matrix Rain",
+        "Film Burn",
+        "Lower Third"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Remotion Bits",
+      "sourceUrl": "https://github.com/av/remotion-bits",
+      "preview": "assets/remotion/community/remotion-bits.png",
+      "video": null,
+      "items": [
+        "Animated Text",
+        "Particle System",
+        "Scene 3D",
+        "Code Block",
+        "Staggered Motion"
+      ],
+      "hasAsset": true
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Remotion Animated",
+      "sourceUrl": "https://github.com/stefanwittwer/remotion-animated",
+      "preview": "assets/remotion/community/remotion-animated.png",
+      "video": null,
+      "items": [
+        "Animated",
+        "Fade",
+        "Move",
+        "Rotate",
+        "Scale",
+        "Size"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Video Shotcraft",
+      "sourceUrl": "https://github.com/Vincentwei1021/video-shotcraft",
+      "preview": "assets/remotion/community/video-shotcraft.png",
+      "video": null,
+      "items": [
+        "Deck Deal Fly-in",
+        "Row Embed",
+        "Spotlight Hero Card",
+        "2.5D Page Camera",
+        "Digit Roll"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Remotion Templates Collection",
+      "sourceUrl": "https://github.com/ali-abassi/remotion-templates",
+      "preview": "assets/remotion/community/remotion-templates-collection.png",
+      "video": null,
+      "items": [
+        "Remotion Subtitles",
+        "Audio Visualizers",
+        "GLTF Example",
+        "TikTok Template",
+        "GitHub Stats"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Remotion UI",
+      "sourceUrl": "https://github.com/riaz37/remotion-ui",
+      "preview": "assets/remotion/community/remotion-ui.png",
+      "video": null,
+      "items": [
+        "Social Clip",
+        "Captions",
+        "Charts",
+        "AI Composers",
+        "Creator Reels"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Remotion Scenes",
+      "sourceUrl": "https://github.com/lifeprompt-team/remotion-scenes",
+      "preview": "assets/remotion/community/remotion-scenes.png",
+      "video": null,
+      "items": [
+        "Text Kinetic",
+        "Liquid Morph",
+        "VHS Effect",
+        "Aurora Background",
+        "Stats Cards"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Clippkit",
+      "sourceUrl": "https://github.com/reactvideoeditor/clippkit",
+      "preview": "assets/remotion/community/clippkit.png",
+      "video": null,
+      "items": [
+        "Hero Intros",
+        "Split-screen Layouts",
+        "Text Effects",
+        "Transitions",
+        "Full Scenes"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Curvable Motion",
+      "sourceUrl": "https://github.com/Curvable/motion",
+      "preview": "assets/remotion/community/curvable-motion.png",
+      "video": null,
+      "items": [
+        "Typewriter",
+        "Cascading Text",
+        "Grainient",
+        "Floating Stack",
+        "Prompt Input"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Editor Pro Max",
+      "sourceUrl": "https://github.com/Hainrixz/editor-pro-max",
+      "preview": "assets/remotion/community/editor-pro-max.png",
+      "video": null,
+      "items": [
+        "TikTok",
+        "Presentation",
+        "Testimonial",
+        "Talking Head",
+        "Podcast Clip"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Claude Code Video Toolkit",
+      "sourceUrl": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "preview": "assets/remotion/community/claude-code-video-toolkit.png",
+      "video": null,
+      "items": [
+        "Product Demo",
+        "Sprint Review",
+        "Glitch Transition",
+        "Light Leak",
+        "Browser Chrome"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Short Video Maker",
+      "sourceUrl": "https://github.com/gyoridavid/short-video-maker",
+      "preview": "assets/remotion/community/short-video-maker.png",
+      "video": null,
+      "items": [
+        "TikTok Short",
+        "Instagram Reel",
+        "YouTube Short",
+        "Captions",
+        "Voiceover"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Brainrot.js",
+      "sourceUrl": "https://github.com/noahgsolomon/brainrot.js",
+      "preview": "assets/remotion/community/brainrot-js.png",
+      "video": null,
+      "items": [
+        "Character Explainer",
+        "Mobile Captions",
+        "Gameplay Background",
+        "Narrated Short",
+        "Meme Layout"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Motion Skills",
+      "sourceUrl": "https://github.com/iart-ai/motion-skills",
+      "preview": "assets/remotion/community/motion-skills.png",
+      "video": null,
+      "items": [
+        "Kinetic Type",
+        "Data Viz",
+        "Explainer",
+        "TikTok/Reels",
+        "WebGL Motion"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Marketing Studio",
+      "sourceUrl": "https://github.com/ucsandman/marketing-studio",
+      "preview": "assets/remotion/community/marketing-studio.png",
+      "video": null,
+      "items": [
+        "Logo Reveal",
+        "Product Demo",
+        "Launch Video",
+        "Social Clip",
+        "Animated OG"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Paper Collage Video",
+      "sourceUrl": "https://github.com/cyberlesterr/paper-collage-video",
+      "preview": "assets/remotion/community/paper-collage-video.png",
+      "video": null,
+      "items": [
+        "Paper Cutout",
+        "Layered Parallax",
+        "Editorial Title",
+        "Paper Transition",
+        "Story Collage"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "30x Video",
+      "sourceUrl": "https://github.com/norahe0304-art/30x-video",
+      "preview": "assets/remotion/community/30x-video.png",
+      "video": null,
+      "items": [
+        "SaaS Launch",
+        "Editorial World",
+        "Shader Scene",
+        "Website Proof",
+        "Kinetic Captions"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Locomotion",
+      "sourceUrl": "https://github.com/locomotion-pro/locomotion",
+      "preview": "assets/remotion/community/locomotion.png",
+      "video": null,
+      "items": [
+        "SaaS Hero",
+        "Product Tour",
+        "Data Viz",
+        "Text Animation",
+        "Feature Grid"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "JSON Render · Remotion",
+      "sourceUrl": "https://github.com/vercel-labs/json-render",
+      "preview": "assets/remotion/community/json-render-remotion.png",
+      "video": null,
+      "items": [
+        "Title Card",
+        "Timeline Tracks",
+        "Typed Clips",
+        "Audio Tracks",
+        "Generated Video UI"
+      ],
+      "hasAsset": false
+    },
+    {
+      "collection": "remotion-library",
+      "title": "Video Podcast Maker",
+      "sourceUrl": "https://github.com/Agents365-ai/video-podcast-maker",
+      "preview": "assets/remotion/community/video-podcast-maker.png",
+      "video": null,
+      "items": [
+        "Video Podcast",
+        "4K Narration",
+        "Word Captions",
+        "Asset Manifest",
+        "Talking Segment"
+      ],
+      "hasAsset": false
+    }
+  ]
+}
